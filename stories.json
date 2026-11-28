@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T04:45:09+09:00",
-  "main_text_sha256": "0052b2eead4b635aa615cf0d239278edc59b2eee4b657ab00c37b7df81211264",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T04:44:02+09:00",
+  "main_text_sha256": "da1ae1dea8cce0f48d1ff86d36953de221015ab75d76ac2560261dae62919b71",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
-      "title": "朝のごあいさつ",
-      "text": "おはようございます。11月28日土曜日の朝ニュースです。",
+      "title": "朝の挨拶",
+      "text": "おはようございます。11月29日日曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,146 +22,174 @@
     },
     {
       "id": "01",
-      "title": "関文科相の問責を否決",
-      "text": "まず、国内の話題です。政治資金パーティーをめぐる問題で野党が提出した、関芳弘文部科学大臣への問責決議案は、きのう27日の参議院本会議で、賛成120票、反対124票のわずか4票差で否決されました。高市総理は関大臣を続投させる方針で、野党側は説明責任の追及を続ける構えです。",
-      "source_url": "http://www.excite.co.jp/news/article/TBSNews_1498997123494986112/",
-      "source_name": "TBS NEWS DIG",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://s.eximg.jp/exnews/feed/TBSNews/fb/TBSNews_1498997123494986112/TBSNews_1498997123494986112_1.jpg",
-          "https://s.eximg.jp/exnews/logo/tbs-dig_excite_news_340x80.jpg"
-        ],
-        "width": 360,
-        "height": 203,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "02",
-      "title": "日経ID 540万人分漏えい",
-      "text": "日本経済新聞社は、委託先のマーケティングサービス、カルテへの不正アクセスにより、日経IDの利用者およそ540万人分の個人情報が漏えいしたことを確認したと発表しました。漏えいしたのは、変換処理をしたメールアドレスや電話番号、性別、生年月で、クレジットカード情報やパスワードは含まれていないということです。二次被害は確認されておらず、対象者には個別に連絡するとしています。",
-      "source_url": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1590.html",
-      "source_name": "日本経済新聞社",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://www.nikkei.co.jp/nikkeiinfo/img/ogtestimage.png",
-          "https://www.nikkei.co.jp/nikkeiinfo/shared/img/cmn_logo_nikkei_01.svg"
-        ],
-        "width": 1200,
-        "height": 630,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "03",
-      "title": "清水町で12台多重事故",
-      "text": "静岡県清水町の県道ではきのう午後、車12台が絡む多重事故があり、10人が病院に搬送されました。1人が重傷、9人が軽傷とみられています。警察によりますと、67歳の男性が運転する車が、自らの車線と対向車線の車に次々とぶつかったということで、事故の原因を調べています。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/11/27/1661167",
+      "title": "防衛費60兆円弱で調整",
+      "text": "政府は、2027年度から5年間の防衛費の総額を、60兆円弱とする方向で調整に入りました。高市総理大臣が最終判断したうえで、12月初めにも防衛省と財務省に財源の確保を指示する見通しです。防衛省が試算した70兆円から80兆円を大きく下回るため、与党内からは反発の声も上がっています。アメリカ側も、60兆円に満たない規模では防衛力の強化に不十分だとして、難色を示していると伝えられています。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/11/28/1661342",
       "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1661167/main/photo/tm6b099b39_06d1f6680.jpg",
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1661342/main/photo/tm6b0a96d6_b6706d290.jpg",
           "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": 640,
-        "height": 360,
+        "width": 450,
+        "height": 363,
         "status": "rejected:keyword"
       }
     },
     {
-      "id": "04",
-      "title": "中国軍が台湾対岸で上陸演習",
-      "text": "次に、世界の話題です。中国軍が、台湾に対面する福建省の海域で、民間船をつないで仮設の浮き橋を作り、上陸を試す演習を数週間にわたり続けていることが、衛星画像の分析で明らかになりました。台湾国防部は、演習の動きを把握し、台湾海峡の安全への影響を評価しているとしています。",
-      "source_url": "https://bworldonline.com/world/2026/11/27/797275/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
-      "source_name": "ロイター",
-      "image_url": "http://bworldonline.com/wp-content/uploads/2023/09/China-Taiwan-flags.jpg",
+      "id": "02",
+      "title": "第3子に1000万円給付案",
+      "text": "自民党の人口戦略本部は、少子化対策として、第3子以降が生まれた場合に1000万円規模の給付を行うことなどを盛り込んだ、政府への提言案をまとめました。幼児教育と保育の無償化の対象年齢の引き下げや、司令塔となる人口戦略庁の創設も求めています。提言案は週明けにも高市総理大臣に提出される予定です。なお、給付はまだ決まった政策ではなく、提言の段階です。",
+      "source_url": "https://news.jp/i/1498958782187880600",
+      "source_name": "共同通信",
+      "image_url": null,
       "image": {
-        "url": "http://bworldonline.com/wp-content/uploads/2023/09/China-Taiwan-flags.jpg",
+        "url": null,
         "candidates": [
-          "http://bworldonline.com/wp-content/uploads/2023/09/China-Taiwan-flags.jpg",
-          "https://bworldonline.com/wp-content/uploads/2026/09/header_logo_pc-1.png"
+          "https://img.jp.ekkowassets.com/c_limit,w_200,h_200,f_auto,q_auto:eco/ch/units/39166665832988672/profile_7.png",
+          "https://img.jp.ekkowassets.com/c_limit,w_300,h_300,f_auto,q_auto:eco/ch/units/39166665832988672/profile_7.png",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
         ],
-        "width": 1080,
-        "height": 720,
-        "status": "ok"
+        "width": 200,
+        "height": 200,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "03",
+      "title": "成田空港の障害復旧",
+      "text": "成田空港では、きのう午後2時ごろから搭乗手続きのシステムに障害が発生し、国際線を中心にチェックインが遅れて、出発ロビーに長い列ができました。日本航空は午後5時すぎに復旧し、空港全体も午後6時半ごろに復旧する見通しだと伝えられました。原因は分かっておらず、サイバー攻撃の可能性も含めて調査が進められています。",
+      "source_url": "https://news.infoseek.co.jp/article/yomiuri_20261128_gyt1t00170/",
+      "source_name": "読売新聞",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261128_gyt1t00170_0-enlarge.jpg",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
+        ],
+        "width": 500,
+        "height": 348,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "04",
+      "title": "台湾地方選 与党伸長",
+      "text": "次に、世界の話題です。台湾では、きのう統一地方選の投開票が行われ、与党・民進党が現有の5つから9つの県市の首長ポストを獲得し、勢力を伸ばしました。最大の焦点だった台北市長選では、国民党の現職、蒋万安市長が再選を果たし、民進党の候補が敗北を認めました。この選挙は2028年の総統選の前哨戦と位置づけられ、中国も注目しています。",
+      "source_url": "https://news.jp/i/1499207919976595527",
+      "source_name": "共同通信",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1499448510205018405/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1499448510205018405/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+        ],
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
       }
     },
     {
       "id": "05",
-      "title": "ガザで停戦下も死者",
-      "text": "停戦が続くパレスチナ自治区ガザでは、イスラエル軍の攻撃により、26日までの1日で少なくとも10人が死亡しました。犠牲者には、ハマスが任命したガザの教育副大臣とその妻も含まれています。停戦合意から1年以上がたちますが、攻撃は断続的に続いていて、停戦後の死者は1600人を超えています。",
-      "source_url": "https://www.walknews.com/1434788/",
-      "source_name": "ロイター",
-      "image_url": "https://www.walknews.com/wp-content/uploads/2026/11/39388-20261127-023343-434-1200x630.png",
+      "title": "子ども9人が帰還",
+      "text": "ウクライナのゼレンスキー大統領は、ロシアやロシアの占領地域から、ウクライナの子ども9人が帰還したと発表しました。アメリカのメラニア大統領夫人の仲介で実現したとして、謝意を示しました。8歳の男の子は母親と4年以上ぶりに再会したということです。これまでに帰還した子どもは、合わせて2875人に上るとしています。",
+      "source_url": "https://news.jp/i/1499444611853009316",
+      "source_name": "共同通信",
+      "image_url": null,
       "image": {
-        "url": "https://www.walknews.com/wp-content/uploads/2026/11/39388-20261127-023343-434-1200x630.png",
+        "url": null,
         "candidates": [
-          "https://www.walknews.com/wp-content/uploads/2026/11/39388-20261127-023343-434-1200x630.png",
-          "https://www.walknews.com/wp-content/uploads/2026/09/WALKNEWS-1-300x75-1.png"
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1499444601074943349/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1499444601074943349/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/264577961918152704/header_5.png"
         ],
-        "width": 1200,
-        "height": 630,
-        "status": "ok"
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
       }
     },
     {
       "id": "06",
-      "title": "日経平均1211円高 米株も上昇",
-      "text": "次に、経済と市場の動きです。27日の東京株式市場では、日経平均株価が1211円あまり値上がりし、5万8711円で取引を終えました。中国の景気対策への期待などから、アジアの市場がそろって上昇しました。アメリカでは、感謝祭明けの短縮取引で、ダウ平均株価が591ドルあまり上がり、5万774ドル、ナスダック総合指数も2.3パーセント上昇して取引を終え、売られていたAI関連株に買い戻しが入りました。",
-      "source_url": "https://www.reuters.com/jp/markets/commodities/YVPAYZL5BJP4RACP5PNEK7TBTQ-2026-11-27/",
-      "source_name": "ロイター",
-      "image_url": null,
+      "title": "米株大幅高",
+      "text": "次に、経済と市場の話題です。アメリカの株式市場は、感謝祭の翌日の短縮取引で大幅に上昇しました。ダウ平均株価は591ドル高の5万774ドル、ナスダック指数は2.3パーセント高と、そろって大きく上げました。週間でもダウは5.5パーセント高と、2022年以来の大幅な上昇となりました。AI関連株の買い戻しが相場を押し上げました。",
+      "source_url": "https://minkabu.jp/news/4674218",
+      "source_name": "フィスコ",
+      "image_url": "https://assets.minkabu.jp/images/ogp/og_news_worldmarket.webp",
       "image": {
-        "url": null,
-        "candidates": [],
+        "url": "https://assets.minkabu.jp/images/ogp/og_news_worldmarket.webp",
+        "candidates": [
+          "https://assets.minkabu.jp/images/ogp/og_news_worldmarket.webp",
+          "https://assets.minkabu.jp/images/logo/v4/logo_minkabu.svg"
+        ],
         "width": null,
         "height": null,
-        "status": "error:page:HTTPError"
+        "status": "ok"
       }
     },
     {
       "id": "07",
-      "title": "東京コアCPI 2.9%上昇",
-      "text": "総務省がきのう発表した東京都区部の11月の消費者物価指数は、生鮮食品を除く総合指数が去年の同じ月より2.9パーセント上昇しました。上昇率は10月の2.6パーセントから拡大し、政府による電気とガス料金の補助の終了が、エネルギー価格を押し上げたとみられています。",
-      "source_url": null,
-      "source_name": "総務省統計局",
-      "image_url": null,
+      "title": "中国株が急騰",
+      "text": "中国では、政府が市場安定化への取り組みを表明したことを受けて、株式市場が急騰しました。深セン株は7.2パーセント高、上海株は3.7パーセント高と、2年ぶりの大幅な上昇となりました。東京市場でも日経平均株価が2.1パーセント高の5万8711円で取引を終えています。",
+      "source_url": "https://news.skykiwi.com/world/gj/zh/2026-11-28/555673.shtml",
+      "source_name": "天維新聞",
+      "image_url": "https://oss.skykiwi.com/uploads/1/image/public/202611/20261128195717_mq4boeq1ph.webp",
       "image": {
-        "url": null,
-        "candidates": [],
+        "url": "https://oss.skykiwi.com/uploads/1/image/public/202611/20261128195717_mq4boeq1ph.webp",
+        "candidates": [
+          "https://oss.skykiwi.com/uploads/1/image/public/202611/20261128195717_mq4boeq1ph.webp",
+          "https://att13.skykiwi.com/images/facebook.jpg"
+        ],
         "width": null,
         "height": null,
-        "status": "none"
+        "status": "ok"
       }
     },
     {
       "id": "08",
-      "title": "H3打ち上げを三菱重工へ",
-      "text": "次に、テクノロジーの話題です。日本の基幹ロケット、H3の打ち上げが、JAXAから三菱重工業へ段階的に移管されることになりました。来年1月11日に種子島から打ち上げられる11号機は、政府の情報収集衛星を載せ、初めて三菱重工が打ち上げの実施主体となります。",
-      "source_url": "https://www.watch.impress.co.jp/docs/news/2158299.html",
-      "source_name": "Impress Watch",
-      "image_url": "https://www.watch.impress.co.jp/img/ipw/list/2158/299/jaxa1.jpg",
+      "title": "OpenAIがアップル反訴",
+      "text": "次に、テクノロジーの話題です。AI開発のオープンAIは、アップルを相手取って反訴を起こしました。アップルが7月に営業秘密の持ち出しをめぐってオープンAIを訴えた裁判の中で、オープンAI側は、アップルこそ自社の営業秘密を元社員経由で手に入れ、共通の部品メーカーに圧力をかけたと主張しています。両社の対立は、AI搭載デバイスの開発競争を背景に深まっています。",
+      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source_name": "TechCrunch",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
       "image": {
-        "url": "https://www.watch.impress.co.jp/img/ipw/list/2158/299/jaxa1.jpg",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
         "candidates": [
-          "https://www.watch.impress.co.jp/img/ipw/list/2158/299/jaxa1.jpg",
-          "https://tagger.opecloud.com/mediaconsortium/v2/noscript-image.gif"
+          "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
+          "https://techcrunch.com/wp-content/uploads/2026/05/tc-lockup-hp.svg"
         ],
-        "width": 1500,
-        "height": 1000,
+        "width": 1024,
+        "height": 697,
         "status": "ok"
+      }
+    },
+    {
+      "id": "09",
+      "title": "ラグビー日本敗れる",
+      "text": "続いて、スポーツの話題です。ラグビーのネーションズ選手権で、日本代表はウェールズ代表に10対40で敗れました。日本は前半を0対26で折り返し、終盤に2トライを返しましたが及びませんでした。日本は大会を1勝6敗で終えています。",
+      "source_url": "https://news.jp/i/1499429395269567146",
+      "source_name": "共同通信",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1499433411215311714/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1499433411215311714/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+        ],
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。台湾では統一地方選挙が投開票され、頼清徳政権にとって初めての大型選挙の結果が、夜には判明する見通しです。国内では、フィギュアスケートのNHK杯が東京で2日目を迎え、男女のフリーが行われます。以上です。よい一日を。",
+      "text": "今日の注目予定です。大相撲の冬巡業が、きょう熊本県天草市から始まります。横綱・豊昇龍は初日から参加する予定です。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
