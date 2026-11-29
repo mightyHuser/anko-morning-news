@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T04:44:02+09:00",
-  "main_text_sha256": "da1ae1dea8cce0f48d1ff86d36953de221015ab75d76ac2560261dae62919b71",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:45:06+09:00",
+  "main_text_sha256": "a138ca41c2c5fc3a7b2cec50806f43c12e3ca6dd11df2a2ec4116a87ffbd82bc",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。11月29日日曜日の朝ニュースです。",
+      "text": "おはようございます。11月30日月曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,127 +22,123 @@
     },
     {
       "id": "01",
-      "title": "防衛費60兆円弱で調整",
-      "text": "政府は、2027年度から5年間の防衛費の総額を、60兆円弱とする方向で調整に入りました。高市総理大臣が最終判断したうえで、12月初めにも防衛省と財務省に財源の確保を指示する見通しです。防衛省が試算した70兆円から80兆円を大きく下回るため、与党内からは反発の声も上がっています。アメリカ側も、60兆円に満たない規模では防衛力の強化に不十分だとして、難色を示していると伝えられています。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/11/28/1661342",
-      "source_name": "共同通信",
+      "title": "秋篠宮さま61歳に",
+      "text": "秋篠宮さまは、きょう61歳の誕生日を迎えられました。25日に行われた記者会見で、皇室の高齢化を踏まえ、ご自身を含む皇室の方々の公的活動について、「規模を縮小していくしかないのではないか」と述べられました。ある一定の年齢で定年、つまりリタイアする時期が必要だという考えも改めて示し、「私に当てはめても、多分そういうことになる」と話されました。先月施行された改正皇室典範については、制度に関することなのでお話しすることは控えたいとしています。",
+      "source_url": "https://news.jp/i/1499788557526057099",
+      "source_name": "NEWSjp",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1661342/main/photo/tm6b0a96d6_b6706d290.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1499803681040696500/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1499803681040696500/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/810316540318646272/header_3.png"
         ],
-        "width": 450,
-        "height": 363,
-        "status": "rejected:keyword"
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
       }
     },
     {
       "id": "02",
-      "title": "第3子に1000万円給付案",
-      "text": "自民党の人口戦略本部は、少子化対策として、第3子以降が生まれた場合に1000万円規模の給付を行うことなどを盛り込んだ、政府への提言案をまとめました。幼児教育と保育の無償化の対象年齢の引き下げや、司令塔となる人口戦略庁の創設も求めています。提言案は週明けにも高市総理大臣に提出される予定です。なお、給付はまだ決まった政策ではなく、提言の段階です。",
-      "source_url": "https://news.jp/i/1498958782187880600",
-      "source_name": "共同通信",
-      "image_url": null,
+      "title": "千葉東金道路で多重事故",
+      "text": "おととい夜、千葉市の千葉東金道路で、軽自動車が横転し、後続の車4台が追突するなど、合わせて5台が絡む多重事故がありました。横転した軽自動車に乗っていた22歳と24歳の女性2人が、頭などを強く打って死亡しました。現場は片側2車線の直線の上り坂で、警察が事故の詳しい原因を調べています。この事故の影響で、上り線の一部区間が一時、通行止めとなりました。",
+      "source_url": "https://times.abema.tv/articles/-/10293013",
+      "source_name": "ABEMA TIMES",
+      "image_url": "https://times-abema.ismcdn.jp/mwimgs/0/e/1200w/img_0ea8f4a4198f91a9de7e35c181c21ea479304.jpg",
       "image": {
-        "url": null,
+        "url": "https://times-abema.ismcdn.jp/mwimgs/0/e/1200w/img_0ea8f4a4198f91a9de7e35c181c21ea479304.jpg",
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_limit,w_200,h_200,f_auto,q_auto:eco/ch/units/39166665832988672/profile_7.png",
-          "https://img.jp.ekkowassets.com/c_limit,w_300,h_300,f_auto,q_auto:eco/ch/units/39166665832988672/profile_7.png",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+          "https://times-abema.ismcdn.jp/mwimgs/0/e/1200w/img_0ea8f4a4198f91a9de7e35c181c21ea479304.jpg",
+          "https://times-abema.ismcdn.jp/common/images/abema/logo-categories.png"
         ],
-        "width": 200,
-        "height": 200,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "03",
-      "title": "成田空港の障害復旧",
-      "text": "成田空港では、きのう午後2時ごろから搭乗手続きのシステムに障害が発生し、国際線を中心にチェックインが遅れて、出発ロビーに長い列ができました。日本航空は午後5時すぎに復旧し、空港全体も午後6時半ごろに復旧する見通しだと伝えられました。原因は分かっておらず、サイバー攻撃の可能性も含めて調査が進められています。",
-      "source_url": "https://news.infoseek.co.jp/article/yomiuri_20261128_gyt1t00170/",
-      "source_name": "読売新聞",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261128_gyt1t00170_0-enlarge.jpg",
-          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
-        ],
-        "width": 500,
-        "height": 348,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "04",
-      "title": "台湾地方選 与党伸長",
-      "text": "次に、世界の話題です。台湾では、きのう統一地方選の投開票が行われ、与党・民進党が現有の5つから9つの県市の首長ポストを獲得し、勢力を伸ばしました。最大の焦点だった台北市長選では、国民党の現職、蒋万安市長が再選を果たし、民進党の候補が敗北を認めました。この選挙は2028年の総統選の前哨戦と位置づけられ、中国も注目しています。",
-      "source_url": "https://news.jp/i/1499207919976595527",
-      "source_name": "共同通信",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1499448510205018405/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1499448510205018405/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
-        ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "05",
-      "title": "子ども9人が帰還",
-      "text": "ウクライナのゼレンスキー大統領は、ロシアやロシアの占領地域から、ウクライナの子ども9人が帰還したと発表しました。アメリカのメラニア大統領夫人の仲介で実現したとして、謝意を示しました。8歳の男の子は母親と4年以上ぶりに再会したということです。これまでに帰還した子どもは、合わせて2875人に上るとしています。",
-      "source_url": "https://news.jp/i/1499444611853009316",
-      "source_name": "共同通信",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1499444601074943349/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1499444601074943349/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/264577961918152704/header_5.png"
-        ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "06",
-      "title": "米株大幅高",
-      "text": "次に、経済と市場の話題です。アメリカの株式市場は、感謝祭の翌日の短縮取引で大幅に上昇しました。ダウ平均株価は591ドル高の5万774ドル、ナスダック指数は2.3パーセント高と、そろって大きく上げました。週間でもダウは5.5パーセント高と、2022年以来の大幅な上昇となりました。AI関連株の買い戻しが相場を押し上げました。",
-      "source_url": "https://minkabu.jp/news/4674218",
-      "source_name": "フィスコ",
-      "image_url": "https://assets.minkabu.jp/images/ogp/og_news_worldmarket.webp",
-      "image": {
-        "url": "https://assets.minkabu.jp/images/ogp/og_news_worldmarket.webp",
-        "candidates": [
-          "https://assets.minkabu.jp/images/ogp/og_news_worldmarket.webp",
-          "https://assets.minkabu.jp/images/logo/v4/logo_minkabu.svg"
-        ],
-        "width": null,
-        "height": null,
+        "width": 1200,
+        "height": 670,
         "status": "ok"
       }
     },
     {
-      "id": "07",
-      "title": "中国株が急騰",
-      "text": "中国では、政府が市場安定化への取り組みを表明したことを受けて、株式市場が急騰しました。深セン株は7.2パーセント高、上海株は3.7パーセント高と、2年ぶりの大幅な上昇となりました。東京市場でも日経平均株価が2.1パーセント高の5万8711円で取引を終えています。",
-      "source_url": "https://news.skykiwi.com/world/gj/zh/2026-11-28/555673.shtml",
-      "source_name": "天維新聞",
-      "image_url": "https://oss.skykiwi.com/uploads/1/image/public/202611/20261128195717_mq4boeq1ph.webp",
+      "id": "03",
+      "title": "関文科相の問責否決",
+      "text": "議員会館で政治資金パーティーを開いていた問題をめぐり、関芳弘文部科学大臣に対する問責決議案は、先週金曜日に参議院で賛成120票、反対124票のわずか4票差で否決されました。ただ、与党内からも「さらなる説明が必要だ」との声が上がるなど、問題はくすぶり続けています。関大臣は2024年に計5回のパーティーで官僚を呼んでいたことを明らかにしており、みずから「丁寧に説明を重ねていきたい」と話しています。",
+      "source_url": "https://news.cube-soft.jp/article/4119412",
+      "source_name": "TBS NEWS DIG",
+      "image_url": "https://news.cube-soft.jp/assets/out/images/jnn/3119771.jpg",
       "image": {
-        "url": "https://oss.skykiwi.com/uploads/1/image/public/202611/20261128195717_mq4boeq1ph.webp",
+        "url": "https://news.cube-soft.jp/assets/out/images/jnn/3119771.jpg",
         "candidates": [
-          "https://oss.skykiwi.com/uploads/1/image/public/202611/20261128195717_mq4boeq1ph.webp",
-          "https://att13.skykiwi.com/images/facebook.jpg"
+          "https://news.cube-soft.jp/assets/out/images/jnn/3119771.jpg"
+        ],
+        "width": 1200,
+        "height": 675,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "04",
+      "title": "ゼレンスキー氏が停戦提案",
+      "text": "次に、世界の話題です。ウクライナのゼレンスキー大統領は、きのう、現在の前線で戦闘を停止し、ロシアとの外交交渉に入る用意があると表明しました。ロシアが領土からの撤退を拒んでいるためで、「非常に大きな妥協だ」と述べました。ただ、占領地に対するロシアの主権を認めるものではないとしています。トランプ大統領に外交努力の継続を求めましたが、ロシア側の回答はまだありません。",
+      "source_url": "https://www.cnfin.com/yw-lb/detail/20261129/4501848_1.html",
+      "source_name": "新華社",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://www.cnfin.com/static/image/ad/head_logo.png"
+        ],
+        "width": 246,
+        "height": 50,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "05",
+      "title": "スペイン総選挙 右派勝利",
+      "text": "スペインでは、きのう総選挙の投開票が行われ、暫定の集計で、中道右派の国民党が128から133議席で第1党となりました。極右政党ボックスは63から64議席と、2023年のほぼ倍に伸ばし、両党を合わせると過半数の176議席を上回る見通しです。サンチェス首相率いる社会労働党は110から116議席にとどまり、8年続いた左派政権が交代する可能性が高まっています。確定した集計は来月4日から7日にかけて行われます。",
+      "source_url": "https://zarknews.com/spain-votes-snap-election-far-right-first-time-since-franco-explained/",
+      "source_name": "Zark News",
+      "image_url": "https://zarknews.com/wp-content/uploads/2026/11/spain-ballot-boxes-madrid-polling-station.jpg",
+      "image": {
+        "url": "https://zarknews.com/wp-content/uploads/2026/11/spain-ballot-boxes-madrid-polling-station.jpg",
+        "candidates": [
+          "https://zarknews.com/wp-content/uploads/2026/11/spain-ballot-boxes-madrid-polling-station.jpg",
+          "https://zarknews.com/wp-content/uploads/2026/10/logo-icon-sm.webp"
+        ],
+        "width": 1200,
+        "height": 750,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "06",
+      "title": "台湾 脱原発撤廃を可決",
+      "text": "台湾では、おとといの統一地方選と同時に行われた住民投票で、民進党政権が掲げてきた脱原発政策の撤廃を求める案が、賛成多数で可決しました。賛成はおよそ740万票、反対はおよそ460万票で、成立に必要な有権者総数の4分の1を上回りました。台湾では去年5月にすべての原発が運転を停止していますが、頼政権は半導体産業などに必要な電力の確保のため、原発再稼働の手続きを進めています。",
+      "source_url": "https://topics.smt.docomo.ne.jp/article/asahi/nation/ASVCY2JHGVCYUHBI00JM",
+      "source_name": "朝日新聞",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://img.topics.smt.news.goo.ne.jp/-/20261125112023/img/dmenu_service-brand-logo_200x200.png",
+          "https://img.topics.smt.news.goo.ne.jp/-/20261125112023/img/dmenu_logo.png"
+        ],
+        "width": 200,
+        "height": 200,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "07",
+      "title": "OPECプラス 生産維持へ",
+      "text": "次に、経済と市場の話題です。OPECプラスは、きのうの会合で、来年1月から3月の原油の生産目標を現状維持とする方向で一致しました。加盟国の生産能力の評価は先送りし、3月以降の目標は来年6月までに決めるとしています。イラクなどが評価結果に異議を唱えたためで、声明には来年の生産枠は盛り込まれませんでした。アメリカとイランの情勢が原油の輸出に影響する中、市場の先行きには不透明感が残っています。",
+      "source_url": "https://boereport.com/2026/11/29/opec-agrees-to-delay-oil-capacity-assessment/",
+      "source_name": "ロイター",
+      "image_url": "https://boereport.com/wp-content/uploads/2017/09/opec.png",
+      "image": {
+        "url": "https://boereport.com/wp-content/uploads/2017/09/opec.png",
+        "candidates": [
+          "https://boereport.com/wp-content/uploads/2017/09/opec.png",
+          "https://boereport.com/wp-content/uploads/2023/08/x.svg"
         ],
         "width": null,
         "height": null,
@@ -151,45 +147,26 @@
     },
     {
       "id": "08",
-      "title": "OpenAIがアップル反訴",
-      "text": "次に、テクノロジーの話題です。AI開発のオープンAIは、アップルを相手取って反訴を起こしました。アップルが7月に営業秘密の持ち出しをめぐってオープンAIを訴えた裁判の中で、オープンAI側は、アップルこそ自社の営業秘密を元社員経由で手に入れ、共通の部品メーカーに圧力をかけたと主張しています。両社の対立は、AI搭載デバイスの開発競争を背景に深まっています。",
-      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source_name": "TechCrunch",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
-      "image": {
-        "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
-        "candidates": [
-          "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
-          "https://techcrunch.com/wp-content/uploads/2026/05/tc-lockup-hp.svg"
-        ],
-        "width": 1024,
-        "height": 697,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "09",
-      "title": "ラグビー日本敗れる",
-      "text": "続いて、スポーツの話題です。ラグビーのネーションズ選手権で、日本代表はウェールズ代表に10対40で敗れました。日本は前半を0対26で折り返し、終盤に2トライを返しましたが及びませんでした。日本は大会を1勝6敗で終えています。",
-      "source_url": "https://news.jp/i/1499429395269567146",
-      "source_name": "共同通信",
+      "title": "AIで系外惑星候補を発見",
+      "text": "次に、テクノロジーの話題です。アマチュアの天文家2人が、オープンAIのAIツールを使い、NASAが公開している過去の観測データから、系外惑星の候補を見つけました。ケプラー宇宙望遠鏡のおよそ10万個の恒星のデータからは200を超える信号が見つかり、そのうち2件はSETI研究所の天文学者が別の方法でも確認しました。別の天文家は、およそ1900万個の恒星のデータから49個の候補を挙げています。いずれもまだ惑星として確定したものではなく、今後の追加観測が待たれます。",
+      "source_url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "source_name": "The Decoder",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1499433411215311714/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1499433411215311714/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+          "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo_earth.png",
+          "https://the-decoder.com/wp-content/uploads/2025/05/avatar_jonathan_kemper_compressed-375x375.jpeg"
         ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
+        "width": 1376,
+        "height": 768,
+        "status": "rejected:small"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。大相撲の冬巡業が、きょう熊本県天草市から始まります。横綱・豊昇龍は初日から参加する予定です。以上です。よい一日を。",
+      "text": "今日の注目予定です。スペイン総選挙の確定集計に向けた動きや、OPECプラスの声明の詳細が注目されます。アメリカでは今夜、11月最終週の取引が始まり、週末の雇用統計が焦点となります。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
