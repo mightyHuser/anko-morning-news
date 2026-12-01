@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T04:44:11+09:00",
-  "main_text_sha256": "ece3e1097b628b89a5ba0f887610a2a4b2bc8b2696d5439082cfbd22b430f7c0",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T04:44:30+09:00",
+  "main_text_sha256": "fd652ecb126a4f2a40e37ae6d30c8de5591eb23fddc8d993f75834a86ae04036",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月1日火曜日の朝ニュースです。",
+      "text": "おはようございます。12月2日水曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,51 +22,51 @@
     },
     {
       "id": "01",
-      "title": "アリューシャン列島でM7.5",
-      "text": "まず、地震の情報です。30日正午ごろ、アメリカのアラスカ州アリューシャン列島でマグニチュード7.5の地震がありました。気象庁によりますと、日本の沿岸では若干の海面変動があるかもしれませんが、津波被害の心配はないということです。震源の近くで一時出された津波警報も、すでに解除されています。",
-      "source_url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/11/30/41489.html",
-      "source_name": "日本気象協会",
-      "image_url": "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/414/41489/main/20261130131042/large.jpg",
+      "title": "馬喰町駅で女性が死亡",
+      "text": "まず、国内の話題です。11月30日夕方、東京・中央区のJR馬喰町駅のホームで、電車を待っていた19歳の女子大学生が男に突き落とされ、入ってきた電車にはねられて死亡しました。警視庁は、20歳の中国籍の日本語学校生の男を現行犯逮捕しました。男は「ホームドアのない駅を選んだ」「女性なら誰でもよかった」と供述しているということで、警視庁は容疑を殺人に切り替えて調べています。",
+      "source_url": "https://news.infoseek.co.jp/article/yomiuri_20261201_gyt1t00189/",
+      "source_name": "読売新聞",
+      "image_url": null,
       "image": {
-        "url": "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/414/41489/main/20261130131042/large.jpg",
+        "url": null,
         "candidates": [
-          "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/414/41489/main/20261130131042/large.jpg",
-          "https://static.tenki.jp/static-images/radar/recent/japan-detail-small.jpg"
+          "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261201_gyt1t00189_0-enlarge.jpg",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
         ],
-        "width": 692,
-        "height": 518,
-        "status": "ok"
+        "width": 500,
+        "height": 347,
+        "status": "rejected:size"
       }
     },
     {
       "id": "02",
-      "title": "定数削減法案が特別委可決",
-      "text": "続いて、国内の話題です。衆議院の比例代表の定数を31削減する法案が、30日、衆院の政治改革特別委員会で可決されました。自民党、日本維新の会、国民民主党の賛成多数によるもので、きょう1日の衆院本会議で通過する見通しです。成立すれば比例の定数は176から145に、衆院全体の定数は465から434になります。",
-      "source_url": "https://news.infoseek.co.jp/article/kyodo_1500073876989395687/",
+      "title": "定数削減法案が衆院通過",
+      "text": "続いて、国会の話題です。衆議院の比例代表の定数を31削減する法案が、1日の衆院本会議で自民党、日本維新の会、国民民主党の賛成多数で可決され、衆院を通過しました。成立すれば比例の定数は176から145に、衆院全体の定数は465から434になります。法案は参議院に送られましたが、野党は審議入りに応じない構えで、12日の会期末が迫っています。",
+      "source_url": "https://news.infoseek.co.jp/article/kyodo_1500364165523800317/",
       "source_name": "共同通信",
-      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/kyodo/kyodo_1500073876989395687_0-enlarge.jpg",
+      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/kyodo/kyodo_1500364165523800317_0-enlarge.jpg",
       "image": {
-        "url": "https://media.image.infoseek.co.jp/isnews/photos/kyodo/kyodo_1500073876989395687_0-enlarge.jpg",
+        "url": "https://media.image.infoseek.co.jp/isnews/photos/kyodo/kyodo_1500364165523800317_0-enlarge.jpg",
         "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/kyodo/kyodo_1500073876989395687_0-enlarge.jpg",
+          "https://media.image.infoseek.co.jp/isnews/photos/kyodo/kyodo_1500364165523800317_0-enlarge.jpg",
           "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
         ],
         "width": 800,
-        "height": 524,
+        "height": 558,
         "status": "ok"
       }
     },
     {
       "id": "03",
-      "title": "日経平均が6万円台回復",
-      "text": "次に、経済と市場の話題です。30日の東京株式市場で、日経平均株価は前週末より1359円64銭高い6万70円75銭で取引を終え、2週間ぶりに6万円台を回復しました。前週末のアメリカ市場でのハイテク株高を受け、半導体やAI関連の銘柄を中心に買いが広がりました。トピックスも63.46ポイント高い3878.66でした。",
-      "source_url": "https://news.infoseek.co.jp/article/30reutersJAPAN_KBN3X50M6/",
-      "source_name": "ロイター",
+      "title": "書道が無形文化遺産に",
+      "text": "文化の話題です。1日、中国のアモイで開かれているユネスコの政府間委員会で、日本の「書道」が無形文化遺産に登録されることが決まりました。日本の無形文化遺産は、2024年の「伝統的酒造り」以来、24件目となります。筆や墨を使い、手書きで文字を表現する伝統が評価されました。",
+      "source_url": "https://news.infoseek.co.jp/article/jiji_2026120100882/",
+      "source_name": "時事通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/reuters/30reutersJAPAN_KBN3X50M6_0-enlarge.JPG",
+          "https://media.image.infoseek.co.jp/isnews/photos/jiji/jiji_2026120100882_0-enlarge.jpg",
           "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
         ],
         "width": 450,
@@ -76,114 +76,78 @@
     },
     {
       "id": "04",
-      "title": "ガソリンが大幅値上げ",
-      "text": "暮らしの話題です。政府のガソリン補助金の縮小を受け、札幌市では30日朝、レギュラーガソリンが1リットルあたり158円から167円に、一晩で9円値上がりしました。政府は12月から基準価格を毎月5円ずつ引き上げ、来年3月にかけて段階的に補助金を縮小する方針で、灯油の値上がりも見込まれています。",
-      "source_url": "https://www.uhb.jp/news/single.html?id=63966",
-      "source_name": "UHB北海道文化放送",
-      "image_url": "https://www.uhb.jp/news/data/63966/image.jpg?v=1796033545",
+      "title": "日経平均が4日続伸",
+      "text": "次に、経済と市場の話題です。1日の東京株式市場で、日経平均株価は前日比285円10銭高の6万355円85銭で取引を終え、4日続伸しました。前日のアメリカ市場でのハイテク株高を受け、AIや半導体関連の銘柄を中心に買いが広がりました。トピックスも26.35ポイント高い3905.01でした。",
+      "source_url": "https://news.jp/i/1500386580459324047",
+      "source_name": "共同通信",
+      "image_url": null,
       "image": {
-        "url": "https://www.uhb.jp/news/data/63966/image.jpg?v=1796033545",
+        "url": null,
         "candidates": [
-          "https://www.uhb.jp/news/data/63966/image.jpg?v=1796033545",
-          "https://www.uhb.jp/common/images/gheader_logo2023.svg"
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1500390719226168078/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1500390719226168078/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
         ],
-        "width": 1920,
-        "height": 1080,
-        "status": "ok"
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
       }
     },
     {
       "id": "05",
-      "title": "スペイン総選挙で右派勝利",
-      "text": "次に、世界の話題です。スペインで29日に行われた総選挙で、中道右派の国民党が132議席を獲得して第1党となり、反移民を掲げる極右政党ボックスの52議席と合わせて過半数を確保しました。8年ぶりの政権交代となる見通しで、サンチェス首相は敗北を認め、30日に党首の辞任を表明しました。",
-      "source_url": "https://www.reuters.com/jp/world/us/YZPZTQ5I6BMUHHOM76ZJL7CGYI-2026-11-30/",
-      "source_name": "ロイター",
+      "title": "NY市場は堅調な動き",
+      "text": "続いて、アメリカ市場の動きです。11月30日のニューヨーク市場は、ダウ平均が48ドル79セント高の5万823ドル73セント、ナスダック総合指数が349ポイント高の2万4479で取引を終えました。1日の取引は、日本時間の午前2時すぎの時点でダウが162ドル高、ナスダックが241ポイント高、半導体株指数が3.75パーセント高と堅調に推移しています。11月のISM製造業景気指数は55.4と予想を上回りました。一方、サウジアラビアとフーシ派の衝突が激化し、原油先物は4ドル以上値上がりしています。ニューヨーク市場の取引はまだ続いており、終値はこのあと決まります。",
+      "source_url": null,
+      "source_name": "",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [],
         "width": null,
         "height": null,
-        "status": "error:page:HTTPError"
+        "status": "none"
       }
     },
     {
       "id": "06",
-      "title": "NY市場は堅調な動き",
-      "text": "続いて、アメリカ市場の動きです。日本時間の午前2時すぎの時点で、ニューヨーク市場はダウ平均が小幅高、ナスダック総合指数が1%以上上昇し、半導体株指数は3%以上上がるなど堅調に推移しています。円相場は1ドル159円台で取引されています。ニューヨーク市場の取引はまだ続いており、終値はこのあと決まります。",
-      "source_url": "https://jp.tradingview.com/news/fisco:e8d53ba828457:0/",
-      "source_name": "フィスコ",
-      "image_url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "image": {
-        "url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-        "candidates": [
-          "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-          "https://static.tradingview.com/static/images/logo-preview.png",
-          "https://s3.tradingview.com/news/logo/fisco--theme-light.svg"
-        ],
-        "width": 1200,
-        "height": 630,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "07",
-      "title": "サカナAIが防衛子会社設立",
-      "text": "次に、テクノロジーの話題です。日本のAI企業サカナAIは、防衛や情報分析の分野に特化した子会社「サカナディフェンス」を11月27日付で設立したと、30日に発表しました。防衛に関わるデータを国内で安全に扱える体制を整え、防衛省などからの受注を目指す考えです。",
-      "source_url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555/",
-      "source_name": "ITmedia",
-      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2611/30/2000003555/10013233/2048",
-      "image": {
-        "url": "https://www.itmedia.co.jp/aiplus/article/ogp/2611/30/2000003555/10013233/2048",
-        "candidates": [
-          "https://www.itmedia.co.jp/aiplus/article/ogp/2611/30/2000003555/10013233/2048",
-          "https://www.itmedia.co.jp/common/images/logo/aiplus.svg"
-        ],
-        "width": 1200,
-        "height": 628,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "08",
-      "title": "イビデンが1715億円投資",
-      "text": "イビデンは、AI半導体向けのICパッケージ基板の生産能力を高めるため、岐阜県の大野事業場に1715億円を投じる設備投資を決めました。AI需要の拡大を受けた国内の半導体関連投資が、相次いでいます。",
-      "source_url": "https://note.com/gifted_ixora801/n/n8bd9874c6b21",
-      "source_name": "たにぴょん総研",
-      "image_url": "https://assets.st-note.com/production/uploads/images/342839137/rectangle_large_type_2_ce00588de1a2dfbd69a7a875fa7ebc36.png?fit=bounds&amp;quality=85&amp;width=1280",
-      "image": {
-        "url": "https://assets.st-note.com/production/uploads/images/342839137/rectangle_large_type_2_ce00588de1a2dfbd69a7a875fa7ebc36.png?fit=bounds&amp;quality=85&amp;width=1280",
-        "candidates": [
-          "https://assets.st-note.com/production/uploads/images/342839137/rectangle_large_type_2_ce00588de1a2dfbd69a7a875fa7ebc36.png?fit=bounds&amp;quality=85&amp;width=1280",
-          "https://assets.st-note.com/production/uploads/images/342839137/rectangle_large_type_2_ce00588de1a2dfbd69a7a875fa7ebc36.png?width=1200"
-        ],
-        "width": 1733,
-        "height": 907,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "09",
-      "title": "液体のまま光る蛍光液体",
-      "text": "次に、科学の話題です。岐阜大学などの研究チームが、液体のまま明るく光る蛍光液体を開発しました。蛍光の効率を示す量子収率は80パーセントとこれまでの最高値を上回り、400度を超えても分解しない高い耐久性があるということです。曲がる光デバイスや宇宙機器などへの応用が期待されています。",
-      "source_url": "https://home.kingsoft.jp/news/pr/prwire/202611190596.html",
-      "source_name": "岐阜大学",
+      "title": "中朝首脳会談を実施",
+      "text": "次に、世界の話題です。北朝鮮の金正恩総書記が1日、初めて国賓として中国を訪問し、北京の人民大会堂で習近平国家主席と会談しました。北朝鮮の最高指導者が国賓として訪中するのは44年ぶりです。金総書記は中国を「最も信頼できる隣国」と述べ、両首脳は関係の強化で一致しました。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/1/1661849",
+      "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://image.kingsoft.jp/starthome/prwire/2026-11-20/de04608fd868b8be08872d9163bdd402_md.jpg",
-          "https://www.facebook.com/tr?id=1789383117955846&ev=PageView&noscript=1"
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1661849/main/photo/tm6b0ebf36_8de9d40f0.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": 290,
-        "height": 163,
-        "status": "rejected:type"
+        "width": 450,
+        "height": 312,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "07",
+      "title": "アンソロピックが学習延期",
+      "text": "次に、テクノロジーの話題です。アメリカのAI企業アンソロピックは、次期AIモデルの事前学習の開始を少なくとも6週間延期し、来年1月にすると発表しました。安全性とセキュリティの水準を高めるための自主的な措置で、アモデイCEOは、AI開発のペースを調整すべきだと訴えています。",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+      "source_name": "ITmedia NEWS",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/01/2000003577/10013296/2048",
+      "image": {
+        "url": "https://www.itmedia.co.jp/news/article/ogp/2612/01/2000003577/10013296/2048",
+        "candidates": [
+          "https://www.itmedia.co.jp/news/article/ogp/2612/01/2000003577/10013296/2048",
+          "https://www.itmedia.co.jp/common/images/logo/itmedia_news.svg"
+        ],
+        "width": 1146,
+        "height": 600,
+        "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "最後に、今日の注目予定です。衆議院本会議で定数削減法案の採決が行われ、通過する見通しです。また、ニューヨーク市場の終値もこのあと明らかになります。以上です。よい一日を。",
+      "text": "最後に、今日の注目予定です。衆院を通過した定数削減法案をめぐり、参議院での審議入りに向けた与野党の駆け引きが焦点となります。また、ニューヨーク市場の終値もこのあと明らかになります。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
