@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T04:44:30+09:00",
-  "main_text_sha256": "fd652ecb126a4f2a40e37ae6d30c8de5591eb23fddc8d993f75834a86ae04036",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T04:42:15+09:00",
+  "main_text_sha256": "24c0a2fad76f02db2c943a331ec9a9957a154426382243a3e2fc2f685513d298",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月2日水曜日の朝ニュースです。",
+      "text": "おはようございます。12月3日木曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,70 +22,69 @@
     },
     {
       "id": "01",
-      "title": "馬喰町駅で女性が死亡",
-      "text": "まず、国内の話題です。11月30日夕方、東京・中央区のJR馬喰町駅のホームで、電車を待っていた19歳の女子大学生が男に突き落とされ、入ってきた電車にはねられて死亡しました。警視庁は、20歳の中国籍の日本語学校生の男を現行犯逮捕しました。男は「ホームドアのない駅を選んだ」「女性なら誰でもよかった」と供述しているということで、警視庁は容疑を殺人に切り替えて調べています。",
-      "source_url": "https://news.infoseek.co.jp/article/yomiuri_20261201_gyt1t00189/",
-      "source_name": "読売新聞",
+      "title": "バフェット氏が死去",
+      "text": "まず、世界の経済界から大きなニュースです。投資の神様として知られたアメリカの投資家、ウォーレン・バフェット氏が、現地時間の1日、96歳で亡くなりました。バークシャー・ハサウェイが発表しました。バフェット氏は、60年以上にわたり同社を率い、割安な株を長く持ち続けるバリュー投資で世界有数の資産を築き、オマハの賢人と呼ばれました。2025年末に最高経営責任者を退き、今年9月には会長も退いて名誉会長となっていました。ビル・ゲイツ氏ら経済界の指導者から、追悼の言葉が相次いでいます。",
+      "source_url": "https://forbesjapan.com/articles/detail/109183?read_more=1",
+      "source_name": "Forbes JAPAN",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261201_gyt1t00189_0-enlarge.jpg",
-          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
+          "https://static.forbesjapan.com/asset/frontend/img/logo_menu_30.png?w=39"
         ],
-        "width": 500,
-        "height": 347,
-        "status": "rejected:size"
+        "width": 43,
+        "height": 44,
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "02",
-      "title": "定数削減法案が衆院通過",
-      "text": "続いて、国会の話題です。衆議院の比例代表の定数を31削減する法案が、1日の衆院本会議で自民党、日本維新の会、国民民主党の賛成多数で可決され、衆院を通過しました。成立すれば比例の定数は176から145に、衆院全体の定数は465から434になります。法案は参議院に送られましたが、野党は審議入りに応じない構えで、12日の会期末が迫っています。",
-      "source_url": "https://news.infoseek.co.jp/article/kyodo_1500364165523800317/",
-      "source_name": "共同通信",
-      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/kyodo/kyodo_1500364165523800317_0-enlarge.jpg",
+      "title": "イラン合意否定と原油急伸",
+      "text": "次に、中東情勢の話題です。トランプ大統領は1日、イランとの合意はもはや求めないと述べました。同じ日、イラン革命防衛隊は、ホルムズ海峡でタンカー3隻が機雷に触れたと主張しましたが、第三者による確認はありません。緊張の高まりを受けて原油価格は急伸し、北海ブレントは1バレル94ドル79セント、WTIは86ドル41セントと、ともに5パーセント近く値上がりしました。",
+      "source_url": "https://www.fxbrokertrust.com/insights/trump-says-us-no-longer-seeks-iran-deal-oil-jumps-near-5",
+      "source_name": "FXBrokerTrust",
+      "image_url": "https://www.fxbrokertrust.com/static/pic/news-covers/%E7%89%B9%E6%9C%97%E6%99%AE/691b07d86b8e45156f33e0b4_m.jpg",
       "image": {
-        "url": "https://media.image.infoseek.co.jp/isnews/photos/kyodo/kyodo_1500364165523800317_0-enlarge.jpg",
+        "url": "https://www.fxbrokertrust.com/static/pic/news-covers/%E7%89%B9%E6%9C%97%E6%99%AE/691b07d86b8e45156f33e0b4_m.jpg",
         "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/kyodo/kyodo_1500364165523800317_0-enlarge.jpg",
-          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
+          "https://www.fxbrokertrust.com/static/pic/news-covers/%E7%89%B9%E6%9C%97%E6%99%AE/691b07d86b8e45156f33e0b4_m.jpg",
+          "https://www.fxbrokertrust.com/static/pic/news-covers/特朗普/691b07d86b8e45156f33e0b4_m.jpg"
         ],
-        "width": 800,
-        "height": 558,
+        "width": 1024,
+        "height": 683,
         "status": "ok"
       }
     },
     {
       "id": "03",
-      "title": "書道が無形文化遺産に",
-      "text": "文化の話題です。1日、中国のアモイで開かれているユネスコの政府間委員会で、日本の「書道」が無形文化遺産に登録されることが決まりました。日本の無形文化遺産は、2024年の「伝統的酒造り」以来、24件目となります。筆や墨を使い、手書きで文字を表現する伝統が評価されました。",
-      "source_url": "https://news.infoseek.co.jp/article/jiji_2026120100882/",
-      "source_name": "時事通信",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/jiji/jiji_2026120100882_0-enlarge.jpg",
-          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
-        ],
-        "width": 450,
-        "height": 300,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "04",
-      "title": "日経平均が4日続伸",
-      "text": "次に、経済と市場の話題です。1日の東京株式市場で、日経平均株価は前日比285円10銭高の6万355円85銭で取引を終え、4日続伸しました。前日のアメリカ市場でのハイテク株高を受け、AIや半導体関連の銘柄を中心に買いが広がりました。トピックスも26.35ポイント高い3905.01でした。",
-      "source_url": "https://news.jp/i/1500386580459324047",
+      "title": "原油調達多角化法が成立",
+      "text": "国内の話題です。原油の調達先を多角化する法律が、2日の参議院本会議で可決、成立しました。ホルムズ海峡を通らないルートで原油を輸入する企業に、増加したコストを交付金で補う仕組みです。日本の原油輸入の9割以上がホルムズ海峡を経由しており、中東情勢の悪化に備えて供給網を強くするねらいがあります。なお、ガソリン価格の補助金は、きょう3日から縮小されます。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/2/1662213",
       "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1500390719226168078/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1500390719226168078/origin_1.jpg",
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1662213/main/photo/tm6b0f9d6f_501c118b0.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
+        ],
+        "width": 450,
+        "height": 272,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "04",
+      "title": "スマホ令状は違法と初判断",
+      "text": "続いて、司法の話題です。捜査機関が容疑者にスマートフォンのデータ提供を命じる電磁的記録提供命令をめぐり、最高裁判所は、持ち主にロック解除だけをさせて、データの抽出は捜査機関が行う前提で出された令状は違法だとする、初めての判断を示しました。警察庁は全国の警察に対し、こうした令状の請求を当面見合わせるよう連絡しました。",
+      "source_url": "https://news.jp/i/1500674459526037788",
+      "source_name": "共同通信",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1500695380354285783/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1500695380354285783/origin_1.jpg",
           "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
         ],
         "width": 400,
@@ -95,59 +94,63 @@
     },
     {
       "id": "05",
-      "title": "NY市場は堅調な動き",
-      "text": "続いて、アメリカ市場の動きです。11月30日のニューヨーク市場は、ダウ平均が48ドル79セント高の5万823ドル73セント、ナスダック総合指数が349ポイント高の2万4479で取引を終えました。1日の取引は、日本時間の午前2時すぎの時点でダウが162ドル高、ナスダックが241ポイント高、半導体株指数が3.75パーセント高と堅調に推移しています。11月のISM製造業景気指数は55.4と予想を上回りました。一方、サウジアラビアとフーシ派の衝突が激化し、原油先物は4ドル以上値上がりしています。ニューヨーク市場の取引はまだ続いており、終値はこのあと決まります。",
-      "source_url": null,
-      "source_name": "",
+      "title": "日経平均が5日続伸",
+      "text": "次に、経済と市場の話題です。2日の東京株式市場で、日経平均株価は前日比276円88銭高の6万632円73銭で取引を終え、5日続伸しました。前日のアメリカ市場での半導体株高を受けて、AI関連株を中心に買いが広がり、一時は1400円以上値上がりする場面もありました。ただ後場は上げ幅を縮めました。",
+      "source_url": "https://news.infoseek.co.jp/article/02reutersJAPAN_KBN3X70PT/",
+      "source_name": "ロイター",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "none"
+        "candidates": [
+          "https://media.image.infoseek.co.jp/isnews/photos/reuters/02reutersJAPAN_KBN3X70PT_0-enlarge.JPG",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
+        ],
+        "width": 450,
+        "height": 308,
+        "status": "rejected:size"
       }
     },
     {
       "id": "06",
-      "title": "中朝首脳会談を実施",
-      "text": "次に、世界の話題です。北朝鮮の金正恩総書記が1日、初めて国賓として中国を訪問し、北京の人民大会堂で習近平国家主席と会談しました。北朝鮮の最高指導者が国賓として訪中するのは44年ぶりです。金総書記は中国を「最も信頼できる隣国」と述べ、両首脳は関係の強化で一致しました。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/1/1661849",
-      "source_name": "共同通信",
-      "image_url": null,
+      "title": "NY市場はダウ高・ナスダック安",
+      "text": "続いて、アメリカ市場の動きです。日本時間の午前3時ごろ、ニューヨーク市場の取引はまだ続いています。この時間のダウ平均は400ドルあまり高く、S&P500も小幅に上昇しています。一方、ナスダック総合指数は小幅に下落しています。エヌビディアのフアンCEOが、中国への半導体転用を議会で認めたとの報道を受け、エヌビディア株は3パーセント近く下げています。11月のADP雇用統計は、民間雇用者数が7万6000人増と、予想の8万人をやや下回りました。米国の長期金利は5パーセント台で推移し、円相場は1ドル160円台後半となっています。ニューヨーク市場の終値は、このあと決まります。",
+      "source_url": "https://firstfeednews.com/2026/12/02/market-midday-dec-2-2026/",
+      "source_name": "First Feed News",
+      "image_url": "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-2-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
       "image": {
-        "url": null,
+        "url": "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-2-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
         "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1661849/main/photo/tm6b0ebf36_8de9d40f0.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
+          "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-2-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
+          "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-2-2026-share.jpg?fit=1200%2C630&amp;ssl=1",
+          "https://www.facebook.com/tr?id=1976145960026232&ev=PageView&noscript=1"
         ],
-        "width": 450,
-        "height": 312,
-        "status": "rejected:keyword"
+        "width": 1200,
+        "height": 630,
+        "status": "ok"
       }
     },
     {
       "id": "07",
-      "title": "アンソロピックが学習延期",
-      "text": "次に、テクノロジーの話題です。アメリカのAI企業アンソロピックは、次期AIモデルの事前学習の開始を少なくとも6週間延期し、来年1月にすると発表しました。安全性とセキュリティの水準を高めるための自主的な措置で、アモデイCEOは、AI開発のペースを調整すべきだと訴えています。",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
-      "source_name": "ITmedia NEWS",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/01/2000003577/10013296/2048",
+      "title": "NECが災害対応AIを開発",
+      "text": "次に、テクノロジーの話題です。NECは2日、衛星やドローンから得たデータを統合・分析し、災害対応に必要な情報を自律的に取得するAI技術を開発したと発表しました。救援ルートの決定などに必要な情報を、被災状況の変化に合わせて優先度をつけて集め、広域の被災状況の把握にかかる時間を、従来の日単位から時間単位に短縮するとしています。2027年度に一部機能の提供を始める予定です。",
+      "source_url": "https://news.mynavi.jp/techplus/article/20261202-5462394/",
+      "source_name": "マイナビ TECH+",
+      "image_url": "https://news.mynavi.jp/techplus/article/20261202-5462394/ogp_images/ogp.jpg",
       "image": {
-        "url": "https://www.itmedia.co.jp/news/article/ogp/2612/01/2000003577/10013296/2048",
+        "url": "https://news.mynavi.jp/techplus/article/20261202-5462394/ogp_images/ogp.jpg",
         "candidates": [
-          "https://www.itmedia.co.jp/news/article/ogp/2612/01/2000003577/10013296/2048",
-          "https://www.itmedia.co.jp/common/images/logo/itmedia_news.svg"
+          "https://news.mynavi.jp/techplus/article/20261202-5462394/ogp_images/ogp.jpg",
+          "https://news.mynavi.jp/images/techplus/logo-tech.png"
         ],
-        "width": 1146,
-        "height": 600,
+        "width": 1200,
+        "height": 630,
         "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "最後に、今日の注目予定です。衆院を通過した定数削減法案をめぐり、参議院での審議入りに向けた与野党の駆け引きが焦点となります。また、ニューヨーク市場の終値もこのあと明らかになります。以上です。よい一日を。",
+      "text": "最後に、今日の注目予定です。佐賀県知事選挙がきょう告示されます。国会では、消費税の減税関連法案を審議する参議院の特別委員会で参考人質疑が行われます。今夜は、円安が進むなか、片山財務大臣とアメリカのベッセント財務長官のオンライン会談も予定されています。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
