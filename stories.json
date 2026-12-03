@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T04:42:15+09:00",
-  "main_text_sha256": "24c0a2fad76f02db2c943a331ec9a9957a154426382243a3e2fc2f685513d298",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T04:42:30+09:00",
+  "main_text_sha256": "4084e8fc2beaa2da405869a64f271ef873ca33f3578939ac3548ef73d5592cfb",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月3日木曜日の朝ニュースです。",
+      "text": "おはようございます。12月4日金曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,106 +22,100 @@
     },
     {
       "id": "01",
-      "title": "バフェット氏が死去",
-      "text": "まず、世界の経済界から大きなニュースです。投資の神様として知られたアメリカの投資家、ウォーレン・バフェット氏が、現地時間の1日、96歳で亡くなりました。バークシャー・ハサウェイが発表しました。バフェット氏は、60年以上にわたり同社を率い、割安な株を長く持ち続けるバリュー投資で世界有数の資産を築き、オマハの賢人と呼ばれました。2025年末に最高経営責任者を退き、今年9月には会長も退いて名誉会長となっていました。ビル・ゲイツ氏ら経済界の指導者から、追悼の言葉が相次いでいます。",
-      "source_url": "https://forbesjapan.com/articles/detail/109183?read_more=1",
-      "source_name": "Forbes JAPAN",
-      "image_url": null,
+      "title": "タイ商業施設で銃撃",
+      "text": "まず、タイで起きた銃撃事件です。3日夕方、タイ中部スパンブリー県の商業施設で、20歳の男が銃を乱射し、妊娠2か月の26歳の女性が死亡、10歳の男の子がけがをしました。容疑者の男はその場で拘束されました。タイ警察は、家庭内の問題によるストレスが動機とみて調べています。",
+      "source_url": "https://news.infoseek.co.jp/article/tbs_3133224/",
+      "source_name": "TBS",
+      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/tbs/tbs_3133224_0-enlarge.jpg",
       "image": {
-        "url": null,
+        "url": "https://media.image.infoseek.co.jp/isnews/photos/tbs/tbs_3133224_0-enlarge.jpg",
         "candidates": [
-          "https://static.forbesjapan.com/asset/frontend/img/logo_menu_30.png?w=39"
+          "https://media.image.infoseek.co.jp/isnews/photos/tbs/tbs_3133224_0-enlarge.jpg",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
         ],
-        "width": 43,
-        "height": 44,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "02",
-      "title": "イラン合意否定と原油急伸",
-      "text": "次に、中東情勢の話題です。トランプ大統領は1日、イランとの合意はもはや求めないと述べました。同じ日、イラン革命防衛隊は、ホルムズ海峡でタンカー3隻が機雷に触れたと主張しましたが、第三者による確認はありません。緊張の高まりを受けて原油価格は急伸し、北海ブレントは1バレル94ドル79セント、WTIは86ドル41セントと、ともに5パーセント近く値上がりしました。",
-      "source_url": "https://www.fxbrokertrust.com/insights/trump-says-us-no-longer-seeks-iran-deal-oil-jumps-near-5",
-      "source_name": "FXBrokerTrust",
-      "image_url": "https://www.fxbrokertrust.com/static/pic/news-covers/%E7%89%B9%E6%9C%97%E6%99%AE/691b07d86b8e45156f33e0b4_m.jpg",
-      "image": {
-        "url": "https://www.fxbrokertrust.com/static/pic/news-covers/%E7%89%B9%E6%9C%97%E6%99%AE/691b07d86b8e45156f33e0b4_m.jpg",
-        "candidates": [
-          "https://www.fxbrokertrust.com/static/pic/news-covers/%E7%89%B9%E6%9C%97%E6%99%AE/691b07d86b8e45156f33e0b4_m.jpg",
-          "https://www.fxbrokertrust.com/static/pic/news-covers/特朗普/691b07d86b8e45156f33e0b4_m.jpg"
-        ],
-        "width": 1024,
-        "height": 683,
+        "width": 1200,
+        "height": 675,
         "status": "ok"
       }
     },
     {
-      "id": "03",
-      "title": "原油調達多角化法が成立",
-      "text": "国内の話題です。原油の調達先を多角化する法律が、2日の参議院本会議で可決、成立しました。ホルムズ海峡を通らないルートで原油を輸入する企業に、増加したコストを交付金で補う仕組みです。日本の原油輸入の9割以上がホルムズ海峡を経由しており、中東情勢の悪化に備えて供給網を強くするねらいがあります。なお、ガソリン価格の補助金は、きょう3日から縮小されます。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/2/1662213",
+      "id": "02",
+      "title": "ネパール土石流の死者認定",
+      "text": "次に、ネパールの土石流災害の続報です。ネパール政府は2日、今年8月にネパールと中国の国境地帯で起きた大規模な土石流で、行方不明になっていた5285人のうち、3915人の死亡を認定したと発表しました。死者はこれまでに確認された1464人と合わせ、5000人を超えるおそれがあります。行方が分からない大阪の日本人家族5人は、含まれていません。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/3/1662376",
       "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1662213/main/photo/tm6b0f9d6f_501c118b0.jpg",
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1662376/main/photo/tm6b1088f2_0d58a77a0.jpg",
           "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": 450,
-        "height": 272,
+        "width": 640,
+        "height": 360,
         "status": "rejected:keyword"
       }
     },
     {
-      "id": "04",
-      "title": "スマホ令状は違法と初判断",
-      "text": "続いて、司法の話題です。捜査機関が容疑者にスマートフォンのデータ提供を命じる電磁的記録提供命令をめぐり、最高裁判所は、持ち主にロック解除だけをさせて、データの抽出は捜査機関が行う前提で出された令状は違法だとする、初めての判断を示しました。警察庁は全国の警察に対し、こうした令状の請求を当面見合わせるよう連絡しました。",
-      "source_url": "https://news.jp/i/1500674459526037788",
+      "id": "03",
+      "title": "海外同性婚は国内でも有効",
+      "text": "国内の話題です。フランスで結婚した日本人とフランス人の女性同性カップルについて、神戸家庭裁判所尼崎支部は、1日付の家事審判で婚姻は有効に成立していると判断しました。弁護団によりますと、海外で結婚した同性カップルについて、日本の戸籍法上も婚姻関係が成立すると認めた司法判断は、初めてとみられます。",
+      "source_url": "https://news.infoseek.co.jp/article/kyodo_1501212071901987116/",
       "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1500695380354285783/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1500695380354285783/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+          "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_poli-soci-1.0.png",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
         ],
-        "width": 400,
-        "height": 210,
+        "width": 203,
+        "height": 120,
         "status": "rejected:size"
       }
     },
     {
-      "id": "05",
-      "title": "日経平均が5日続伸",
-      "text": "次に、経済と市場の話題です。2日の東京株式市場で、日経平均株価は前日比276円88銭高の6万632円73銭で取引を終え、5日続伸しました。前日のアメリカ市場での半導体株高を受けて、AI関連株を中心に買いが広がり、一時は1400円以上値上がりする場面もありました。ただ後場は上げ幅を縮めました。",
-      "source_url": "https://news.infoseek.co.jp/article/02reutersJAPAN_KBN3X70PT/",
+      "id": "04",
+      "title": "日米財務相が円安協議",
+      "text": "続いて、為替の話題です。3日夜、片山財務大臣はアメリカのベッセント財務長官とオンラインで会談し、円相場の見通しや為替市場の動向について協議しました。円相場は2日に一時、1ドル161円台半ばまで進み、約4か月ぶりの円安水準となっていました。片山大臣は、急激で一方的な円安には果断な措置を取ると述べています。",
+      "source_url": "https://www.reuters.com/jp/opinion/ETCAHH2QPBNFDF3JDOSJFMUTCQ-2026-12-03/",
       "source_name": "ロイター",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/reuters/02reutersJAPAN_KBN3X70PT_0-enlarge.JPG",
-          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
-        ],
-        "width": 450,
-        "height": 308,
-        "status": "rejected:size"
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
+      }
+    },
+    {
+      "id": "05",
+      "title": "日経平均が6日続伸",
+      "text": "次に、経済と市場の話題です。3日の東京株式市場で、日経平均株価は前日比977円17銭高の6万1609円90銭で取引を終え、6日続伸しました。前日のアメリカ市場でのダウ平均の上昇と円安を背景に、AIや半導体関連株を中心に幅広い銘柄が買われました。",
+      "source_url": "https://minkabu.jp/news/4678055",
+      "source_name": "みんかぶ",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
       }
     },
     {
       "id": "06",
-      "title": "NY市場はダウ高・ナスダック安",
-      "text": "続いて、アメリカ市場の動きです。日本時間の午前3時ごろ、ニューヨーク市場の取引はまだ続いています。この時間のダウ平均は400ドルあまり高く、S&P500も小幅に上昇しています。一方、ナスダック総合指数は小幅に下落しています。エヌビディアのフアンCEOが、中国への半導体転用を議会で認めたとの報道を受け、エヌビディア株は3パーセント近く下げています。11月のADP雇用統計は、民間雇用者数が7万6000人増と、予想の8万人をやや下回りました。米国の長期金利は5パーセント台で推移し、円相場は1ドル160円台後半となっています。ニューヨーク市場の終値は、このあと決まります。",
-      "source_url": "https://firstfeednews.com/2026/12/02/market-midday-dec-2-2026/",
+      "title": "NY市場は高安まちまち",
+      "text": "続いて、アメリカ市場の動きです。日本時間の午前3時ごろ、ニューヨーク市場の取引はまだ続いています。この時間、ダウ平均は140ドルあまり安く、S&P500は小幅に上昇、ナスダック総合指数は0.5パーセントあまり高くなっています。エヌビディアのフアンCEOは上院銀行委員会で証言し、チップを積んだコンピューターが中国に密輸されていると認めました。エヌビディア株は一時3.7パーセント下げましたが、持ち直しています。AIが暗号を解読するおそれがあるとの警告を受けて、ビットコインは急落しています。ニューヨーク市場の終値は、このあと決まります。",
+      "source_url": "https://firstfeednews.com/2026/12/03/market-midday-dec-3-2026/",
       "source_name": "First Feed News",
-      "image_url": "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-2-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
+      "image_url": "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-3-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
       "image": {
-        "url": "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-2-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
+        "url": "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-3-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
         "candidates": [
-          "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-2-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
-          "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-2-2026-share.jpg?fit=1200%2C630&amp;ssl=1",
+          "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-3-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
+          "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-3-2026-share.jpg?fit=1200%2C630&amp;ssl=1",
           "https://www.facebook.com/tr?id=1976145960026232&ev=PageView&noscript=1"
         ],
         "width": 1200,
@@ -131,26 +125,46 @@
     },
     {
       "id": "07",
-      "title": "NECが災害対応AIを開発",
-      "text": "次に、テクノロジーの話題です。NECは2日、衛星やドローンから得たデータを統合・分析し、災害対応に必要な情報を自律的に取得するAI技術を開発したと発表しました。救援ルートの決定などに必要な情報を、被災状況の変化に合わせて優先度をつけて集め、広域の被災状況の把握にかかる時間を、従来の日単位から時間単位に短縮するとしています。2027年度に一部機能の提供を始める予定です。",
-      "source_url": "https://news.mynavi.jp/techplus/article/20261202-5462394/",
-      "source_name": "マイナビ TECH+",
-      "image_url": "https://news.mynavi.jp/techplus/article/20261202-5462394/ogp_images/ogp.jpg",
+      "title": "ウーバーに独禁法の疑い",
+      "text": "続いて、国内企業の話題です。ウーバーイーツジャパンが、飲食店に手数料の引き下げと引き換えに専属契約を結ぶよう提案していたとして、公正取引委員会が同社や加盟店に事情を聴いていることが分かりました。店頭と同じ価格で商品を届けるサービスをめぐるもので、独占禁止法に抵触するおそれがあるとみて、実態を調べています。",
+      "source_url": "https://news.jp/i/1501063682873639647",
+      "source_name": "共同通信",
+      "image_url": null,
       "image": {
-        "url": "https://news.mynavi.jp/techplus/article/20261202-5462394/ogp_images/ogp.jpg",
+        "url": null,
         "candidates": [
-          "https://news.mynavi.jp/techplus/article/20261202-5462394/ogp_images/ogp.jpg",
-          "https://news.mynavi.jp/images/techplus/logo-tech.png"
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1501083910149768011/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1501083910149768011/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
         ],
-        "width": 1200,
-        "height": 630,
-        "status": "ok"
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "08",
+      "title": "グーグルが大型DC新設",
+      "text": "次に、テクノロジーの話題です。アメリカのグーグルは2日、南部ジョージア州に170億ドル、およそ2兆7000億円を投じて、データセンターを新設すると発表しました。AIの普及でデータセンター建設が相次ぎ、電気料金の上昇への懸念が広がっているため、家庭の電気代負担を軽くする支援策も打ち出しました。",
+      "source_url": "https://news.jp/i/1500989411046523624",
+      "source_name": "共同通信",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1501075985041752188/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1501075985041752188/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+        ],
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "最後に、今日の注目予定です。佐賀県知事選挙がきょう告示されます。国会では、消費税の減税関連法案を審議する参議院の特別委員会で参考人質疑が行われます。今夜は、円安が進むなか、片山財務大臣とアメリカのベッセント財務長官のオンライン会談も予定されています。以上です。よい一日を。",
+      "text": "最後に、今日の注目予定です。今夜8時からは、楽天スーパーSALEが始まります。コミックマーケット109の抽選結果も、きょう発表されます。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
