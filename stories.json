@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T04:42:30+09:00",
-  "main_text_sha256": "4084e8fc2beaa2da405869a64f271ef873ca33f3578939ac3548ef73d5592cfb",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T04:43:05+09:00",
+  "main_text_sha256": "dfd86883ece74bdbc785c94c688545a4f7f8b9b565d5ea8e52632ee64c74fc94",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月4日金曜日の朝ニュースです。",
+      "text": "おはようございます。12月5日土曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,63 +22,27 @@
     },
     {
       "id": "01",
-      "title": "タイ商業施設で銃撃",
-      "text": "まず、タイで起きた銃撃事件です。3日夕方、タイ中部スパンブリー県の商業施設で、20歳の男が銃を乱射し、妊娠2か月の26歳の女性が死亡、10歳の男の子がけがをしました。容疑者の男はその場で拘束されました。タイ警察は、家庭内の問題によるストレスが動機とみて調べています。",
-      "source_url": "https://news.infoseek.co.jp/article/tbs_3133224/",
-      "source_name": "TBS",
-      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/tbs/tbs_3133224_0-enlarge.jpg",
+      "title": "日経平均が1665円安",
+      "text": "まず、東京株式市場の話題です。4日の日経平均株価は、前日比1665円17銭安の5万9944円73銭で取引を終え、7営業日ぶりに反落し、終値で6万円を割り込みました。朝方は6万2000円台に乗せる場面もありましたが、アメリカのオープンAIの売上高が社内の目標に届かないペースだとの報道が伝わると、ソフトバンクグループなどAIや半導体関連株に売りが広がり、下げ幅は一時1800円を超えました。TOPIXも1.73パーセント安の3916.37でした。6日続伸で積み上げた4598円のうち、3分の1強を1日で失った形です。",
+      "source_url": "https://www.oanda.jp/lab-education/market_news/20261204_nikkei_60000_drop/",
+      "source_name": "OANDA証券",
+      "image_url": "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/12/20261204_nikkei_60000_drop-20261204171515.png",
       "image": {
-        "url": "https://media.image.infoseek.co.jp/isnews/photos/tbs/tbs_3133224_0-enlarge.jpg",
+        "url": "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/12/20261204_nikkei_60000_drop-20261204171515.png",
         "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/tbs/tbs_3133224_0-enlarge.jpg",
-          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
+          "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/12/20261204_nikkei_60000_drop-20261204171515.png",
+          "https://www.oanda.jp/lab-education/wp-content/themes/lab_education/image/logo-lab_top.svg?c4b0d0e25e021c8acdd4f5d686ce68eb"
         ],
         "width": 1200,
-        "height": 675,
+        "height": 630,
         "status": "ok"
       }
     },
     {
       "id": "02",
-      "title": "ネパール土石流の死者認定",
-      "text": "次に、ネパールの土石流災害の続報です。ネパール政府は2日、今年8月にネパールと中国の国境地帯で起きた大規模な土石流で、行方不明になっていた5285人のうち、3915人の死亡を認定したと発表しました。死者はこれまでに確認された1464人と合わせ、5000人を超えるおそれがあります。行方が分からない大阪の日本人家族5人は、含まれていません。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/3/1662376",
-      "source_name": "共同通信",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1662376/main/photo/tm6b1088f2_0d58a77a0.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
-        ],
-        "width": 640,
-        "height": 360,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "03",
-      "title": "海外同性婚は国内でも有効",
-      "text": "国内の話題です。フランスで結婚した日本人とフランス人の女性同性カップルについて、神戸家庭裁判所尼崎支部は、1日付の家事審判で婚姻は有効に成立していると判断しました。弁護団によりますと、海外で結婚した同性カップルについて、日本の戸籍法上も婚姻関係が成立すると認めた司法判断は、初めてとみられます。",
-      "source_url": "https://news.infoseek.co.jp/article/kyodo_1501212071901987116/",
-      "source_name": "共同通信",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_poli-soci-1.0.png",
-          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
-        ],
-        "width": 203,
-        "height": 120,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "04",
-      "title": "日米財務相が円安協議",
-      "text": "続いて、為替の話題です。3日夜、片山財務大臣はアメリカのベッセント財務長官とオンラインで会談し、円相場の見通しや為替市場の動向について協議しました。円相場は2日に一時、1ドル161円台半ばまで進み、約4か月ぶりの円安水準となっていました。片山大臣は、急激で一方的な円安には果断な措置を取ると述べています。",
-      "source_url": "https://www.reuters.com/jp/opinion/ETCAHH2QPBNFDF3JDOSJFMUTCQ-2026-12-03/",
+      "title": "米雇用は予想外の減少",
+      "text": "次に、アメリカの雇用統計です。アメリカ労働省が4日に発表した11月の雇用統計では、農業以外の就業者数が前の月から6000人減り、市場予想の9万人増を大きく下回りました。失業率は4.0パーセントと、前の月の4.1パーセントから改善しました。平均時給は前の月比0.2パーセントの上昇でした。来週のFOMCで追加の利上げが決まるとの見方は、変わっていないとみられています。",
+      "source_url": "https://www.reuters.com/jp/economy/federal-reserve-board/YP4XXN45UFNH3AXWXKTLVQAHTA-2026-12-04/",
       "source_name": "ロイター",
       "image_url": null,
       "image": {
@@ -90,81 +54,81 @@
       }
     },
     {
-      "id": "05",
-      "title": "日経平均が6日続伸",
-      "text": "次に、経済と市場の話題です。3日の東京株式市場で、日経平均株価は前日比977円17銭高の6万1609円90銭で取引を終え、6日続伸しました。前日のアメリカ市場でのダウ平均の上昇と円安を背景に、AIや半導体関連株を中心に幅広い銘柄が買われました。",
-      "source_url": "https://minkabu.jp/news/4678055",
-      "source_name": "みんかぶ",
+      "id": "03",
+      "title": "NY市場はハイテク安",
+      "text": "続いて、アメリカ市場の動きです。ニューヨーク市場は、日本時間の午前2時20分ごろ、ダウ平均が5万1080ドル台で0.2パーセントほど安く、S&P500が1.1パーセント安、ナスダック総合指数が2万4281ポイント台で2パーセントほど安くなっています。エヌビディアが四半期報告書の提出遅れが報じられて大幅に下げたほか、オープンAIの売上への懸念もあって、ハイテク株が売られています。一方、ミシガン大学の消費者信頼感指数は、予想を上回りました。ニューヨーク市場の終値は、このあと決まります。",
+      "source_url": "https://www.finanznachrichten.de/nachrichten-2026-12/70310036-maerkte-usa-abgaben-ueberraschend-schwacher-us-arbeitsmarkt-tech-werte-unter-druck-015.htm",
+      "source_name": "ダウ・ジョーンズ",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
+        "candidates": [
+          "https://www.finanznachrichten.de/content/g/fb.png",
+          "https://www.finanznachrichten.de/content/img/logo.svg"
+        ],
+        "width": 202,
+        "height": 202,
+        "status": "rejected:keyword"
       }
     },
     {
-      "id": "06",
-      "title": "NY市場は高安まちまち",
-      "text": "続いて、アメリカ市場の動きです。日本時間の午前3時ごろ、ニューヨーク市場の取引はまだ続いています。この時間、ダウ平均は140ドルあまり安く、S&P500は小幅に上昇、ナスダック総合指数は0.5パーセントあまり高くなっています。エヌビディアのフアンCEOは上院銀行委員会で証言し、チップを積んだコンピューターが中国に密輸されていると認めました。エヌビディア株は一時3.7パーセント下げましたが、持ち直しています。AIが暗号を解読するおそれがあるとの警告を受けて、ビットコインは急落しています。ニューヨーク市場の終値は、このあと決まります。",
-      "source_url": "https://firstfeednews.com/2026/12/03/market-midday-dec-3-2026/",
-      "source_name": "First Feed News",
-      "image_url": "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-3-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
+      "id": "04",
+      "title": "JFE事故の重り引き揚げ",
+      "text": "国内の話題です。今年4月、川崎市のJFEスチールの製鉄所で、クレーンの解体工事中に作業員5人が転落し、4人が死亡した事故で、海に沈んでいたおよそ400トンの重りが4日、引き揚げられました。重りは直径およそ6メートル、長さおよそ9メートルの円柱状で、警察は損傷の状況を確認し、解体方法や工事の安全管理に問題がなかったか調べています。",
+      "source_url": "http://www.excite.co.jp/news/article/TBSNews_1501430618835829204/",
+      "source_name": "TBS",
+      "image_url": null,
       "image": {
-        "url": "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-3-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
+        "url": null,
         "candidates": [
-          "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-3-2026-share.jpg?fit=1200%2C630&#038;ssl=1",
-          "https://i0.wp.com/firstfeednews.com/wp-content/uploads/2026/12/market-midday-dec-3-2026-share.jpg?fit=1200%2C630&amp;ssl=1",
-          "https://www.facebook.com/tr?id=1976145960026232&ev=PageView&noscript=1"
+          "https://s.eximg.jp/exnews/feed/TBSNews/be/TBSNews_1501430618835829204/TBSNews_1501430618835829204_1.jpg",
+          "https://s.eximg.jp/exnews/logo/tbs-dig_excite_news_340x80.jpg"
         ],
-        "width": 1200,
-        "height": 630,
+        "width": 360,
+        "height": 203,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "05",
+      "title": "神戸で全国初の空室税",
+      "text": "次に、神戸市の話題です。神戸市議会は4日、都心のマンションの空き部屋に課税する、全国初の「空室税」の条例案を可決しました。三宮や元町などで住民票の登録がない部屋の所有者に、家屋の評価額の0.7パーセントを課税するもので、転勤などでやむを得ず住んでいない場合は3年間、課税を免除します。対象は最大でおよそ3100戸とみられ、2030年度までの施行を目指します。",
+      "source_url": "https://topics.smt.docomo.ne.jp/article/kobe/nation/kobe-20261204003",
+      "source_name": "神戸新聞",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/kobe/m_kobe-20261204003.jpg",
+      "image": {
+        "url": "https://img.topics.smt.news.goo.ne.jp/picture/kobe/m_kobe-20261204003.jpg",
+        "candidates": [
+          "https://img.topics.smt.news.goo.ne.jp/picture/kobe/m_kobe-20261204003.jpg",
+          "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_logo.png"
+        ],
+        "width": 640,
+        "height": 428,
         "status": "ok"
       }
     },
     {
-      "id": "07",
-      "title": "ウーバーに独禁法の疑い",
-      "text": "続いて、国内企業の話題です。ウーバーイーツジャパンが、飲食店に手数料の引き下げと引き換えに専属契約を結ぶよう提案していたとして、公正取引委員会が同社や加盟店に事情を聴いていることが分かりました。店頭と同じ価格で商品を届けるサービスをめぐるもので、独占禁止法に抵触するおそれがあるとみて、実態を調べています。",
-      "source_url": "https://news.jp/i/1501063682873639647",
+      "id": "06",
+      "title": "消費税特別委は7日開催",
+      "text": "続いて、国会の動きです。食料品の消費税減税をめぐり、参議院の特別委員会が7日に開かれることになり、高市首相が出席します。自民党と立憲民主党の国会対策委員長が4日に会談し、審議を進めることで合意しました。",
+      "source_url": "http://www.excite.co.jp/news/article/Kyodo_1501421390409384312/",
       "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1501083910149768011/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1501083910149768011/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+          "https://s.eximg.jp/exnews/feed/Kyodo/71/Kyodo_1501421390409384312/Kyodo_1501421390409384312_1.jpg",
+          "https://s.eximg.jp/exnews/logo/kyodo.png"
         ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "08",
-      "title": "グーグルが大型DC新設",
-      "text": "次に、テクノロジーの話題です。アメリカのグーグルは2日、南部ジョージア州に170億ドル、およそ2兆7000億円を投じて、データセンターを新設すると発表しました。AIの普及でデータセンター建設が相次ぎ、電気料金の上昇への懸念が広がっているため、家庭の電気代負担を軽くする支援策も打ち出しました。",
-      "source_url": "https://news.jp/i/1500989411046523624",
-      "source_name": "共同通信",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1501075985041752188/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1501075985041752188/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
-        ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
+        "width": 360,
+        "height": 206,
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "最後に、今日の注目予定です。今夜8時からは、楽天スーパーSALEが始まります。コミックマーケット109の抽選結果も、きょう発表されます。以上です。よい一日を。",
+      "text": "最後に、今日の注目予定です。楽天スーパーSALEが開催中で、来週はアメリカのFOMCと日銀の金融政策決定会合が控えています。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
