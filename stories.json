@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T04:43:05+09:00",
-  "main_text_sha256": "dfd86883ece74bdbc785c94c688545a4f7f8b9b565d5ea8e52632ee64c74fc94",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T04:43:57+09:00",
+  "main_text_sha256": "e33e4792d2bf13322101cbd9d9ed6af6702911562f914679aea94a3f34da66b0",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月5日土曜日の朝ニュースです。",
+      "text": "おはようございます。12月6日日曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,107 +22,111 @@
     },
     {
       "id": "01",
-      "title": "日経平均が1665円安",
-      "text": "まず、東京株式市場の話題です。4日の日経平均株価は、前日比1665円17銭安の5万9944円73銭で取引を終え、7営業日ぶりに反落し、終値で6万円を割り込みました。朝方は6万2000円台に乗せる場面もありましたが、アメリカのオープンAIの売上高が社内の目標に届かないペースだとの報道が伝わると、ソフトバンクグループなどAIや半導体関連株に売りが広がり、下げ幅は一時1800円を超えました。TOPIXも1.73パーセント安の3916.37でした。6日続伸で積み上げた4598円のうち、3分の1強を1日で失った形です。",
-      "source_url": "https://www.oanda.jp/lab-education/market_news/20261204_nikkei_60000_drop/",
-      "source_name": "OANDA証券",
-      "image_url": "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/12/20261204_nikkei_60000_drop-20261204171515.png",
-      "image": {
-        "url": "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/12/20261204_nikkei_60000_drop-20261204171515.png",
-        "candidates": [
-          "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/12/20261204_nikkei_60000_drop-20261204171515.png",
-          "https://www.oanda.jp/lab-education/wp-content/themes/lab_education/image/logo-lab_top.svg?c4b0d0e25e021c8acdd4f5d686ce68eb"
-        ],
-        "width": 1200,
-        "height": 630,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "02",
-      "title": "米雇用は予想外の減少",
-      "text": "次に、アメリカの雇用統計です。アメリカ労働省が4日に発表した11月の雇用統計では、農業以外の就業者数が前の月から6000人減り、市場予想の9万人増を大きく下回りました。失業率は4.0パーセントと、前の月の4.1パーセントから改善しました。平均時給は前の月比0.2パーセントの上昇でした。来週のFOMCで追加の利上げが決まるとの見方は、変わっていないとみられています。",
-      "source_url": "https://www.reuters.com/jp/economy/federal-reserve-board/YP4XXN45UFNH3AXWXKTLVQAHTA-2026-12-04/",
-      "source_name": "ロイター",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
-      }
-    },
-    {
-      "id": "03",
-      "title": "NY市場はハイテク安",
-      "text": "続いて、アメリカ市場の動きです。ニューヨーク市場は、日本時間の午前2時20分ごろ、ダウ平均が5万1080ドル台で0.2パーセントほど安く、S&P500が1.1パーセント安、ナスダック総合指数が2万4281ポイント台で2パーセントほど安くなっています。エヌビディアが四半期報告書の提出遅れが報じられて大幅に下げたほか、オープンAIの売上への懸念もあって、ハイテク株が売られています。一方、ミシガン大学の消費者信頼感指数は、予想を上回りました。ニューヨーク市場の終値は、このあと決まります。",
-      "source_url": "https://www.finanznachrichten.de/nachrichten-2026-12/70310036-maerkte-usa-abgaben-ueberraschend-schwacher-us-arbeitsmarkt-tech-werte-unter-druck-015.htm",
-      "source_name": "ダウ・ジョーンズ",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://www.finanznachrichten.de/content/g/fb.png",
-          "https://www.finanznachrichten.de/content/img/logo.svg"
-        ],
-        "width": 202,
-        "height": 202,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "04",
-      "title": "JFE事故の重り引き揚げ",
-      "text": "国内の話題です。今年4月、川崎市のJFEスチールの製鉄所で、クレーンの解体工事中に作業員5人が転落し、4人が死亡した事故で、海に沈んでいたおよそ400トンの重りが4日、引き揚げられました。重りは直径およそ6メートル、長さおよそ9メートルの円柱状で、警察は損傷の状況を確認し、解体方法や工事の安全管理に問題がなかったか調べています。",
-      "source_url": "http://www.excite.co.jp/news/article/TBSNews_1501430618835829204/",
+      "title": "中国トンネル火災で26人死亡",
+      "text": "まず、中国の福建省で起きたトンネル火災の話題です。5日午前0時ごろ、福建省寧徳市の高速道路のトンネル内で大型トレーラーが炎上し、後続のバスの乗客ら26人が死亡しました。トンネル内には大量の煙が充満し、多くの犠牲者は煙を吸って亡くなったとみられています。火はすでに消し止められ、地元当局が原因を調べています。",
+      "source_url": "https://topics.smt.docomo.ne.jp/article/tbs/world/tbs-3136649",
       "source_name": "TBS",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://s.eximg.jp/exnews/feed/TBSNews/be/TBSNews_1501430618835829204/TBSNews_1501430618835829204_1.jpg",
-          "https://s.eximg.jp/exnews/logo/tbs-dig_excite_news_340x80.jpg"
+          "https://img.topics.smt.news.goo.ne.jp/picture/tbs/m_tbs-3136649.jpg",
+          "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_logo.png"
         ],
-        "width": 360,
-        "height": 203,
+        "width": 640,
+        "height": 360,
         "status": "rejected:keyword"
       }
     },
     {
-      "id": "05",
-      "title": "神戸で全国初の空室税",
-      "text": "次に、神戸市の話題です。神戸市議会は4日、都心のマンションの空き部屋に課税する、全国初の「空室税」の条例案を可決しました。三宮や元町などで住民票の登録がない部屋の所有者に、家屋の評価額の0.7パーセントを課税するもので、転勤などでやむを得ず住んでいない場合は3年間、課税を免除します。対象は最大でおよそ3100戸とみられ、2030年度までの施行を目指します。",
-      "source_url": "https://topics.smt.docomo.ne.jp/article/kobe/nation/kobe-20261204003",
-      "source_name": "神戸新聞",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/kobe/m_kobe-20261204003.jpg",
+      "id": "02",
+      "title": "NY市場は大幅安",
+      "text": "次に、アメリカ市場の話題です。4日のニューヨーク市場は、ダウ平均が396ドル安の5万760ドル、S&P500が1.47パーセント安、ナスダック総合指数が2.37パーセント安と、そろって大きく下げて取引を終えました。エヌビディアが四半期報告書の提出遅れが報じられて8パーセント近く下げたほか、オープンAIの売り上げへの懸念もあって、AIや半導体関連株に売りが広がりました。週間ではダウとS&P500はほぼ横ばい、ナスダックは0.2パーセント高でした。来週のFOMCでは利上げが決まるとの見方が変わっていません。",
+      "source_url": "https://www.devdiscourse.com/article/international/4016863-us-stocks-wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries?amp",
+      "source_name": "ロイター",
+      "image_url": null,
       "image": {
-        "url": "https://img.topics.smt.news.goo.ne.jp/picture/kobe/m_kobe-20261204003.jpg",
+        "url": null,
         "candidates": [
-          "https://img.topics.smt.news.goo.ne.jp/picture/kobe/m_kobe-20261204003.jpg",
-          "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_logo.png"
+          "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_37_24_6979208.jpg&amp;width=1280"
         ],
-        "width": 640,
-        "height": 428,
+        "width": 48,
+        "height": 32,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "03",
+      "title": "ホンダ新社長に四竈氏",
+      "text": "国内の話題です。ホンダが四竈真人取締役49歳を社長に昇格させる人事を固めたことが、5日分かりました。三部敏宏社長65歳は会長に就く方向で、就任は来春の見込みです。四竈氏はエンジンやハイブリッド車の開発に長く携わり、2015年に自動運転開発の責任者に抜てきされ、21年には世界で初めて自動運転レベル3を搭載した車の発売につなげました。中国勢の台頭などで競争が激しくなる中、先進技術の開発を率いてきた四竈氏の下で巻き返しを図ります。12月中にも取締役会を開いて正式に決定します。",
+      "source_url": "https://article.auone.jp/e8101fc8-ece9-42ec-aa2d-0e3f80884b2b",
+      "source_name": "読売新聞",
+      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/05/https___www_yomiuri_co_jp_economy_20261205-GYT1T00153__w1200.webp",
+      "image": {
+        "url": "https://portal.auone.jp/media/thumbnails/2026/12/05/https___www_yomiuri_co_jp_economy_20261205-GYT1T00153__w1200.webp",
+        "candidates": [
+          "https://portal.auone.jp/media/thumbnails/2026/12/05/https___www_yomiuri_co_jp_economy_20261205-GYT1T00153__w1200.webp",
+          "https://article.auone.jp/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fau_web_portal_logo.2ev0_yg59y0ey.png&amp;w=3840&amp;q=75"
+        ],
+        "width": null,
+        "height": null,
         "status": "ok"
       }
     },
     {
-      "id": "06",
-      "title": "消費税特別委は7日開催",
-      "text": "続いて、国会の動きです。食料品の消費税減税をめぐり、参議院の特別委員会が7日に開かれることになり、高市首相が出席します。自民党と立憲民主党の国会対策委員長が4日に会談し、審議を進めることで合意しました。",
-      "source_url": "http://www.excite.co.jp/news/article/Kyodo_1501421390409384312/",
+      "id": "04",
+      "title": "茂木外相がトンガ初訪問",
+      "text": "次に、外交の話題です。茂木敏充外相は5日、訪問先の南太平洋の島国トンガで、外相を兼ねるウルカララ皇太子と会談し、安全保障や気候変動、防災での協力を進める共同プレスリリースを発表しました。気候変動が太平洋の島しょ国にとって存続に関わる唯一最大の脅威だと確認し、自由で開かれたインド太平洋の実現に向けた日本のインフラ整備支援も盛り込みました。日本の外相のトンガ訪問は初めてです。",
+      "source_url": "https://news.jp/i/1501764267006247216",
       "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://s.eximg.jp/exnews/feed/Kyodo/71/Kyodo_1501421390409384312/Kyodo_1501421390409384312_1.jpg",
-          "https://s.eximg.jp/exnews/logo/kyodo.png"
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1501775991274160939/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1501775991274160939/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
         ],
-        "width": 360,
-        "height": 206,
-        "status": "rejected:keyword"
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "05",
+      "title": "消費税減税の審議加速",
+      "text": "続いて、国会の動きです。食料品の消費税減税をめぐり、7日の参議院特別委員会では高市首相が出席し、野党側の求めに応じて1日6時間の審議を行うことで合意しました。与党は来週9日にも成立を目指す考えで、11日の本会議での採決が有力視されています。",
+      "source_url": "https://article.auone.jp/5dc3246a-e27f-4841-a984-dd7cd9d2b456",
+      "source_name": "TBS",
+      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/04/https___newsdig_tbs_co_jp_articles_-_3136167_w1200.webp",
+      "image": {
+        "url": "https://portal.auone.jp/media/thumbnails/2026/12/04/https___newsdig_tbs_co_jp_articles_-_3136167_w1200.webp",
+        "candidates": [
+          "https://portal.auone.jp/media/thumbnails/2026/12/04/https___newsdig_tbs_co_jp_articles_-_3136167_w1200.webp",
+          "https://article.auone.jp/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fau_web_portal_logo.2ev0_yg59y0ey.png&amp;w=3840&amp;q=75"
+        ],
+        "width": null,
+        "height": null,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "06",
+      "title": "しらせでオーロラ確認",
+      "text": "科学の話題です。南極の昭和基地に向かう観測船しらせで、5日午前1時過ぎ、船内放送でオーロラが出たと知らせを受けた隊員らが甲板に出ると、緑色に輝くオーロラがうっすらと見えました。隊員らはスマートフォンを空に向けて、往路のオーロラを楽しんだということです。しらせは第68次南極地域観測隊を乗せ、インド洋上を航行しています。",
+      "source_url": "https://news.jp/i/1501830073975260033",
+      "source_name": "共同通信",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://img.jp.ekkowassets.com/c_limit,w_200,h_200,f_auto,q_auto:eco/ch/units/39166665832988672/profile_7.png",
+          "https://img.jp.ekkowassets.com/c_limit,w_300,h_300,f_auto,q_auto:eco/ch/units/39166665832988672/profile_7.png",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+        ],
+        "width": 200,
+        "height": 200,
+        "status": "rejected:size"
       }
     },
     {
