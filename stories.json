@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T04:43:57+09:00",
-  "main_text_sha256": "e33e4792d2bf13322101cbd9d9ed6af6702911562f914679aea94a3f34da66b0",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:43:14+09:00",
+  "main_text_sha256": "39060df0be850407d2f71427fbe25a4381fcc904b02884627d043e7bac940452",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月6日日曜日の朝ニュースです。",
+      "text": "おはようございます。12月7日月曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,117 +22,113 @@
     },
     {
       "id": "01",
-      "title": "中国トンネル火災で26人死亡",
-      "text": "まず、中国の福建省で起きたトンネル火災の話題です。5日午前0時ごろ、福建省寧徳市の高速道路のトンネル内で大型トレーラーが炎上し、後続のバスの乗客ら26人が死亡しました。トンネル内には大量の煙が充満し、多くの犠牲者は煙を吸って亡くなったとみられています。火はすでに消し止められ、地元当局が原因を調べています。",
-      "source_url": "https://topics.smt.docomo.ne.jp/article/tbs/world/tbs-3136649",
-      "source_name": "TBS",
+      "title": "F16墜落は誤射の可能性",
+      "text": "まず、世界の話題です。アメリカ軍のF16戦闘機が4日、ホルムズ海峡付近で墜落しました。パイロットはオマーン沖で緊急脱出し、無事に救助されました。アメリカのメディアは、味方の別の戦闘機による誤射の可能性があると報じています。イラン軍も、別のF16による誤射が原因だと主張していますが、原因はまだ調査中で、地対空ミサイルによる撃墜の可能性も排除されていません。イランの通信社は当初、自国の防空部隊が撃墜したと報じましたが、その後、情報が不正確だったとして取り下げています。",
+      "source_url": "https://topics.smt.docomo.ne.jp/article/yomiuri/world/yomiuri-20261205-GYT1T00269",
+      "source_name": "読売新聞",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://img.topics.smt.news.goo.ne.jp/picture/tbs/m_tbs-3136649.jpg",
+          "https://img.topics.smt.news.goo.ne.jp/picture/yomiuri/m_yomiuri-20261205-GYT1T00269.jpg",
           "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_logo.png"
         ],
         "width": 640,
-        "height": 360,
+        "height": 408,
         "status": "rejected:keyword"
       }
     },
     {
       "id": "02",
-      "title": "NY市場は大幅安",
-      "text": "次に、アメリカ市場の話題です。4日のニューヨーク市場は、ダウ平均が396ドル安の5万760ドル、S&P500が1.47パーセント安、ナスダック総合指数が2.37パーセント安と、そろって大きく下げて取引を終えました。エヌビディアが四半期報告書の提出遅れが報じられて8パーセント近く下げたほか、オープンAIの売り上げへの懸念もあって、AIや半導体関連株に売りが広がりました。週間ではダウとS&P500はほぼ横ばい、ナスダックは0.2パーセント高でした。来週のFOMCでは利上げが決まるとの見方が変わっていません。",
-      "source_url": "https://www.devdiscourse.com/article/international/4016863-us-stocks-wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries?amp",
-      "source_name": "ロイター",
+      "title": "滝川クリステルさんが事故",
+      "text": "国内の話題です。フリーアナウンサーの滝川クリステルさんが6日午後、東京・港区のスーパーの駐車場で、運転する車が6歳の長男と50代の警備員の男性をはねました。警備員の男性は骨盤を折る重傷、長男はすり傷の軽傷で、2人とも病院に運ばれました。警視庁が詳しい経緯を調べています。滝川さんの所属事務所は謝罪しています。",
+      "source_url": "https://www.oricon.co.jp/news/2497755/full/",
+      "source_name": "オリコンニュース",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [
-          "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_37_24_6979208.jpg&amp;width=1280"
-        ],
-        "width": 48,
-        "height": 32,
-        "status": "rejected:size"
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
       }
     },
     {
       "id": "03",
-      "title": "ホンダ新社長に四竈氏",
-      "text": "国内の話題です。ホンダが四竈真人取締役49歳を社長に昇格させる人事を固めたことが、5日分かりました。三部敏宏社長65歳は会長に就く方向で、就任は来春の見込みです。四竈氏はエンジンやハイブリッド車の開発に長く携わり、2015年に自動運転開発の責任者に抜てきされ、21年には世界で初めて自動運転レベル3を搭載した車の発売につなげました。中国勢の台頭などで競争が激しくなる中、先進技術の開発を率いてきた四竈氏の下で巻き返しを図ります。12月中にも取締役会を開いて正式に決定します。",
-      "source_url": "https://article.auone.jp/e8101fc8-ece9-42ec-aa2d-0e3f80884b2b",
-      "source_name": "読売新聞",
-      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/05/https___www_yomiuri_co_jp_economy_20261205-GYT1T00153__w1200.webp",
+      "title": "日銀が1.5％に利上げへ",
+      "text": "次に、経済の話題です。日銀が17日と18日に開く金融政策決定会合で、政策金利を今の1.25パーセント程度から1.5パーセント程度に引き上げる方針を政府に伝えたことが、6日分かりました。実現すれば1995年以来およそ31年ぶりの水準で、ことし3回目の利上げは37年ぶりとなります。原油高や円安で物価が想定以上に上がるリスクを抑えるねらいです。ただ、最終的な判断は市場の動向を見て決めるとしています。",
+      "source_url": "https://topics.smt.docomo.ne.jp/article/kyodo_nor/business/kyodo_nor-2026120601000480",
+      "source_name": "共同通信",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/kyodo_nor/m_kyodo_nor-2026120601000480.jpg",
       "image": {
-        "url": "https://portal.auone.jp/media/thumbnails/2026/12/05/https___www_yomiuri_co_jp_economy_20261205-GYT1T00153__w1200.webp",
+        "url": "https://img.topics.smt.news.goo.ne.jp/picture/kyodo_nor/m_kyodo_nor-2026120601000480.jpg",
         "candidates": [
-          "https://portal.auone.jp/media/thumbnails/2026/12/05/https___www_yomiuri_co_jp_economy_20261205-GYT1T00153__w1200.webp",
-          "https://article.auone.jp/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fau_web_portal_logo.2ev0_yg59y0ey.png&amp;w=3840&amp;q=75"
+          "https://img.topics.smt.news.goo.ne.jp/picture/kyodo_nor/m_kyodo_nor-2026120601000480.jpg",
+          "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_logo.png"
         ],
-        "width": null,
-        "height": null,
+        "width": 640,
+        "height": 420,
         "status": "ok"
       }
     },
     {
       "id": "04",
-      "title": "茂木外相がトンガ初訪問",
-      "text": "次に、外交の話題です。茂木敏充外相は5日、訪問先の南太平洋の島国トンガで、外相を兼ねるウルカララ皇太子と会談し、安全保障や気候変動、防災での協力を進める共同プレスリリースを発表しました。気候変動が太平洋の島しょ国にとって存続に関わる唯一最大の脅威だと確認し、自由で開かれたインド太平洋の実現に向けた日本のインフラ整備支援も盛り込みました。日本の外相のトンガ訪問は初めてです。",
-      "source_url": "https://news.jp/i/1501764267006247216",
-      "source_name": "共同通信",
-      "image_url": null,
+      "title": "AIが暗号の弱点を発見",
+      "text": "テクノロジーの話題です。アンソロピックとオープンAIは5日、未公開のAIモデルの検証中に、インターネットを守る暗号技術の一部に弱点があることを見つけたと共同で発表しました。2社は自社システムの耐量子暗号への移行を、従来の数年先から2027年前半に前倒しします。米政府も今月2日に耐量子暗号への移行を加速するよう呼びかけており、グーグルやアップルなど米IT大手も共同声明に名を連ねています。一般の人にとって差し迫った脅威ではないとしています。",
+      "source_url": "https://japan.zdnet.com/article/35255901/",
+      "source_name": "ZDNET Japan",
+      "image_url": "https://japan.zdnet.com/storage/2026/02/19/409ee4c71ad391c3b99a8a4d90aecc0f/20260219_adobestock_205646848_1280x960.jpg",
       "image": {
-        "url": null,
+        "url": "https://japan.zdnet.com/storage/2026/02/19/409ee4c71ad391c3b99a8a4d90aecc0f/20260219_adobestock_205646848_1280x960.jpg",
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1501775991274160939/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1501775991274160939/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+          "https://japan.zdnet.com/storage/2026/02/19/409ee4c71ad391c3b99a8a4d90aecc0f/20260219_adobestock_205646848_1280x960.jpg",
+          "https://japan.zdnet.com/article/35255901/' + img_url + '"
         ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
+        "width": 1280,
+        "height": 960,
+        "status": "ok"
       }
     },
     {
       "id": "05",
-      "title": "消費税減税の審議加速",
-      "text": "続いて、国会の動きです。食料品の消費税減税をめぐり、7日の参議院特別委員会では高市首相が出席し、野党側の求めに応じて1日6時間の審議を行うことで合意しました。与党は来週9日にも成立を目指す考えで、11日の本会議での採決が有力視されています。",
-      "source_url": "https://article.auone.jp/5dc3246a-e27f-4841-a984-dd7cd9d2b456",
-      "source_name": "TBS",
-      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/04/https___newsdig_tbs_co_jp_articles_-_3136167_w1200.webp",
+      "title": "国会の会期延長を否定",
+      "text": "続いて、国会の動きです。自民党の小林政調会長は6日、12日に会期末を迎える今の国会について、会期延長はないとの考えを示しました。消費税の減税法案と衆議院の定数削減法案を、会期内にすべて成立させる方針です。きょう7日は高市首相が出席して、減税法案の審議が行われます。",
+      "source_url": "https://www.nikkansports.com/general/news/202612060000613.html",
+      "source_name": "日刊スポーツ",
+      "image_url": "https://www.nikkansports.com/general/news/img/202612060000613-w500_0.jpg",
       "image": {
-        "url": "https://portal.auone.jp/media/thumbnails/2026/12/04/https___newsdig_tbs_co_jp_articles_-_3136167_w1200.webp",
+        "url": "https://www.nikkansports.com/general/news/img/202612060000613-w500_0.jpg",
         "candidates": [
-          "https://portal.auone.jp/media/thumbnails/2026/12/04/https___newsdig_tbs_co_jp_articles_-_3136167_w1200.webp",
-          "https://article.auone.jp/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fau_web_portal_logo.2ev0_yg59y0ey.png&amp;w=3840&amp;q=75"
+          "https://www.nikkansports.com/general/news/img/202612060000613-w500_0.jpg",
+          "https://cache2.nipc.jp/mod2015/img/logo/logo_header_nikkansportscom.png"
         ],
-        "width": null,
-        "height": null,
+        "width": 500,
+        "height": 549,
         "status": "ok"
       }
     },
     {
       "id": "06",
-      "title": "しらせでオーロラ確認",
-      "text": "科学の話題です。南極の昭和基地に向かう観測船しらせで、5日午前1時過ぎ、船内放送でオーロラが出たと知らせを受けた隊員らが甲板に出ると、緑色に輝くオーロラがうっすらと見えました。隊員らはスマートフォンを空に向けて、往路のオーロラを楽しんだということです。しらせは第68次南極地域観測隊を乗せ、インド洋上を航行しています。",
-      "source_url": "https://news.jp/i/1501830073975260033",
-      "source_name": "共同通信",
-      "image_url": null,
+      "title": "原爆ドーム登録30年",
+      "text": "続いて、広島の話題です。広島市の原爆ドームは、きょう7日で世界遺産への登録から30年を迎えます。ドームは1915年に広島県物産陳列館として建てられ、1945年8月6日の原爆投下で被爆しましたが、爆心地からおよそ160メートルにありながら倒壊を免れました。6日には広島市内で記念のセレモニーが開かれ、被爆者団体の代表が、平和の願いを次の世代に引き継いでほしいと訴えました。",
+      "source_url": "https://topics.smt.docomo.ne.jp/article/jiji/nation/jiji-2026120600182",
+      "source_name": "時事通信",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/jiji/m_jiji-2026120600182.jpg",
       "image": {
-        "url": null,
+        "url": "https://img.topics.smt.news.goo.ne.jp/picture/jiji/m_jiji-2026120600182.jpg",
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_limit,w_200,h_200,f_auto,q_auto:eco/ch/units/39166665832988672/profile_7.png",
-          "https://img.jp.ekkowassets.com/c_limit,w_300,h_300,f_auto,q_auto:eco/ch/units/39166665832988672/profile_7.png",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+          "https://img.topics.smt.news.goo.ne.jp/picture/jiji/m_jiji-2026120600182.jpg",
+          "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_logo.png"
         ],
-        "width": 200,
-        "height": 200,
-        "status": "rejected:size"
+        "width": 535,
+        "height": 640,
+        "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "最後に、今日の注目予定です。楽天スーパーSALEが開催中で、来週はアメリカのFOMCと日銀の金融政策決定会合が控えています。以上です。よい一日を。",
+      "text": "最後に、今日の注目予定です。きょうは10月の景気動向指数が発表されます。あす8日からはアメリカのFOMCが始まり、10日には結果の発表と11月の消費者物価指数が重なります。楽天スーパーSALEも開催中です。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
