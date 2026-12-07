@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T04:43:14+09:00",
-  "main_text_sha256": "39060df0be850407d2f71427fbe25a4381fcc904b02884627d043e7bac940452",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T04:41:16+09:00",
+  "main_text_sha256": "bcc03c49e34ec64faf320bbf41d460038a98a439408cc8e683ce8ba6e4fd6feb",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
-      "title": "朝の挨拶",
-      "text": "おはようございます。12月7日月曜日の朝ニュースです。",
+      "title": "朝のごあいさつ",
+      "text": "おはようございます。12月8日火曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,28 +22,100 @@
     },
     {
       "id": "01",
-      "title": "F16墜落は誤射の可能性",
-      "text": "まず、世界の話題です。アメリカ軍のF16戦闘機が4日、ホルムズ海峡付近で墜落しました。パイロットはオマーン沖で緊急脱出し、無事に救助されました。アメリカのメディアは、味方の別の戦闘機による誤射の可能性があると報じています。イラン軍も、別のF16による誤射が原因だと主張していますが、原因はまだ調査中で、地対空ミサイルによる撃墜の可能性も排除されていません。イランの通信社は当初、自国の防空部隊が撃墜したと報じましたが、その後、情報が不正確だったとして取り下げています。",
-      "source_url": "https://topics.smt.docomo.ne.jp/article/yomiuri/world/yomiuri-20261205-GYT1T00269",
-      "source_name": "読売新聞",
+      "title": "消費税減税と支援金",
+      "text": "食料品の消費税減税をめぐり、高市首相は7日、所得に応じた支援金の検討状況を国会で説明しました。夫婦と子ども2人の世帯では最大28万円の支援金が検討されていて、2029年度からの本格導入が想定されています。減税の財源には、外国為替資金特別会計の剰余金を活用する方針です。",
+      "source_url": "http://www.excite.co.jp/news/article/kyodo_1502556357965529517/",
+      "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://img.topics.smt.news.goo.ne.jp/picture/yomiuri/m_yomiuri-20261205-GYT1T00269.jpg",
-          "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_logo.png"
+          "https://s.eximg.jp/exnews/logo/noimg_1200x630_domestic-topic.jpg",
+          "https://s.eximg.jp/exnews/logo/kyodo.png"
         ],
-        "width": 640,
-        "height": 408,
+        "width": 1200,
+        "height": 630,
         "status": "rejected:keyword"
       }
     },
     {
       "id": "02",
-      "title": "滝川クリステルさんが事故",
-      "text": "国内の話題です。フリーアナウンサーの滝川クリステルさんが6日午後、東京・港区のスーパーの駐車場で、運転する車が6歳の長男と50代の警備員の男性をはねました。警備員の男性は骨盤を折る重傷、長男はすり傷の軽傷で、2人とも病院に運ばれました。警視庁が詳しい経緯を調べています。滝川さんの所属事務所は謝罪しています。",
-      "source_url": "https://www.oricon.co.jp/news/2497755/full/",
-      "source_name": "オリコンニュース",
+      "title": "関文科相のパーティー問題",
+      "text": "関文部科学大臣をめぐる政治資金パーティーの問題で、野党の追及が続いています。関大臣は、パーティーに文部科学省の職員を招いたものの、補助金をめぐる協議はなかったと説明しました。高市首相は罷免を否定していますが、会期末を12日に控え、審議の行方が焦点になっています。",
+      "source_url": "http://www.excite.co.jp/news/article/fnn_1502506272462176719/",
+      "source_name": "FNN",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://s.eximg.jp/exnews/feed/FNN/b3/FNN_1502506272462176719/FNN_1502506272462176719_1.jpg",
+          "https://s.eximg.jp/exnews/logo/FNNprimeonline200_40.jpg"
+        ],
+        "width": 360,
+        "height": 203,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "03",
+      "title": "水俣病救済と沖縄返還",
+      "text": "水俣病の救済をめぐっては、野党が救済法案を参議院に再提出しました。対象の拡大と申請期限の撤廃が柱です。また、日米両政府は、沖縄のキャンプ瑞慶覧にある喜舎場住宅地区の一部を、2027年3月に返還することで原則合意しました。今月中旬の日米合同委員会での正式な確認が見込まれています。",
+      "source_url": "https://particle.news/story/japan-sees-day-of-major-policy-moves-on-minister-conduct-minamata-relief-and-okinawa-base-return",
+      "source_name": "Particle News",
+      "image_url": "https://storage.googleapis.com/uploads.mongoosehq.com/url/media/207656794/ce379a16a607216168a2bcbac5c4cfbf91f440316cfd4483fa3694156a3b46eb",
+      "image": {
+        "url": "https://storage.googleapis.com/uploads.mongoosehq.com/url/media/207656794/ce379a16a607216168a2bcbac5c4cfbf91f440316cfd4483fa3694156a3b46eb",
+        "candidates": [
+          "https://storage.googleapis.com/uploads.mongoosehq.com/url/media/207656794/ce379a16a607216168a2bcbac5c4cfbf91f440316cfd4483fa3694156a3b46eb",
+          "https://particle.news/_astro/downloadgoogle.Cqjw-EKr.png"
+        ],
+        "width": 1220,
+        "height": 845,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "04",
+      "title": "イスラエルで政権交代へ",
+      "text": "次に、世界の話題です。イスラエルで、野党指導者のアイゼンコット元軍参謀総長が、新政権の組閣を完了したと大統領に報告しました。数日以内に国会の信任投票が行われ、承認されれば、通算19年にわたって首相を務めたネタニヤフ首相が退陣することになります。ただ、少数政権になる見通しで、政権運営の先行きは不透明です。",
+      "source_url": "https://japanese.joins.com/JArticle/358633?servcode=A00&sectcode=A00",
+      "source_name": "中央日報",
+      "image_url": "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
+      "image": {
+        "url": "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
+        "candidates": [
+          "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
+          "https://japanese.joins.com/upload/images/2026/12/20261207082956-1.jpg"
+        ],
+        "width": 800,
+        "height": 800,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "05",
+      "title": "日経平均は続落",
+      "text": "次に、経済と市場の動きです。7日の東京株式市場で、日経平均株価は前週末より321円安い、5万9623円で取引を終えました。人工知能や半導体企業の先行きへの不透明感から売りが優勢となり、終値で6万円台を回復できませんでした。",
+      "source_url": "https://minkabu.jp/news/4679697",
+      "source_name": "フィスコ",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://assets.minkabu.jp/images/news/other/image1.jpg",
+          "https://assets.minkabu.jp/images/logo/v4/logo_minkabu.svg"
+        ],
+        "width": 300,
+        "height": 300,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "06",
+      "title": "米株はAI懸念で下落",
+      "text": "アメリカの株式市場では、日本時間の今朝の取引で、人工知能分野の成長見通しを再評価する動きが広がり、ナスダック総合指数は序盤で1パーセントを超えて下落しています。電気自動車大手のテスラは、宇宙開発企業スペースエックスとの合併協議を打ち切ったと発表し、売られています。市場は、今日から始まるアメリカ連邦公開市場委員会の結果にも注目しています。",
+      "source_url": "https://www.reuters.com/jp/markets/world-indices/E4RNYAWCYZJGVABFGFGI45RBFQ-2026-12-07/",
+      "source_name": "ロイター",
       "image_url": null,
       "image": {
         "url": null,
@@ -54,81 +126,42 @@
       }
     },
     {
-      "id": "03",
-      "title": "日銀が1.5％に利上げへ",
-      "text": "次に、経済の話題です。日銀が17日と18日に開く金融政策決定会合で、政策金利を今の1.25パーセント程度から1.5パーセント程度に引き上げる方針を政府に伝えたことが、6日分かりました。実現すれば1995年以来およそ31年ぶりの水準で、ことし3回目の利上げは37年ぶりとなります。原油高や円安で物価が想定以上に上がるリスクを抑えるねらいです。ただ、最終的な判断は市場の動向を見て決めるとしています。",
-      "source_url": "https://topics.smt.docomo.ne.jp/article/kyodo_nor/business/kyodo_nor-2026120601000480",
-      "source_name": "共同通信",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/kyodo_nor/m_kyodo_nor-2026120601000480.jpg",
+      "id": "07",
+      "title": "水素航空機の共同開発",
+      "text": "次に、テクノロジーの話題です。エアバスと東芝は、水素航空機の実現に向け、超電導モーターの共同開発を強化すると発表しました。液体水素を冷却にも活用する2メガワット級のモーターの試作機を作り、将来は単通路型の旅客機への搭載も視野に入れています。",
+      "source_url": "https://flyteam.jp/news/article/146874",
+      "source_name": "FlyTeam",
+      "image_url": null,
       "image": {
-        "url": "https://img.topics.smt.news.goo.ne.jp/picture/kyodo_nor/m_kyodo_nor-2026120601000480.jpg",
-        "candidates": [
-          "https://img.topics.smt.news.goo.ne.jp/picture/kyodo_nor/m_kyodo_nor-2026120601000480.jpg",
-          "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_logo.png"
-        ],
-        "width": 640,
-        "height": 420,
-        "status": "ok"
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "none"
       }
     },
     {
-      "id": "04",
-      "title": "AIが暗号の弱点を発見",
-      "text": "テクノロジーの話題です。アンソロピックとオープンAIは5日、未公開のAIモデルの検証中に、インターネットを守る暗号技術の一部に弱点があることを見つけたと共同で発表しました。2社は自社システムの耐量子暗号への移行を、従来の数年先から2027年前半に前倒しします。米政府も今月2日に耐量子暗号への移行を加速するよう呼びかけており、グーグルやアップルなど米IT大手も共同声明に名を連ねています。一般の人にとって差し迫った脅威ではないとしています。",
-      "source_url": "https://japan.zdnet.com/article/35255901/",
-      "source_name": "ZDNET Japan",
-      "image_url": "https://japan.zdnet.com/storage/2026/02/19/409ee4c71ad391c3b99a8a4d90aecc0f/20260219_adobestock_205646848_1280x960.jpg",
+      "id": "08",
+      "title": "新しい有機半導体",
+      "text": "東京理科大学などの研究チームは、空気中でも安定なn型有機半導体の新しい骨格を開発したと発表しました。従来のn型有機半導体は空気中で劣化しやすい課題があり、その克服につながる成果で、有機ELディスプレーなどへの応用が期待されています。",
+      "source_url": "https://news.mynavi.jp/techplus/article/20261207-5504370/",
+      "source_name": "TECH+",
+      "image_url": "https://news.mynavi.jp/techplus/article/20261207-5504370/ogp_images/ogp.jpg",
       "image": {
-        "url": "https://japan.zdnet.com/storage/2026/02/19/409ee4c71ad391c3b99a8a4d90aecc0f/20260219_adobestock_205646848_1280x960.jpg",
+        "url": "https://news.mynavi.jp/techplus/article/20261207-5504370/ogp_images/ogp.jpg",
         "candidates": [
-          "https://japan.zdnet.com/storage/2026/02/19/409ee4c71ad391c3b99a8a4d90aecc0f/20260219_adobestock_205646848_1280x960.jpg",
-          "https://japan.zdnet.com/article/35255901/' + img_url + '"
+          "https://news.mynavi.jp/techplus/article/20261207-5504370/ogp_images/ogp.jpg",
+          "https://news.mynavi.jp/images/techplus/logo-tech.png"
         ],
-        "width": 1280,
-        "height": 960,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "05",
-      "title": "国会の会期延長を否定",
-      "text": "続いて、国会の動きです。自民党の小林政調会長は6日、12日に会期末を迎える今の国会について、会期延長はないとの考えを示しました。消費税の減税法案と衆議院の定数削減法案を、会期内にすべて成立させる方針です。きょう7日は高市首相が出席して、減税法案の審議が行われます。",
-      "source_url": "https://www.nikkansports.com/general/news/202612060000613.html",
-      "source_name": "日刊スポーツ",
-      "image_url": "https://www.nikkansports.com/general/news/img/202612060000613-w500_0.jpg",
-      "image": {
-        "url": "https://www.nikkansports.com/general/news/img/202612060000613-w500_0.jpg",
-        "candidates": [
-          "https://www.nikkansports.com/general/news/img/202612060000613-w500_0.jpg",
-          "https://cache2.nipc.jp/mod2015/img/logo/logo_header_nikkansportscom.png"
-        ],
-        "width": 500,
-        "height": 549,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "06",
-      "title": "原爆ドーム登録30年",
-      "text": "続いて、広島の話題です。広島市の原爆ドームは、きょう7日で世界遺産への登録から30年を迎えます。ドームは1915年に広島県物産陳列館として建てられ、1945年8月6日の原爆投下で被爆しましたが、爆心地からおよそ160メートルにありながら倒壊を免れました。6日には広島市内で記念のセレモニーが開かれ、被爆者団体の代表が、平和の願いを次の世代に引き継いでほしいと訴えました。",
-      "source_url": "https://topics.smt.docomo.ne.jp/article/jiji/nation/jiji-2026120600182",
-      "source_name": "時事通信",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/jiji/m_jiji-2026120600182.jpg",
-      "image": {
-        "url": "https://img.topics.smt.news.goo.ne.jp/picture/jiji/m_jiji-2026120600182.jpg",
-        "candidates": [
-          "https://img.topics.smt.news.goo.ne.jp/picture/jiji/m_jiji-2026120600182.jpg",
-          "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_logo.png"
-        ],
-        "width": 535,
-        "height": 640,
+        "width": 1200,
+        "height": 630,
         "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "最後に、今日の注目予定です。きょうは10月の景気動向指数が発表されます。あす8日からはアメリカのFOMCが始まり、10日には結果の発表と11月の消費者物価指数が重なります。楽天スーパーSALEも開催中です。以上です。よい一日を。",
+      "text": "今日の注目予定です。アメリカの連邦公開市場委員会が今日から2日間の日程で始まり、結果は日本時間10日未明に公表される見通しです。国会では、会期末を12日に控え、消費税減税法案の審議が大詰めを迎えます。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
