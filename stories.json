@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T04:40:56+09:00",
-  "main_text_sha256": "056db163a3ffd11d4c2d9592632fea26339b2882cf7cdaf0ad3bee956c748dc9",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:43:39+09:00",
+  "main_text_sha256": "4e6925102427860cd62c7abec922dcb8f52ef507372e0b27e8e1afb3d12774a4",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝のごあいさつ",
-      "text": "おはようございます。12月9日水曜日の朝ニュースです。",
+      "text": "おはようございます。12月10日木曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,152 +22,129 @@
     },
     {
       "id": "01",
-      "title": "那覇の繁華街で火災",
-      "text": "8日夕方、那覇市の国際通り近くで火災があり、空き家1棟が全焼し、隣接する建物にも被害が出ました。午後4時15分ごろに通報があり、消防が消火にあたり、午後9時前に鎮火が確認されました。けが人の情報はありません。警察と消防が原因を調べています。",
-      "source_url": "https://article.auone.jp/cbdf5fab-bab8-48ff-a775-b5aa2f7b3dbc",
-      "source_name": "沖縄テレビ",
-      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/08/https___news_jp_i_1503019154247320489_w640.webp",
+      "title": "北朝鮮がミサイル2発発射",
+      "text": "9日午後4時27分ごろと43分ごろ、北朝鮮が内陸部から東方向へ、少なくとも2発の弾道ミサイルを発射しました。いずれも日本の排他的経済水域の外に落下したとみられ、被害の情報は入っていません。2発目は最高高度およそ50キロ、870キロ以上飛び、変則軌道で飛んだ可能性もあるとして、防衛省が分析を進めています。政府は、国連安保理決議に違反するとして、北朝鮮に厳重に抗議し、強く非難しました。",
+      "source_url": "https://news.ntv.co.jp/category/politics/99015795bdf84cb59cb5b402da5c1410",
+      "source_name": "日テレNEWS",
+      "image_url": "https://news.ntv.co.jp/gimage/n24/articles/fd934e43264d47888ae7e233e14d952e/5822064c-ac97-4198-a09d-fde214ee0787.jpg?w=1200",
       "image": {
-        "url": "https://portal.auone.jp/media/thumbnails/2026/12/08/https___news_jp_i_1503019154247320489_w640.webp",
+        "url": "https://news.ntv.co.jp/gimage/n24/articles/fd934e43264d47888ae7e233e14d952e/5822064c-ac97-4198-a09d-fde214ee0787.jpg?w=1200",
         "candidates": [
-          "https://portal.auone.jp/media/thumbnails/2026/12/08/https___news_jp_i_1503019154247320489_w640.webp",
-          "https://article.auone.jp/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fau_web_portal_logo.2ev0_yg59y0ey.png&amp;w=3840&amp;q=75"
+          "https://news.ntv.co.jp/gimage/n24/articles/fd934e43264d47888ae7e233e14d952e/5822064c-ac97-4198-a09d-fde214ee0787.jpg?w=1200",
+          "https://news.ntv.co.jp/images/provider_logos/logos/NTV_H32px.png"
         ],
-        "width": null,
-        "height": null,
+        "width": 1200,
+        "height": 675,
         "status": "ok"
       }
     },
     {
       "id": "02",
-      "title": "富山交番襲撃で死刑判決",
-      "text": "2018年に富山市の交番で警察官を刺殺し、奪った拳銃で警備員を射殺した罪に問われた元自衛官の男の差し戻し審で、富山地方裁判所は8日、求刑通り死刑を言い渡しました。裁判所は強盗殺人罪の成立を認め、完全責任能力があったと判断しました。1審は無期懲役でしたが、2審が事実誤認があるとして審理のやり直しを命じていました。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/8/1663661",
-      "source_name": "共同通信",
+      "title": "FRBが0.25パーセント利上げ",
+      "text": "アメリカのFRBは9日、政策金利を0.25パーセント引き上げ、4.00から4.25パーセントとすることを決めました。利上げはことし9月以来2会合ぶりで、決定は全会一致でした。あわせて示された見通しでは、2027年にさらに2回の利上げが必要になるとされました。",
+      "source_url": "https://www.reuters.com/jp/economy/federal-reserve-board/HPOOXAUDINLHNLQB2YBTGRQSME-2026-12-09/",
+      "source_name": "ロイター",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1663661/main/photo/tm6b17a927_d2055e810.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
-        ],
-        "width": 450,
-        "height": 300,
-        "status": "rejected:keyword"
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
       }
     },
     {
       "id": "03",
-      "title": "GDPは年率0.8パーセント減",
-      "text": "内閣府が8日に発表した7月から9月期のGDPの改定値は、実質で前期比0.2パーセント減、年率換算で0.8パーセント減となり、速報値の年率0.1パーセント減から下方修正されました。輸出の下振れが主な要因で、4四半期ぶりのマイナス成長となりました。ただ、下方修正は技術的な要因が大きく、日銀の利上げ観測を変えるものではないとの見方が出ています。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/8/1663593",
-      "source_name": "共同通信",
+      "title": "イスラエルで政権交代へ",
+      "text": "次に、世界の話題です。イスラエルでは、アイゼンコット元参謀総長が率いる新政権の信任投票が、10日午後、日本時間の今夜9時から国会で行われます。アイゼンコット氏は、ネタニヤフ首相を支えてきた宗教政党とも新たに連立で合意し、承認されれば、19年以上にわたって首相を務めたネタニヤフ氏が退陣することになります。9日には、ネタニヤフ政権が2023年に進めた司法制度改革の主要部分を撤回する採決も行われました。",
+      "source_url": "https://www.asahi.com/articles/ASVD92RCLVD9UHBI013M.html?iref=ogimage_rek",
+      "source_name": "朝日新聞",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1663593/main/photo/tm6b17697b_b03b3ff50.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
-        ],
-        "width": 450,
-        "height": 307,
-        "status": "rejected:keyword"
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
       }
     },
     {
       "id": "04",
-      "title": "中ロ高官が日本をけん制",
-      "text": "次に、世界の話題です。中国の王毅外相とロシアのショイグ安全保障会議書記は8日、北京で戦略対話を開き、日本の再軍備の企てを断固阻止し、軍国主義の復活を許さないことで一致しました。日本が安全保障関連3文書の改定を月内に控える中、日本を名指しでけん制した形です。",
-      "source_url": "https://www.topics.or.jp/articles/-/1538402",
-      "source_name": "共同通信",
-      "image_url": "https://tokushima.ismcdn.jp/mwimgs/0/0/1200wm/img_008c9bef614cd54673ee82852a0a1ae937262.png",
+      "title": "日経平均は657円安",
+      "text": "次に、経済と市場の動きです。9日の東京株式市場で、日経平均株価は前日より657円34銭安い、5万9354円99銭で取引を終えました。アメリカで半導体株が売られた流れを受け、人工知能や半導体関連の銘柄が売られ、下げ幅は一時900円を超えました。東証株価指数も22.35ポイント安い、3870.89でした。",
+      "source_url": "https://www.nikkei.com/article/DGXZQOFL095NM0Z01C26A2000000/",
+      "source_name": "日本経済新聞",
+      "image_url": null,
       "image": {
-        "url": "https://tokushima.ismcdn.jp/mwimgs/0/0/1200wm/img_008c9bef614cd54673ee82852a0a1ae937262.png",
+        "url": null,
         "candidates": [
-          "https://tokushima.ismcdn.jp/mwimgs/0/0/1200wm/img_008c9bef614cd54673ee82852a0a1ae937262.png",
-          "https://tokushima.ismcdn.jp/common/tpcs/images/icon/logo_20240701.png"
+          "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+          "https://www.nikkei.com/.resources/k-components/icon/search-sparkle.rev-a698129.svg"
         ],
-        "width": 752,
-        "height": 500,
-        "status": "ok"
+        "width": 1200,
+        "height": 630,
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "05",
-      "title": "イスラエルで政権交代へ",
-      "text": "イスラエルでは、野党指導者のアイゼンコット元軍参謀総長が、新政権の組閣を完了したと大統領に報告しました。数日以内に国会の信任投票が行われ、承認されれば、通算19年にわたって首相を務めたネタニヤフ首相が退陣することになります。ただ、少数政権になる見通しで、政権運営の先行きは不透明です。",
-      "source_url": "https://japanese.joins.com/JArticle/358678?servcode=A00&sectcode=A00",
-      "source_name": "中央日報",
-      "image_url": "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
+      "title": "米株は利上げ受け下落",
+      "text": "アメリカの株式市場では、FRBの利上げ決定を受けて株価が下落しています。日本時間の今朝の取引で、S&P500は0.8パーセントほど下落し、ダウ平均は400ドルほど、ナスダック総合指数も0.7パーセントほど下げています。2027年にさらに2回の利上げが示唆されたことが嫌気された形です。なお、アメリカ市場はまだ取引中のため、これは途中経過です。",
+      "source_url": "https://www.reflector.com/news/national/us-stocks-fall-after-the-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/article_6d25d40f-11ba-5f27-a9a8-c1c2365eaa1d.html",
+      "source_name": "AP通信",
+      "image_url": "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/assets/v3/editorial/d/6e/d6ef959c-d38f-5adc-a93b-e2299da467b0/6b179347515c3.image.jpg?crop=1763%2C926%2C0%2C124&amp;resize=1200%2C630&amp;order=crop%2Cresize",
       "image": {
-        "url": "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
+        "url": "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/assets/v3/editorial/d/6e/d6ef959c-d38f-5adc-a93b-e2299da467b0/6b179347515c3.image.jpg?crop=1763%2C926%2C0%2C124&amp;resize=1200%2C630&amp;order=crop%2Cresize",
         "candidates": [
-          "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
-          "https://japanese.joins.com/upload/images/2026/12/20261208064657-1.jpg"
+          "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/assets/v3/editorial/d/6e/d6ef959c-d38f-5adc-a93b-e2299da467b0/6b179347515c3.image.jpg?crop=1763%2C926%2C0%2C124&amp;resize=1200%2C630&amp;order=crop%2Cresize",
+          "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/assets/v3/editorial/d/6e/d6ef959c-d38f-5adc-a93b-e2299da467b0/6b179347515c3.image.jpg?crop=1763%2C926%2C0%2C124&amp;resize=438%2C230&amp;order=crop%2Cresize",
+          "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/custom/image/daf4fada-de49-11ea-bb03-f7460ccc7a13.png?resize=200%2C52"
         ],
-        "width": 800,
-        "height": 800,
+        "width": 1763,
+        "height": 926,
         "status": "ok"
       }
     },
     {
       "id": "06",
-      "title": "日経平均は6万円台回復",
-      "text": "次に、経済と市場の動きです。8日の東京株式市場で、日経平均株価は前日より388円97銭高い、6万12円33銭で取引を終えました。朝方は一時1000円を超えて下落しましたが、人工知能や半導体関連の銘柄に買い戻しが入り、3営業日ぶりに6万円台を回復しました。",
-      "source_url": "https://www.daily.co.jp/society/economics/2026/12/08/0021116067.shtml",
-      "source_name": "デイリースポーツ",
+      "title": "セミコンジャパン開幕",
+      "text": "次に、テクノロジーの話題です。9日、東京ビッグサイトで半導体の国際展示会「セミコンジャパン2026」が開幕しました。50回目の節目となる今回は、過去最多の1300を超える企業や団体が出展しています。人工知能が現実世界で機械を動かす「フィジカルAI」の分野では、人の仕事を代替するロボットが実演されました。会期は11日までです。",
+      "source_url": "https://www.okinawatimes.co.jp/articles/-/1984315",
+      "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://i.daily.jp/society/economics/2026/12/08/Images/f_21116072.jpg",
-          "https://i.daily.jp/assets/pc/img/logo-desktop.png"
+          "https://oki.ismcdn.jp/common/google/GoogleDiscoverThumbnail_2026-06-11.jpg",
+          "https://oki.ismcdn.jp/common/otp/icon/icon-x.svg"
         ],
-        "width": 338,
-        "height": 450,
+        "width": 1280,
+        "height": 720,
         "status": "rejected:keyword"
       }
     },
     {
       "id": "07",
-      "title": "米株はAI銘柄が反発",
-      "text": "アメリカの株式市場では、日本時間の今朝の取引で、人工知能関連の銘柄を中心に買い戻しが広がり、ナスダック総合指数は序盤で0.5パーセントほど上昇しています。市場は、8日から始まったアメリカ連邦公開市場委員会の結果に注目しており、0.25ポイントの利上げがほぼ織り込まれています。なお、アメリカ市場はまだ取引中のため、これは途中経過です。",
-      "source_url": "https://wdsm710.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/",
-      "source_name": "ロイター",
-      "image_url": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/08/2026-12-08T110211Z_1_LYNXMPEMB70UX_RTROPTP_3_USA-STOCKS.JPG",
+      "title": "グーグル新画像AIを発表",
+      "text": "グーグルは、画像生成・編集AIの最新版「Nano Banana 3」を発表しました。画像の中の人物や物だけをタップで選んで編集でき、1枚の画像を背景や物体、文字のレイヤーに分けて編集することもできます。生成した画像には目に見えない電子透かしが入り、出どころや編集履歴を確認できるようにしています。",
+      "source_url": "https://news.yahoo.co.jp/articles/1a276e9eb2f3c38196640c4419ace9e6b6ac36bd",
+      "source_name": "ITmedia NEWS",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00000028-zdn_n-000-2-view.jpg?exp=10800",
       "image": {
-        "url": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/08/2026-12-08T110211Z_1_LYNXMPEMB70UX_RTROPTP_3_USA-STOCKS.JPG",
+        "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00000028-zdn_n-000-2-view.jpg?exp=10800",
         "candidates": [
-          "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/08/2026-12-08T110211Z_1_LYNXMPEMB70UX_RTROPTP_3_USA-STOCKS.JPG",
-          "https://wdsm710.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/\\/\\/media-cdn.socastsrm.com\\/images\\/social\\/png\\/facebook.png"
+          "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00000028-zdn_n-000-2-view.jpg?exp=10800",
+          "https://s.yimg.jp/c/logo/f/2.0/news_r_34_2x.png"
         ],
-        "width": 800,
-        "height": 533,
+        "width": 1230,
+        "height": 643,
         "status": "ok"
-      }
-    },
-    {
-      "id": "08",
-      "title": "AI楽曲の収益分配を除外",
-      "text": "次に、テクノロジーの話題です。ユーチューブは、完全に人工知能で作られた楽曲について、音楽配信サービスの収益分配の対象から外すと発表しました。広告収益は対象外で、歌手の声をまねた人工知能コンテンツを検出する機能も導入します。人間のアーティストに収益が届くようにする狙いです。",
-      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source_name": "TechCrunch",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-          "https://techcrunch.com/wp-content/uploads/2026/05/tc-lockup-hp.svg"
-        ],
-        "width": 1200,
-        "height": 800,
-        "status": "rejected:size"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。アメリカの連邦公開市場委員会の結果は、日本時間の10日未明に公表される見通しです。国会では、会期末の12日を控え、消費税減税法案などの審議が大詰めを迎えます。以上です。よい一日を。",
+      "text": "今日の注目予定です。イスラエル国会の新政権信任投票が、日本時間の今夜9時に行われます。アメリカでは11月の消費者物価指数が今夜発表される予定で、FRBの利上げ路線を占う材料として注目されます。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
