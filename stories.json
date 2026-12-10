@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T04:43:39+09:00",
-  "main_text_sha256": "4e6925102427860cd62c7abec922dcb8f52ef507372e0b27e8e1afb3d12774a4",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T04:40:40+09:00",
+  "main_text_sha256": "9e97003d9290ea8bb79f5f3dd4731da80d578e7ddfcdf25011edab83f68b7daa",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
-      "title": "朝のごあいさつ",
-      "text": "おはようございます。12月10日木曜日の朝ニュースです。",
+      "title": "朝の挨拶",
+      "text": "おはようございます。12月11日金曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,16 +22,87 @@
     },
     {
       "id": "01",
-      "title": "北朝鮮がミサイル2発発射",
-      "text": "9日午後4時27分ごろと43分ごろ、北朝鮮が内陸部から東方向へ、少なくとも2発の弾道ミサイルを発射しました。いずれも日本の排他的経済水域の外に落下したとみられ、被害の情報は入っていません。2発目は最高高度およそ50キロ、870キロ以上飛び、変則軌道で飛んだ可能性もあるとして、防衛省が分析を進めています。政府は、国連安保理決議に違反するとして、北朝鮮に厳重に抗議し、強く非難しました。",
-      "source_url": "https://news.ntv.co.jp/category/politics/99015795bdf84cb59cb5b402da5c1410",
-      "source_name": "日テレNEWS",
-      "image_url": "https://news.ntv.co.jp/gimage/n24/articles/fd934e43264d47888ae7e233e14d952e/5822064c-ac97-4198-a09d-fde214ee0787.jpg?w=1200",
+      "title": "北朝鮮ミサイル2日連続",
+      "text": "まず国内の話題です。北朝鮮は10日午後、平壌付近から日本海に向けて短距離弾道ミサイル数発を発射しました。防衛省によりますと、少なくとも2発が東方向に飛び、日本海に落下したとみられます。日本の排他的経済水域の外に落ちたとみられ、現時点で被害の報告はありません。北朝鮮の弾道ミサイル発射は9日に続き2日連続で、変則軌道で飛んだ可能性も含め、日米韓で分析が続けられています。政府は、断じて容認できないとして抗議の姿勢を示しました。",
+      "source_url": "https://www.sakigake.jp/news/article/20261210CO0114/",
+      "source_name": "秋田魁新報",
+      "image_url": null,
       "image": {
-        "url": "https://news.ntv.co.jp/gimage/n24/articles/fd934e43264d47888ae7e233e14d952e/5822064c-ac97-4198-a09d-fde214ee0787.jpg?w=1200",
+        "url": null,
         "candidates": [
-          "https://news.ntv.co.jp/gimage/n24/articles/fd934e43264d47888ae7e233e14d952e/5822064c-ac97-4198-a09d-fde214ee0787.jpg?w=1200",
-          "https://news.ntv.co.jp/images/provider_logos/logos/NTV_H32px.png"
+          "https://cdn.sakigake.jp/newspack/PN2026121001002437.-.-.CI0003.jpg",
+          "https://www.sakigake.jp/weather/img/tenki_202.webp"
+        ],
+        "width": 450,
+        "height": 286,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "02",
+      "title": "臨時国会、会期延長へ調整",
+      "text": "国会では、消費税減税関連法案の採決をめぐり与野党の対立が続いています。政府与党は、12日に会期末を迎える臨時国会について、会期延長の最終調整に入りました。11日午後の参院特別委員会には高市総理大臣が出席して質疑が行われますが、採決の日程では合意できていません。衆院議員の定数削減法案も審議入りの見通しが立っておらず、会期は1週間程度延長される公算が大きくなっています。",
+      "source_url": "https://373news.com/news/national/detail/2026121001002670",
+      "source_name": "南日本新聞",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://373news.com/_news/newspack/photo/2026/12/PN2026121001002694.-.-.CI0003.jpg",
+          "https://373news.com/assets/core/base/images/twitter.png"
+        ],
+        "width": 450,
+        "height": 268,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "03",
+      "title": "安保関連費5年で80兆円超",
+      "text": "政府は、安全保障関連3文書の改定で示す2027年度から5年間の防衛費と関連経費の総額を、80兆円超とする調整に入りました。2031年度には、国内総生産比で3パーセント程度とする方針を掲げる見通しです。高市総理大臣は11日に有識者会議の報告書を受け取り、財源確保を指示するとされています。防衛費の大幅な積み上げに向け、財源の議論が焦点になりそうです。",
+      "source_url": "https://www.47news.jp/15361163.html",
+      "source_name": "47NEWS",
+      "image_url": "https://img.cf.47news.jp/public/photo/f305e57ae2677426cb0a020b4b8b5706/photo.jpg",
+      "image": {
+        "url": "https://img.cf.47news.jp/public/photo/f305e57ae2677426cb0a020b4b8b5706/photo.jpg",
+        "candidates": [
+          "https://img.cf.47news.jp/public/photo/f305e57ae2677426cb0a020b4b8b5706/photo.jpg",
+          "https://www.47news.jp/lib/common/img/header_logo.svg"
+        ],
+        "width": 1586,
+        "height": 2139,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "04",
+      "title": "全銀協で個人情報流出か",
+      "text": "全国銀行協会は10日、運営する個人信用情報センターのシステムが不正アクセスを受け、延べ約12万4千人分の氏名や住所などが流出した恐れがあると発表しました。うち約8千人分には借り入れ情報も含まれ、免許証など本人確認書類の画像が漏れた可能性もあります。9日に不正アクセスを検知してサービスを休止しており、11日午後に記者会見で詳細を説明する予定です。不審なメールや電話への注意が呼びかけられています。",
+      "source_url": "https://www.tokyo-np.co.jp/article/534153",
+      "source_name": "東京新聞",
+      "image_url": "https://static.tokyo-np.co.jp/image/article/size1/c/f/8/c/cf8c988901762633aa96f6cf63101742_1.jpg",
+      "image": {
+        "url": "https://static.tokyo-np.co.jp/image/article/size1/c/f/8/c/cf8c988901762633aa96f6cf63101742_1.jpg",
+        "candidates": [
+          "https://static.tokyo-np.co.jp/image/article/size1/c/f/8/c/cf8c988901762633aa96f6cf63101742_1.jpg"
+        ],
+        "width": 1000,
+        "height": 751,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "05",
+      "title": "道新記者の勾留3カ月延長",
+      "text": "次に、世界の話題です。ロシアでスパイ容疑により拘束されている北海道新聞の今井裕紀記者について、モスクワの裁判所は勾留期間を来年3月13日まで、約3カ月延長することを決めました。今井記者は出廷し、ジャーナリスト以外の何者でもないと訴えて容疑を否定しました。高市総理大臣は極めて遺憾だと述べ、即時解放に向けたロシアへの働きかけを続けるとしています。",
+      "source_url": "https://www.fnn.jp/articles/-/1169130",
+      "source_name": "FNNプライムオンライン",
+      "image_url": "https://fnn.ismcdn.jp/mwimgs/a/5/1200/img_a5c7f0b2142329b880e7569ddac5aa69677837.jpg",
+      "image": {
+        "url": "https://fnn.ismcdn.jp/mwimgs/a/5/1200/img_a5c7f0b2142329b880e7569ddac5aa69677837.jpg",
+        "candidates": [
+          "https://fnn.ismcdn.jp/mwimgs/a/5/1200/img_a5c7f0b2142329b880e7569ddac5aa69677837.jpg",
+          "https://fnn.ismcdn.jp/common/images/logo_ver_2020.svg"
         ],
         "width": 1200,
         "height": 675,
@@ -39,78 +110,11 @@
       }
     },
     {
-      "id": "02",
-      "title": "FRBが0.25パーセント利上げ",
-      "text": "アメリカのFRBは9日、政策金利を0.25パーセント引き上げ、4.00から4.25パーセントとすることを決めました。利上げはことし9月以来2会合ぶりで、決定は全会一致でした。あわせて示された見通しでは、2027年にさらに2回の利上げが必要になるとされました。",
-      "source_url": "https://www.reuters.com/jp/economy/federal-reserve-board/HPOOXAUDINLHNLQB2YBTGRQSME-2026-12-09/",
-      "source_name": "ロイター",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
-      }
-    },
-    {
-      "id": "03",
-      "title": "イスラエルで政権交代へ",
-      "text": "次に、世界の話題です。イスラエルでは、アイゼンコット元参謀総長が率いる新政権の信任投票が、10日午後、日本時間の今夜9時から国会で行われます。アイゼンコット氏は、ネタニヤフ首相を支えてきた宗教政党とも新たに連立で合意し、承認されれば、19年以上にわたって首相を務めたネタニヤフ氏が退陣することになります。9日には、ネタニヤフ政権が2023年に進めた司法制度改革の主要部分を撤回する採決も行われました。",
-      "source_url": "https://www.asahi.com/articles/ASVD92RCLVD9UHBI013M.html?iref=ogimage_rek",
-      "source_name": "朝日新聞",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
-      }
-    },
-    {
-      "id": "04",
-      "title": "日経平均は657円安",
-      "text": "次に、経済と市場の動きです。9日の東京株式市場で、日経平均株価は前日より657円34銭安い、5万9354円99銭で取引を終えました。アメリカで半導体株が売られた流れを受け、人工知能や半導体関連の銘柄が売られ、下げ幅は一時900円を超えました。東証株価指数も22.35ポイント安い、3870.89でした。",
-      "source_url": "https://www.nikkei.com/article/DGXZQOFL095NM0Z01C26A2000000/",
-      "source_name": "日本経済新聞",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-          "https://www.nikkei.com/.resources/k-components/icon/search-sparkle.rev-a698129.svg"
-        ],
-        "width": 1200,
-        "height": 630,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "05",
-      "title": "米株は利上げ受け下落",
-      "text": "アメリカの株式市場では、FRBの利上げ決定を受けて株価が下落しています。日本時間の今朝の取引で、S&P500は0.8パーセントほど下落し、ダウ平均は400ドルほど、ナスダック総合指数も0.7パーセントほど下げています。2027年にさらに2回の利上げが示唆されたことが嫌気された形です。なお、アメリカ市場はまだ取引中のため、これは途中経過です。",
-      "source_url": "https://www.reflector.com/news/national/us-stocks-fall-after-the-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/article_6d25d40f-11ba-5f27-a9a8-c1c2365eaa1d.html",
-      "source_name": "AP通信",
-      "image_url": "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/assets/v3/editorial/d/6e/d6ef959c-d38f-5adc-a93b-e2299da467b0/6b179347515c3.image.jpg?crop=1763%2C926%2C0%2C124&amp;resize=1200%2C630&amp;order=crop%2Cresize",
-      "image": {
-        "url": "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/assets/v3/editorial/d/6e/d6ef959c-d38f-5adc-a93b-e2299da467b0/6b179347515c3.image.jpg?crop=1763%2C926%2C0%2C124&amp;resize=1200%2C630&amp;order=crop%2Cresize",
-        "candidates": [
-          "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/assets/v3/editorial/d/6e/d6ef959c-d38f-5adc-a93b-e2299da467b0/6b179347515c3.image.jpg?crop=1763%2C926%2C0%2C124&amp;resize=1200%2C630&amp;order=crop%2Cresize",
-          "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/assets/v3/editorial/d/6e/d6ef959c-d38f-5adc-a93b-e2299da467b0/6b179347515c3.image.jpg?crop=1763%2C926%2C0%2C124&amp;resize=438%2C230&amp;order=crop%2Cresize",
-          "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/custom/image/daf4fada-de49-11ea-bb03-f7460ccc7a13.png?resize=200%2C52"
-        ],
-        "width": 1763,
-        "height": 926,
-        "status": "ok"
-      }
-    },
-    {
       "id": "06",
-      "title": "セミコンジャパン開幕",
-      "text": "次に、テクノロジーの話題です。9日、東京ビッグサイトで半導体の国際展示会「セミコンジャパン2026」が開幕しました。50回目の節目となる今回は、過去最多の1300を超える企業や団体が出展しています。人工知能が現実世界で機械を動かす「フィジカルAI」の分野では、人の仕事を代替するロボットが実演されました。会期は11日までです。",
-      "source_url": "https://www.okinawatimes.co.jp/articles/-/1984315",
-      "source_name": "共同通信",
+      "title": "硤合氏にノーベル化学賞",
+      "text": "スウェーデンのストックホルムでは、ノーベル賞の授賞式が開かれ、東京理科大学の硤合憲三栄誉教授に化学賞が授与されました。不斉自己触媒反応の発見が評価されたもので、生命の起源の研究にもつながる成果とされています。硤合氏は祝賀会で、栄誉は決して自分一人のものではなく、長年の協力関係が研究を大きく発展させてくれたと挨拶していました。",
+      "source_url": "https://www.okinawatimes.co.jp/articles/-/1985148",
+      "source_name": "沖縄タイムス",
       "image_url": null,
       "image": {
         "url": null,
@@ -125,26 +129,41 @@
     },
     {
       "id": "07",
-      "title": "グーグル新画像AIを発表",
-      "text": "グーグルは、画像生成・編集AIの最新版「Nano Banana 3」を発表しました。画像の中の人物や物だけをタップで選んで編集でき、1枚の画像を背景や物体、文字のレイヤーに分けて編集することもできます。生成した画像には目に見えない電子透かしが入り、出どころや編集履歴を確認できるようにしています。",
-      "source_url": "https://news.yahoo.co.jp/articles/1a276e9eb2f3c38196640c4419ace9e6b6ac36bd",
-      "source_name": "ITmedia NEWS",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00000028-zdn_n-000-2-view.jpg?exp=10800",
+      "title": "米国株は大幅安の途中経過",
+      "text": "次に、経済と市場の話題です。10日の東京市場では、日経平均株価が前日より459円高い5万9814円で取引を終えました。一方、夜間のニューヨーク市場はまだ取引の途中で、主要指数はそろって大幅に下落しています。ダウ平均は一時2パーセントを超える下げとなり、ナスダック総合指数やSアンドP500も2パーセント前後下げています。前日にアメリカの中央銀行が0.25パーセントの利上げを決め、10日に発表された11月の消費者物価指数も前年同月比3.7パーセントの上昇と高止まりしたことで、利上げが続くとの見方が強まりました。ドル円相場は1ドル161円台前半で推移しています。",
+      "source_url": null,
+      "source_name": "",
+      "image_url": null,
       "image": {
-        "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00000028-zdn_n-000-2-view.jpg?exp=10800",
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "none"
+      }
+    },
+    {
+      "id": "08",
+      "title": "水星探査機みおが分離",
+      "text": "最後に、科学の話題です。日本とヨーロッパが共同で進める水星探査計画ベピコロンボで、日本の探査機みおとヨーロッパの探査機が分離しました。2機は結合した状態で水星に到着し、分離後は別々の軌道を飛行します。2機体制による水星の周回観測は世界初で、来年4月にも本格的に始まる見通しです。水星の磁場や内部構造の解明が期待されています。",
+      "source_url": "https://www.nishinippon.co.jp/item/1570067/",
+      "source_name": "西日本新聞",
+      "image_url": "https://www.nishinippon.co.jp/uploads/image/1968654/sns_PN2026121001001216.-.-.CI0003.jpg",
+      "image": {
+        "url": "https://www.nishinippon.co.jp/uploads/image/1968654/sns_PN2026121001001216.-.-.CI0003.jpg",
         "candidates": [
-          "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00000028-zdn_n-000-2-view.jpg?exp=10800",
-          "https://s.yimg.jp/c/logo/f/2.0/news_r_34_2x.png"
+          "https://www.nishinippon.co.jp/uploads/image/1968654/sns_PN2026121001001216.-.-.CI0003.jpg",
+          "https://www.nishinippon.co.jp/assets/nnp/img/common/header/me.svg"
         ],
-        "width": 1230,
-        "height": 643,
+        "width": 1200,
+        "height": 1200,
         "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。イスラエル国会の新政権信任投票が、日本時間の今夜9時に行われます。アメリカでは11月の消費者物価指数が今夜発表される予定で、FRBの利上げ路線を占う材料として注目されます。以上です。よい一日を。",
+      "text": "今日の注目予定です。国会では午後、消費税減税関連法案を審議する参院特別委員会に高市総理大臣が出席し、採決をめぐる与野党の協議も続く見通しです。また、全国銀行協会が午後、個人情報流出の恐れについて記者会見を開きます。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
