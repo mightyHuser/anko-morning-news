@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T04:40:40+09:00",
-  "main_text_sha256": "9e97003d9290ea8bb79f5f3dd4731da80d578e7ddfcdf25011edab83f68b7daa",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T04:41:35+09:00",
+  "main_text_sha256": "c7db75c8181c2200176761558a0da2b273afe3b6a5b83fe4b3ae85374f7f1fe7",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月11日金曜日の朝ニュースです。",
+      "text": "おはようございます。12月12日土曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,148 +22,179 @@
     },
     {
       "id": "01",
-      "title": "北朝鮮ミサイル2日連続",
-      "text": "まず国内の話題です。北朝鮮は10日午後、平壌付近から日本海に向けて短距離弾道ミサイル数発を発射しました。防衛省によりますと、少なくとも2発が東方向に飛び、日本海に落下したとみられます。日本の排他的経済水域の外に落ちたとみられ、現時点で被害の報告はありません。北朝鮮の弾道ミサイル発射は9日に続き2日連続で、変則軌道で飛んだ可能性も含め、日米韓で分析が続けられています。政府は、断じて容認できないとして抗議の姿勢を示しました。",
-      "source_url": "https://www.sakigake.jp/news/article/20261210CO0114/",
-      "source_name": "秋田魁新報",
+      "title": "小型機墜落、3人不明",
+      "text": "まず国内の緊急の話題です。11日午前、大分空港を離陸した本田航空の訓練用小型機が愛媛県の佐田岬沖で消息を絶ち、国土交通省は同日夜、墜落したと発表しました。教官2人と訓練生1人の合わせて3人が乗っていて、現場海域では機体の一部や油が見つかり、海上保安庁や自衛隊が捜索を続けています。運輸安全委員会は航空事故調査官3人を指名しました。",
+      "source_url": "https://www.sanyonews.jp/article/2036379",
+      "source_name": "山陽新聞",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://cdn.sakigake.jp/newspack/PN2026121001002437.-.-.CI0003.jpg",
-          "https://www.sakigake.jp/weather/img/tenki_202.webp"
+          "https://static.sanyonews.jp/image/article/size1/9/2/6/8/926815355c62f95ff9bea776247aea21_1.jpg",
+          "https://static.sanyonews.jp/files/img/logo.svg"
         ],
         "width": 450,
-        "height": 286,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "02",
-      "title": "臨時国会、会期延長へ調整",
-      "text": "国会では、消費税減税関連法案の採決をめぐり与野党の対立が続いています。政府与党は、12日に会期末を迎える臨時国会について、会期延長の最終調整に入りました。11日午後の参院特別委員会には高市総理大臣が出席して質疑が行われますが、採決の日程では合意できていません。衆院議員の定数削減法案も審議入りの見通しが立っておらず、会期は1週間程度延長される公算が大きくなっています。",
-      "source_url": "https://373news.com/news/national/detail/2026121001002670",
-      "source_name": "南日本新聞",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://373news.com/_news/newspack/photo/2026/12/PN2026121001002694.-.-.CI0003.jpg",
-          "https://373news.com/assets/core/base/images/twitter.png"
-        ],
-        "width": 450,
-        "height": 268,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "03",
-      "title": "安保関連費5年で80兆円超",
-      "text": "政府は、安全保障関連3文書の改定で示す2027年度から5年間の防衛費と関連経費の総額を、80兆円超とする調整に入りました。2031年度には、国内総生産比で3パーセント程度とする方針を掲げる見通しです。高市総理大臣は11日に有識者会議の報告書を受け取り、財源確保を指示するとされています。防衛費の大幅な積み上げに向け、財源の議論が焦点になりそうです。",
-      "source_url": "https://www.47news.jp/15361163.html",
-      "source_name": "47NEWS",
-      "image_url": "https://img.cf.47news.jp/public/photo/f305e57ae2677426cb0a020b4b8b5706/photo.jpg",
-      "image": {
-        "url": "https://img.cf.47news.jp/public/photo/f305e57ae2677426cb0a020b4b8b5706/photo.jpg",
-        "candidates": [
-          "https://img.cf.47news.jp/public/photo/f305e57ae2677426cb0a020b4b8b5706/photo.jpg",
-          "https://www.47news.jp/lib/common/img/header_logo.svg"
-        ],
-        "width": 1586,
-        "height": 2139,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "04",
-      "title": "全銀協で個人情報流出か",
-      "text": "全国銀行協会は10日、運営する個人信用情報センターのシステムが不正アクセスを受け、延べ約12万4千人分の氏名や住所などが流出した恐れがあると発表しました。うち約8千人分には借り入れ情報も含まれ、免許証など本人確認書類の画像が漏れた可能性もあります。9日に不正アクセスを検知してサービスを休止しており、11日午後に記者会見で詳細を説明する予定です。不審なメールや電話への注意が呼びかけられています。",
-      "source_url": "https://www.tokyo-np.co.jp/article/534153",
-      "source_name": "東京新聞",
-      "image_url": "https://static.tokyo-np.co.jp/image/article/size1/c/f/8/c/cf8c988901762633aa96f6cf63101742_1.jpg",
-      "image": {
-        "url": "https://static.tokyo-np.co.jp/image/article/size1/c/f/8/c/cf8c988901762633aa96f6cf63101742_1.jpg",
-        "candidates": [
-          "https://static.tokyo-np.co.jp/image/article/size1/c/f/8/c/cf8c988901762633aa96f6cf63101742_1.jpg"
-        ],
-        "width": 1000,
-        "height": 751,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "05",
-      "title": "道新記者の勾留3カ月延長",
-      "text": "次に、世界の話題です。ロシアでスパイ容疑により拘束されている北海道新聞の今井裕紀記者について、モスクワの裁判所は勾留期間を来年3月13日まで、約3カ月延長することを決めました。今井記者は出廷し、ジャーナリスト以外の何者でもないと訴えて容疑を否定しました。高市総理大臣は極めて遺憾だと述べ、即時解放に向けたロシアへの働きかけを続けるとしています。",
-      "source_url": "https://www.fnn.jp/articles/-/1169130",
-      "source_name": "FNNプライムオンライン",
-      "image_url": "https://fnn.ismcdn.jp/mwimgs/a/5/1200/img_a5c7f0b2142329b880e7569ddac5aa69677837.jpg",
-      "image": {
-        "url": "https://fnn.ismcdn.jp/mwimgs/a/5/1200/img_a5c7f0b2142329b880e7569ddac5aa69677837.jpg",
-        "candidates": [
-          "https://fnn.ismcdn.jp/mwimgs/a/5/1200/img_a5c7f0b2142329b880e7569ddac5aa69677837.jpg",
-          "https://fnn.ismcdn.jp/common/images/logo_ver_2020.svg"
-        ],
-        "width": 1200,
-        "height": 675,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "06",
-      "title": "硤合氏にノーベル化学賞",
-      "text": "スウェーデンのストックホルムでは、ノーベル賞の授賞式が開かれ、東京理科大学の硤合憲三栄誉教授に化学賞が授与されました。不斉自己触媒反応の発見が評価されたもので、生命の起源の研究にもつながる成果とされています。硤合氏は祝賀会で、栄誉は決して自分一人のものではなく、長年の協力関係が研究を大きく発展させてくれたと挨拶していました。",
-      "source_url": "https://www.okinawatimes.co.jp/articles/-/1985148",
-      "source_name": "沖縄タイムス",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://oki.ismcdn.jp/common/google/GoogleDiscoverThumbnail_2026-06-11.jpg",
-          "https://oki.ismcdn.jp/common/otp/icon/icon-x.svg"
-        ],
-        "width": 1280,
-        "height": 720,
+        "height": 300,
         "status": "rejected:keyword"
       }
     },
     {
-      "id": "07",
-      "title": "米国株は大幅安の途中経過",
-      "text": "次に、経済と市場の話題です。10日の東京市場では、日経平均株価が前日より459円高い5万9814円で取引を終えました。一方、夜間のニューヨーク市場はまだ取引の途中で、主要指数はそろって大幅に下落しています。ダウ平均は一時2パーセントを超える下げとなり、ナスダック総合指数やSアンドP500も2パーセント前後下げています。前日にアメリカの中央銀行が0.25パーセントの利上げを決め、10日に発表された11月の消費者物価指数も前年同月比3.7パーセントの上昇と高止まりしたことで、利上げが続くとの見方が強まりました。ドル円相場は1ドル161円台前半で推移しています。",
-      "source_url": null,
-      "source_name": "",
+      "id": "02",
+      "title": "防衛費、5年で66.3兆円",
+      "text": "高市早苗首相は11日夜、2027年度から5年間の防衛費を66兆3000億円程度とする方針を表明しました。現行計画の43兆円程度から大幅な増額で、関連経費を含めた安全保障関連費は5年間で90兆円程度、2031年度には国内総生産の3パーセント程度になる見通しです。財源の一部については、法人課税も含めた税制措置を来年末に向けて検討するとしています。",
+      "source_url": "https://www.asahi.com/articles/ASVDC4CR9VDCUQIP01RM.html?iref=ogimage_rek",
+      "source_name": "朝日新聞",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [],
         "width": null,
         "height": null,
-        "status": "none"
+        "status": "error:page:TimeoutError"
+      }
+    },
+    {
+      "id": "03",
+      "title": "楽天証券、271万件に2000円",
+      "text": "楽天証券は11日、大規模な情報漏えい問題で初めて記者会見を開き、資産残高や年収などの情報が流出した約271万件の顧客に、1人当たり2000円相当のおわびを支払うと発表しました。漏えいは全体で約1639万件に上り、楠雄治社長は心よりおわびすると陳謝しました。漏えいに起因した不正ログインや不正取引は、現時点では確認されていないとしています。",
+      "source_url": "https://www.nippon.com/ja/articles/-/58814",
+      "source_name": "時事通信",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://nippon.ismcdn.jp/mwimgs/a/8/1200wm/img_a8e0938ce6eac761a3cdccc4a6eea84724526.jpg",
+          "https://nippon.ismcdn.jp/common/images/icon-menu.svg"
+        ],
+        "width": 450,
+        "height": 262,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "04",
+      "title": "ウィシュマさん、国に賠償命令",
+      "text": "名古屋地方裁判所は11日、名古屋入管の施設で亡くなったスリランカ人女性ウィシュマさんの遺族への賠償として、国に2600万円の支払いを命じました。適切な医療を受けられなかったことによる栄養失調と脱水が死因だと判断しました。",
+      "source_url": "https://english.kyodonews.net/articles/-/94193",
+      "source_name": "共同通信",
+      "image_url": "https://english-kyodo.ismcdn.jp/mwimgs/9/2/1200x/img_92224024490d349ae6a475c9c6f3f3c0775170.jpg",
+      "image": {
+        "url": "https://english-kyodo.ismcdn.jp/mwimgs/9/2/1200x/img_92224024490d349ae6a475c9c6f3f3c0775170.jpg",
+        "candidates": [
+          "https://english-kyodo.ismcdn.jp/mwimgs/9/2/1200x/img_92224024490d349ae6a475c9c6f3f3c0775170.jpg",
+          "https://english-kyodo.ismcdn.jp/common/images/icons/icon_facebook.svg"
+        ],
+        "width": 1200,
+        "height": 727,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "05",
+      "title": "イスラエル、ネタニヤフ氏退陣",
+      "text": "次に、世界の話題です。イスラエル国会は10日、元軍参謀総長のアイゼンコット氏を首相とする新連立政権を賛成多数で承認し、通算19年以上首相を務めたネタニヤフ氏が退陣しました。新政権は少数与党で、混乱が続く中東情勢が緊張緩和に向かうかどうかが焦点となります。",
+      "source_url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Main&no=2026121101000945",
+      "source_name": "共同通信",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://www.yamagata-np.jp/images/title.gif",
+          "https://www.facebook.com/tr?id=735566451254136&ev=PageView&noscript=1"
+        ],
+        "width": null,
+        "height": null,
+        "status": "rejected:type"
+      }
+    },
+    {
+      "id": "06",
+      "title": "プーチン氏、年末年始の停戦に合意",
+      "text": "アメリカのトランプ大統領は11日、ロシアのプーチン大統領と生産的な対話を行い、ウクライナ戦争で12月31日から1月2日までと、1月6日から8日までの祝日期間中の停戦にプーチン氏が合意したと明らかにしました。12月24日から26日の停戦も要請し、双方が検討していると述べています。",
+      "source_url": "https://www.reuters.com/jp/world/ukraine/I6IAU6COIFL7JFNQN7CI57TFRM-2026-12-11/",
+      "source_name": "ロイター",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
+      }
+    },
+    {
+      "id": "07",
+      "title": "習主席、13日から訪米へ",
+      "text": "中国外務省は11日、習近平国家主席が20か国・地域首脳会議への出席のため13日からアメリカを訪問すると発表しました。トランプ大統領との会談も見通されています。",
+      "source_url": "https://www.jiji.com/jc/article?k=2026121101074&g=flash",
+      "source_name": "時事通信",
+      "image_url": "https://www.jiji.com/img/jijicom_og_image-flash.jpg",
+      "image": {
+        "url": "https://www.jiji.com/img/jijicom_og_image-flash.jpg",
+        "candidates": [
+          "https://www.jiji.com/img/jijicom_og_image-flash.jpg",
+          "https://www.jiji.com/img/logo.svg"
+        ],
+        "width": 1200,
+        "height": 630,
+        "status": "ok"
       }
     },
     {
       "id": "08",
-      "title": "水星探査機みおが分離",
-      "text": "最後に、科学の話題です。日本とヨーロッパが共同で進める水星探査計画ベピコロンボで、日本の探査機みおとヨーロッパの探査機が分離しました。2機は結合した状態で水星に到着し、分離後は別々の軌道を飛行します。2機体制による水星の周回観測は世界初で、来年4月にも本格的に始まる見通しです。水星の磁場や内部構造の解明が期待されています。",
-      "source_url": "https://www.nishinippon.co.jp/item/1570067/",
-      "source_name": "西日本新聞",
-      "image_url": "https://www.nishinippon.co.jp/uploads/image/1968654/sns_PN2026121001001216.-.-.CI0003.jpg",
+      "title": "日経平均、2249円安",
+      "text": "次に、経済と市場の話題です。11日の東京株式市場で日経平均株価は大幅に反落し、前日比2249円43銭安の5万7564円61銭で取引を終え、約2週間ぶりに5万8000円を割り込みました。アメリカでデータセンター建設の一時停止が明らかになり、人工知能投資への不安が広がった流れを引き継ぎました。",
+      "source_url": "https://www.asahi.com/articles/ASVDC02RQVDCULFA001M.html?iref=ogimage_rek",
+      "source_name": "朝日新聞",
+      "image_url": null,
       "image": {
-        "url": "https://www.nishinippon.co.jp/uploads/image/1968654/sns_PN2026121001001216.-.-.CI0003.jpg",
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:TimeoutError"
+      }
+    },
+    {
+      "id": "09",
+      "title": "米国株、反発して推移",
+      "text": "夜間のアメリカ市場は、前日の大幅安から動きが落ち着き、取引途中の段階でダウ平均は小幅高、ナスダックもプラス圏で推移しています。まだ取引は終わっていないため、終値はこの後の確認が必要です。",
+      "source_url": "https://fx.minkabu.jp/news/386942",
+      "source_name": "みんかぶ",
+      "image_url": "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
+      "image": {
+        "url": "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
         "candidates": [
-          "https://www.nishinippon.co.jp/uploads/image/1968654/sns_PN2026121001001216.-.-.CI0003.jpg",
-          "https://www.nishinippon.co.jp/assets/nnp/img/common/header/me.svg"
+          "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
+          "https://fx.minkabu.jp/assets/fx_logo-a7c1c7b6b81e0fb00c334e40b314573fcf44c5cc2ef53e12609209803177e503.svg"
         ],
         "width": 1200,
-        "height": 1200,
+        "height": 630,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "10",
+      "title": "日立とSakana AIが提携",
+      "text": "次に、テクノロジーの話題です。日立製作所とSakana AIは11日、サイバーセキュリティとソブリンAIの領域で戦略的アライアンスを締結したと発表しました。人工知能で脆弱性を発見し修復する防御技術や、製造設備など物理的なシステムと連携するフィジカルAIの安全な社会実装を目指します。",
+      "source_url": "https://news.mynavi.jp/techplus/article/20261211-5529776/",
+      "source_name": "TECH+",
+      "image_url": "https://news.mynavi.jp/techplus/article/20261211-5529776/ogp_images/ogp.jpg",
+      "image": {
+        "url": "https://news.mynavi.jp/techplus/article/20261211-5529776/ogp_images/ogp.jpg",
+        "candidates": [
+          "https://news.mynavi.jp/techplus/article/20261211-5529776/ogp_images/ogp.jpg",
+          "https://news.mynavi.jp/images/techplus/logo-tech.png"
+        ],
+        "width": 800,
+        "height": 450,
         "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。国会では午後、消費税減税関連法案を審議する参院特別委員会に高市総理大臣が出席し、採決をめぐる与野党の協議も続く見通しです。また、全国銀行協会が午後、個人情報流出の恐れについて記者会見を開きます。以上です。よい一日を。",
+      "text": "今日の注目予定です。佐田岬沖では小型機に乗っていた3人の捜索が続く見通しで、続報が待たれます。また、来週14日には食品の消費税減税法案の参議院での採決が予定されています。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
