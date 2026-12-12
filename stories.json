@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T04:41:35+09:00",
-  "main_text_sha256": "c7db75c8181c2200176761558a0da2b273afe3b6a5b83fe4b3ae85374f7f1fe7",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T04:41:29+09:00",
+  "main_text_sha256": "1d0e3ba617930ae110bb95f2cb0ad6e7a97cc53e5ac6cf3839801a9841a8a4f9",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月12日土曜日の朝ニュースです。",
+      "text": "おはようございます。12月13日日曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,16 +22,16 @@
     },
     {
       "id": "01",
-      "title": "小型機墜落、3人不明",
-      "text": "まず国内の緊急の話題です。11日午前、大分空港を離陸した本田航空の訓練用小型機が愛媛県の佐田岬沖で消息を絶ち、国土交通省は同日夜、墜落したと発表しました。教官2人と訓練生1人の合わせて3人が乗っていて、現場海域では機体の一部や油が見つかり、海上保安庁や自衛隊が捜索を続けています。運輸安全委員会は航空事故調査官3人を指名しました。",
-      "source_url": "https://www.sanyonews.jp/article/2036379",
-      "source_name": "山陽新聞",
+      "title": "小型機、海底で発見",
+      "text": "まず国内の緊急の話題です。愛媛県の佐田岬沖で11日に墜落した本田航空の小型機について、海上保安庁は12日、水深およそ66メートルの海底で翼らしき物を発見し、書かれた文字などから事故機と判断したと発表しました。乗っていた教官2人と訓練生1人の合わせて3人の行方はまだ分かっておらず、捜索が続けられています。機体の引き揚げも検討されていて、運輸安全委員会の調査官は本田航空の大分事業所で整備状況などを調べています。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/12/1664771",
+      "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://static.sanyonews.jp/image/article/size1/9/2/6/8/926815355c62f95ff9bea776247aea21_1.jpg",
-          "https://static.sanyonews.jp/files/img/logo.svg"
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1664771/main/photo/tm6b1d1f28_c5f290090.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
         "width": 450,
         "height": 300,
@@ -40,79 +40,116 @@
     },
     {
       "id": "02",
-      "title": "防衛費、5年で66.3兆円",
-      "text": "高市早苗首相は11日夜、2027年度から5年間の防衛費を66兆3000億円程度とする方針を表明しました。現行計画の43兆円程度から大幅な増額で、関連経費を含めた安全保障関連費は5年間で90兆円程度、2031年度には国内総生産の3パーセント程度になる見通しです。財源の一部については、法人課税も含めた税制措置を来年末に向けて検討するとしています。",
-      "source_url": "https://www.asahi.com/articles/ASVDC4CR9VDCUQIP01RM.html?iref=ogimage_rek",
-      "source_name": "朝日新聞",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:TimeoutError"
-      }
-    },
-    {
-      "id": "03",
-      "title": "楽天証券、271万件に2000円",
-      "text": "楽天証券は11日、大規模な情報漏えい問題で初めて記者会見を開き、資産残高や年収などの情報が流出した約271万件の顧客に、1人当たり2000円相当のおわびを支払うと発表しました。漏えいは全体で約1639万件に上り、楠雄治社長は心よりおわびすると陳謝しました。漏えいに起因した不正ログインや不正取引は、現時点では確認されていないとしています。",
-      "source_url": "https://www.nippon.com/ja/articles/-/58814",
-      "source_name": "時事通信",
+      "title": "ワクチン基金に最大410億円",
+      "text": "政府は、世界規模で流行するおそれのある感染症のワクチン開発を支援する国際的な枠組みに、2027年から5年間で最大410億8000万円を拠出すると発表しました。上野厚生労働大臣が12日に明らかにしたもので、将来の感染症危機への備えを強化し、国際保健の分野で日本の存在感を高める狙いがあります。",
+      "source_url": "https://news.infoseek.co.jp/article/yomiuri_20261212_gyt1t00119/",
+      "source_name": "読売新聞",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://nippon.ismcdn.jp/mwimgs/a/8/1200wm/img_a8e0938ce6eac761a3cdccc4a6eea84724526.jpg",
-          "https://nippon.ismcdn.jp/common/images/icon-menu.svg"
+          "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261212_gyt1t00119_0-enlarge.jpg",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
         ],
-        "width": 450,
-        "height": 262,
+        "width": 500,
+        "height": 332,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "03",
+      "title": "宮川花子さん死去、72歳",
+      "text": "夫婦漫才コンビ、宮川大助・花子の宮川花子さんが11日、多発性骨髄腫のため奈良県内の病院で亡くなりました。72歳でした。所属する吉本興業が12日に発表しました。花子さんは2019年に病気を公表し、治療を続けながらなんばグランド花月の舞台に復帰するなど、闘病の姿でも多くの人に勇気を与えました。",
+      "source_url": "https://www.sanspo.com/article/20261212-DO7LCYHDF5AN3M2OYP42TKZ64Q/",
+      "source_name": "サンケイスポーツ",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://www.sanspo.com/resizer/v2/QHKU3GAHKRJERGFMC752R4DRSM.jpg?auth=44bade740c705491eb54a799d97af84b0f4bf553db0ff9889efca6a4eaa94935&amp;quality=50&amp;focal=1761%2C1119&amp;width=1200&amp;height=675",
+          "https://www.sanspo.com/pf/resources/icons/sites/sanspo.svg?d=702"
+        ],
+        "width": null,
+        "height": null,
         "status": "rejected:keyword"
       }
     },
     {
       "id": "04",
-      "title": "ウィシュマさん、国に賠償命令",
-      "text": "名古屋地方裁判所は11日、名古屋入管の施設で亡くなったスリランカ人女性ウィシュマさんの遺族への賠償として、国に2600万円の支払いを命じました。適切な医療を受けられなかったことによる栄養失調と脱水が死因だと判断しました。",
-      "source_url": "https://english.kyodonews.net/articles/-/94193",
-      "source_name": "共同通信",
-      "image_url": "https://english-kyodo.ismcdn.jp/mwimgs/9/2/1200x/img_92224024490d349ae6a475c9c6f3f3c0775170.jpg",
+      "title": "米上院、つなぎ予算を可決",
+      "text": "次に、世界の話題です。アメリカ上院は11日、来年3月19日までの政府支出を賄うつなぎ予算案を、賛成82、反対14で可決しました。下院はすでに可決していて、議会を通過したため、予算切れに伴う政府機関の閉鎖は回避される見通しです。通年予算が成立していない状態は続いていて、残りの予算の扱いは来年3月までに改めて議論されます。",
+      "source_url": "https://www.khb-tv.co.jp/news/17127995",
+      "source_name": "khb東日本放送",
+      "image_url": null,
       "image": {
-        "url": "https://english-kyodo.ismcdn.jp/mwimgs/9/2/1200x/img_92224024490d349ae6a475c9c6f3f3c0775170.jpg",
+        "url": null,
         "candidates": [
-          "https://english-kyodo.ismcdn.jp/mwimgs/9/2/1200x/img_92224024490d349ae6a475c9c6f3f3c0775170.jpg",
-          "https://english-kyodo.ismcdn.jp/common/images/icons/icon_facebook.svg"
+          "https://news.tv-asahi.co.jp/articles_img/000554765_640.jpg",
+          "https://p.potaufeu.asahi.com/khb/img/common/logo.svg"
         ],
-        "width": 1200,
-        "height": 727,
-        "status": "ok"
+        "width": 640,
+        "height": 360,
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "05",
-      "title": "イスラエル、ネタニヤフ氏退陣",
-      "text": "次に、世界の話題です。イスラエル国会は10日、元軍参謀総長のアイゼンコット氏を首相とする新連立政権を賛成多数で承認し、通算19年以上首相を務めたネタニヤフ氏が退陣しました。新政権は少数与党で、混乱が続く中東情勢が緊張緩和に向かうかどうかが焦点となります。",
-      "source_url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Main&no=2026121101000945",
+      "title": "ウクライナ、停戦案を支持",
+      "text": "ウクライナ戦争をめぐり、ゼレンスキー大統領は、年末年始の祝日期間中の停戦案を支持すると表明しました。ロシアのプーチン大統領が合意したとされる12月31日から1月2日までと、1月6日から8日までの停戦に加え、12月24日から26日の停戦も検討されています。実現すれば合わせて9日間となり、詳細をできるだけ早く詰める考えです。",
+      "source_url": "https://www.cnn.com/2026/12/11/politics/trump-putin-holiday-ceasefire?cid=external-feeds_iluminar_meta",
+      "source_name": "CNN",
+      "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305286367.jpg?c=16x9&q=w_800,c_fill",
+      "image": {
+        "url": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305286367.jpg?c=16x9&q=w_800,c_fill",
+        "candidates": [
+          "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305286367.jpg?c=16x9&q=w_800,c_fill"
+        ],
+        "width": 800,
+        "height": 450,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "06",
+      "title": "米国株まちまち、原油急落",
+      "text": "次に、経済と市場の話題です。週末で市場は休場のため、金曜日のアメリカ市場の終値です。ダウ平均株価は前日比154ドル71セント安の4万8993ドル88セントと小幅に下落した一方、ナスダック総合指数は253ポイント高と反発しました。外国為替市場では、ドル円相場が1ドル161円38銭前後で取引を終えています。",
+      "source_url": "https://zai.diamond.jp/articles/-/500675",
+      "source_name": "ザイFX",
+      "image_url": "https://zai.diamond.jp/mwimgs/b/f/-/img_bf1f42cff9f982fffd8e69c03f88b178172901.jpg",
+      "image": {
+        "url": "https://zai.diamond.jp/mwimgs/b/f/-/img_bf1f42cff9f982fffd8e69c03f88b178172901.jpg",
+        "candidates": [
+          "https://zai.diamond.jp/mwimgs/b/f/-/img_bf1f42cff9f982fffd8e69c03f88b178172901.jpg",
+          "https://zaifx.ismcdn.jp/mwimgs/c/c/300w/img_ccdc75be25a331d5f73bcbd8b8e938282682.png"
+        ],
+        "width": 1200,
+        "height": 628,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "07",
+      "title": "原油、4か月ぶり安値",
+      "text": "ニューヨークの原油先物相場は大幅に続落し、指標となるWTIは1バレル77ドル20セントで取引を終え、およそ4か月ぶりの安値となりました。イスラエルの政権交代などで中東情勢の緊張が和らぐとの見方が広がり、供給が回復するとの観測が出たことが背景にあります。",
+      "source_url": "https://www.oanda.jp/lab-education/market_news/kn_2026121201001038/",
       "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://www.yamagata-np.jp/images/title.gif",
-          "https://www.facebook.com/tr?id=735566451254136&ev=PageView&noscript=1"
+          "https://www.oanda.jp/lab-education/wp-content/themes/lab_education/image/logo-lab_top.svg?c4b0d0e25e021c8acdd4f5d686ce68eb"
         ],
         "width": null,
         "height": null,
-        "status": "rejected:type"
+        "status": "rejected:keyword"
       }
     },
     {
-      "id": "06",
-      "title": "プーチン氏、年末年始の停戦に合意",
-      "text": "アメリカのトランプ大統領は11日、ロシアのプーチン大統領と生産的な対話を行い、ウクライナ戦争で12月31日から1月2日までと、1月6日から8日までの祝日期間中の停戦にプーチン氏が合意したと明らかにしました。12月24日から26日の停戦も要請し、双方が検討していると述べています。",
-      "source_url": "https://www.reuters.com/jp/world/ukraine/I6IAU6COIFL7JFNQN7CI57TFRM-2026-12-11/",
-      "source_name": "ロイター",
+      "id": "08",
+      "title": "ひずみで磁性を制御",
+      "text": "次に、テクノロジーと科学の話題です。アメリカのウィスコンシン大学マディソン校などの研究チームが、薄膜材料に縞状にヘリウムイオンを注入して伸び方の差を作ることで、室温を超えるおよそ45度まで強磁性的な応答を引き出すことに成功したと発表しました。材料を曲げずに磁気特性を制御する新しい手法として、半導体の微細加工技術を使った量子材料の研究への応用が期待されます。",
+      "source_url": "https://xenospectrum.com/helium-strain-gradient-flexomagnetism/",
+      "source_name": "XenoSpectrum",
       "image_url": null,
       "image": {
         "url": null,
@@ -123,78 +160,27 @@
       }
     },
     {
-      "id": "07",
-      "title": "習主席、13日から訪米へ",
-      "text": "中国外務省は11日、習近平国家主席が20か国・地域首脳会議への出席のため13日からアメリカを訪問すると発表しました。トランプ大統領との会談も見通されています。",
-      "source_url": "https://www.jiji.com/jc/article?k=2026121101074&g=flash",
+      "id": "09",
+      "title": "WTO次長、AI規制に警鐘",
+      "text": "世界貿易機関、WTOのジョアナ・ヒル事務局次長は、人工知能に関する規制が国ごとにばらつくことが、貿易と国内総生産に大きなリスクになると指摘しました。AIの普及が2040年までに世界の貿易額をおよそ40パーセント押し上げるとの推計を紹介し、国際標準に沿った規制の適用を各国に促す必要があると強調しています。",
+      "source_url": "https://news.infoseek.co.jp/article/jiji_2026121200459/",
       "source_name": "時事通信",
-      "image_url": "https://www.jiji.com/img/jijicom_og_image-flash.jpg",
-      "image": {
-        "url": "https://www.jiji.com/img/jijicom_og_image-flash.jpg",
-        "candidates": [
-          "https://www.jiji.com/img/jijicom_og_image-flash.jpg",
-          "https://www.jiji.com/img/logo.svg"
-        ],
-        "width": 1200,
-        "height": 630,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "08",
-      "title": "日経平均、2249円安",
-      "text": "次に、経済と市場の話題です。11日の東京株式市場で日経平均株価は大幅に反落し、前日比2249円43銭安の5万7564円61銭で取引を終え、約2週間ぶりに5万8000円を割り込みました。アメリカでデータセンター建設の一時停止が明らかになり、人工知能投資への不安が広がった流れを引き継ぎました。",
-      "source_url": "https://www.asahi.com/articles/ASVDC02RQVDCULFA001M.html?iref=ogimage_rek",
-      "source_name": "朝日新聞",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:TimeoutError"
-      }
-    },
-    {
-      "id": "09",
-      "title": "米国株、反発して推移",
-      "text": "夜間のアメリカ市場は、前日の大幅安から動きが落ち着き、取引途中の段階でダウ平均は小幅高、ナスダックもプラス圏で推移しています。まだ取引は終わっていないため、終値はこの後の確認が必要です。",
-      "source_url": "https://fx.minkabu.jp/news/386942",
-      "source_name": "みんかぶ",
-      "image_url": "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
-      "image": {
-        "url": "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
         "candidates": [
-          "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
-          "https://fx.minkabu.jp/assets/fx_logo-a7c1c7b6b81e0fb00c334e40b314573fcf44c5cc2ef53e12609209803177e503.svg"
+          "https://media.image.infoseek.co.jp/isnews/photos/jiji/jiji_2026121200459_0-enlarge.jpg",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
         ],
-        "width": 1200,
-        "height": 630,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "10",
-      "title": "日立とSakana AIが提携",
-      "text": "次に、テクノロジーの話題です。日立製作所とSakana AIは11日、サイバーセキュリティとソブリンAIの領域で戦略的アライアンスを締結したと発表しました。人工知能で脆弱性を発見し修復する防御技術や、製造設備など物理的なシステムと連携するフィジカルAIの安全な社会実装を目指します。",
-      "source_url": "https://news.mynavi.jp/techplus/article/20261211-5529776/",
-      "source_name": "TECH+",
-      "image_url": "https://news.mynavi.jp/techplus/article/20261211-5529776/ogp_images/ogp.jpg",
-      "image": {
-        "url": "https://news.mynavi.jp/techplus/article/20261211-5529776/ogp_images/ogp.jpg",
-        "candidates": [
-          "https://news.mynavi.jp/techplus/article/20261211-5529776/ogp_images/ogp.jpg",
-          "https://news.mynavi.jp/images/techplus/logo-tech.png"
-        ],
-        "width": 800,
+        "width": 335,
         "height": 450,
-        "status": "ok"
+        "status": "rejected:size"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。佐田岬沖では小型機に乗っていた3人の捜索が続く見通しで、続報が待たれます。また、来週14日には食品の消費税減税法案の参議院での採決が予定されています。以上です。よい一日を。",
+      "text": "今日の注目予定です。中国の習近平国家主席が今日から16日まで、20か国・地域首脳会議に出席するためアメリカのマイアミを訪問し、トランプ大統領との会談も見通されています。また、佐田岬沖では小型機に乗っていた3人の捜索が続く見通しです。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
