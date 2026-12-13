@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T04:41:29+09:00",
-  "main_text_sha256": "1d0e3ba617930ae110bb95f2cb0ad6e7a97cc53e5ac6cf3839801a9841a8a4f9",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T04:41:52+09:00",
+  "main_text_sha256": "d2edbe7ec93a3ce253e65d3e6581a5d292cd4dfd3cad1803ea27361d64ad17c4",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月13日日曜日の朝ニュースです。",
+      "text": "おはようございます。12月14日月曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,134 +22,10 @@
     },
     {
       "id": "01",
-      "title": "小型機、海底で発見",
-      "text": "まず国内の緊急の話題です。愛媛県の佐田岬沖で11日に墜落した本田航空の小型機について、海上保安庁は12日、水深およそ66メートルの海底で翼らしき物を発見し、書かれた文字などから事故機と判断したと発表しました。乗っていた教官2人と訓練生1人の合わせて3人の行方はまだ分かっておらず、捜索が続けられています。機体の引き揚げも検討されていて、運輸安全委員会の調査官は本田航空の大分事業所で整備状況などを調べています。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/12/1664771",
-      "source_name": "共同通信",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1664771/main/photo/tm6b1d1f28_c5f290090.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
-        ],
-        "width": 450,
-        "height": 300,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "02",
-      "title": "ワクチン基金に最大410億円",
-      "text": "政府は、世界規模で流行するおそれのある感染症のワクチン開発を支援する国際的な枠組みに、2027年から5年間で最大410億8000万円を拠出すると発表しました。上野厚生労働大臣が12日に明らかにしたもので、将来の感染症危機への備えを強化し、国際保健の分野で日本の存在感を高める狙いがあります。",
-      "source_url": "https://news.infoseek.co.jp/article/yomiuri_20261212_gyt1t00119/",
-      "source_name": "読売新聞",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261212_gyt1t00119_0-enlarge.jpg",
-          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
-        ],
-        "width": 500,
-        "height": 332,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "03",
-      "title": "宮川花子さん死去、72歳",
-      "text": "夫婦漫才コンビ、宮川大助・花子の宮川花子さんが11日、多発性骨髄腫のため奈良県内の病院で亡くなりました。72歳でした。所属する吉本興業が12日に発表しました。花子さんは2019年に病気を公表し、治療を続けながらなんばグランド花月の舞台に復帰するなど、闘病の姿でも多くの人に勇気を与えました。",
-      "source_url": "https://www.sanspo.com/article/20261212-DO7LCYHDF5AN3M2OYP42TKZ64Q/",
-      "source_name": "サンケイスポーツ",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://www.sanspo.com/resizer/v2/QHKU3GAHKRJERGFMC752R4DRSM.jpg?auth=44bade740c705491eb54a799d97af84b0f4bf553db0ff9889efca6a4eaa94935&amp;quality=50&amp;focal=1761%2C1119&amp;width=1200&amp;height=675",
-          "https://www.sanspo.com/pf/resources/icons/sites/sanspo.svg?d=702"
-        ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "04",
-      "title": "米上院、つなぎ予算を可決",
-      "text": "次に、世界の話題です。アメリカ上院は11日、来年3月19日までの政府支出を賄うつなぎ予算案を、賛成82、反対14で可決しました。下院はすでに可決していて、議会を通過したため、予算切れに伴う政府機関の閉鎖は回避される見通しです。通年予算が成立していない状態は続いていて、残りの予算の扱いは来年3月までに改めて議論されます。",
-      "source_url": "https://www.khb-tv.co.jp/news/17127995",
-      "source_name": "khb東日本放送",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://news.tv-asahi.co.jp/articles_img/000554765_640.jpg",
-          "https://p.potaufeu.asahi.com/khb/img/common/logo.svg"
-        ],
-        "width": 640,
-        "height": 360,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "05",
-      "title": "ウクライナ、停戦案を支持",
-      "text": "ウクライナ戦争をめぐり、ゼレンスキー大統領は、年末年始の祝日期間中の停戦案を支持すると表明しました。ロシアのプーチン大統領が合意したとされる12月31日から1月2日までと、1月6日から8日までの停戦に加え、12月24日から26日の停戦も検討されています。実現すれば合わせて9日間となり、詳細をできるだけ早く詰める考えです。",
-      "source_url": "https://www.cnn.com/2026/12/11/politics/trump-putin-holiday-ceasefire?cid=external-feeds_iluminar_meta",
-      "source_name": "CNN",
-      "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305286367.jpg?c=16x9&q=w_800,c_fill",
-      "image": {
-        "url": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305286367.jpg?c=16x9&q=w_800,c_fill",
-        "candidates": [
-          "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305286367.jpg?c=16x9&q=w_800,c_fill"
-        ],
-        "width": 800,
-        "height": 450,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "06",
-      "title": "米国株まちまち、原油急落",
-      "text": "次に、経済と市場の話題です。週末で市場は休場のため、金曜日のアメリカ市場の終値です。ダウ平均株価は前日比154ドル71セント安の4万8993ドル88セントと小幅に下落した一方、ナスダック総合指数は253ポイント高と反発しました。外国為替市場では、ドル円相場が1ドル161円38銭前後で取引を終えています。",
-      "source_url": "https://zai.diamond.jp/articles/-/500675",
-      "source_name": "ザイFX",
-      "image_url": "https://zai.diamond.jp/mwimgs/b/f/-/img_bf1f42cff9f982fffd8e69c03f88b178172901.jpg",
-      "image": {
-        "url": "https://zai.diamond.jp/mwimgs/b/f/-/img_bf1f42cff9f982fffd8e69c03f88b178172901.jpg",
-        "candidates": [
-          "https://zai.diamond.jp/mwimgs/b/f/-/img_bf1f42cff9f982fffd8e69c03f88b178172901.jpg",
-          "https://zaifx.ismcdn.jp/mwimgs/c/c/300w/img_ccdc75be25a331d5f73bcbd8b8e938282682.png"
-        ],
-        "width": 1200,
-        "height": 628,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "07",
-      "title": "原油、4か月ぶり安値",
-      "text": "ニューヨークの原油先物相場は大幅に続落し、指標となるWTIは1バレル77ドル20セントで取引を終え、およそ4か月ぶりの安値となりました。イスラエルの政権交代などで中東情勢の緊張が和らぐとの見方が広がり、供給が回復するとの観測が出たことが背景にあります。",
-      "source_url": "https://www.oanda.jp/lab-education/market_news/kn_2026121201001038/",
-      "source_name": "共同通信",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://www.oanda.jp/lab-education/wp-content/themes/lab_education/image/logo-lab_top.svg?c4b0d0e25e021c8acdd4f5d686ce68eb"
-        ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "08",
-      "title": "ひずみで磁性を制御",
-      "text": "次に、テクノロジーと科学の話題です。アメリカのウィスコンシン大学マディソン校などの研究チームが、薄膜材料に縞状にヘリウムイオンを注入して伸び方の差を作ることで、室温を超えるおよそ45度まで強磁性的な応答を引き出すことに成功したと発表しました。材料を曲げずに磁気特性を制御する新しい手法として、半導体の微細加工技術を使った量子材料の研究への応用が期待されます。",
-      "source_url": "https://xenospectrum.com/helium-strain-gradient-flexomagnetism/",
-      "source_name": "XenoSpectrum",
+      "title": "セルビア工場爆発、死者13人",
+      "text": "まず、海外の大きな事故の話題です。セルビアの首都ベオグラード郊外にある爆発物製造工場で12日未明に連続爆発があり、13日までに少なくとも13人が死亡し、1700人以上が負傷しました。周辺の住宅にも大きな被害が出て、約240人が入院しています。セルビアでは13日から3日間の全国哀悼に入りました。原因はまだ分かっておらず、当局が調査を始めています。",
+      "source_url": "https://www.reuters.com/jp/world/security/TT4CJ34VBVIUPHOCGDXI7DENAQ-2026-12-13/",
+      "source_name": "ロイター",
       "image_url": null,
       "image": {
         "url": null,
@@ -160,27 +36,147 @@
       }
     },
     {
-      "id": "09",
-      "title": "WTO次長、AI規制に警鐘",
-      "text": "世界貿易機関、WTOのジョアナ・ヒル事務局次長は、人工知能に関する規制が国ごとにばらつくことが、貿易と国内総生産に大きなリスクになると指摘しました。AIの普及が2040年までに世界の貿易額をおよそ40パーセント押し上げるとの推計を紹介し、国際標準に沿った規制の適用を各国に促す必要があると強調しています。",
-      "source_url": "https://news.infoseek.co.jp/article/jiji_2026121200459/",
-      "source_name": "時事通信",
+      "id": "02",
+      "title": "高市首相、G20へ出発",
+      "text": "次に、国内の話題です。高市早苗首相は13日午後、アメリカ南部マイアミで14日と15日に開かれるG20サミットに出席するため、羽田空港を出発しました。経済成長やエネルギー、人工知能への対応などが議題で、首相は過剰生産への対応や供給網の強靱化で国際社会が協調する必要性を訴える考えです。滞在中はEUのフォンデアライエン委員長やイタリアのメローニ首相と会談する予定で、トランプ大統領との接触も模索しています。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/13/1664947",
+      "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/jiji/jiji_2026121200459_0-enlarge.jpg",
-          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1664947/main/photo/tm6b1e7173_3e30267d0.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": 335,
+        "width": 328,
         "height": 450,
-        "status": "rejected:size"
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "03",
+      "title": "消費減税法案、きょう参院採決",
+      "text": "飲食料品の消費税率を2027年4月から2年間、8パーセントから1パーセントに引き下げる法案は、きょう14日の参議院本会議で採決されます。11日の特別委員会では野党の反対多数で否決されましたが、政府と与党は本会議での逆転可決を目指しています。委員会で否決された政府提出法案が本会議で可決されれば、1979年以来47年ぶりとなります。国会の会期は23日まで延長されています。",
+      "source_url": "https://topics.smt.docomo.ne.jp/article/mainichi/politics/mainichi-20261212k0000m010118000c",
+      "source_name": "毎日新聞",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261212k0000m010118000c.jpg",
+      "image": {
+        "url": "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261212k0000m010118000c.jpg",
+        "candidates": [
+          "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261212k0000m010118000c.jpg",
+          "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_logo.png"
+        ],
+        "width": 640,
+        "height": 406,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "04",
+      "title": "ANA、会員サービス一時停止",
+      "text": "全日本空輸、ANAは13日、一部システムで不正アクセスの試みが確認されたとして、マイレージクラブの会員ページを含む会員向けサービスを一時停止しました。会員情報の保護を優先する予防的な措置で、新規予約や予約変更、チェックインなどにも影響が出ています。オンラインチェックインは予約番号と搭乗者氏名の入力で手続きするよう案内されています。国内貨物サービスも一時停止されています。",
+      "source_url": "https://www.watch.impress.co.jp/docs/news/2164360.html",
+      "source_name": "Impress Watch",
+      "image_url": "https://www.watch.impress.co.jp/img/ipw/list/2164/360/ana1.jpg",
+      "image": {
+        "url": "https://www.watch.impress.co.jp/img/ipw/list/2164/360/ana1.jpg",
+        "candidates": [
+          "https://www.watch.impress.co.jp/img/ipw/list/2164/360/ana1.jpg",
+          "https://www.watch.impress.co.jp/img/watch/parts/logo/ipw.new.w700.svg"
+        ],
+        "width": 1500,
+        "height": 1000,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "05",
+      "title": "島田麻央、GPファイナル優勝",
+      "text": "フィギュアスケートのグランプリファイナル女子は12日、中国の重慶で行われ、18歳の島田麻央選手が合計247.42点の日本歴代最高得点で初優勝しました。シニア1年目での優勝は、浅田真央さん、紀平梨花さんに続く日本女子3人目です。2位に中井亜美選手、3位に千葉百音選手が入り、日本勢が初めて表彰台を独占しました。",
+      "source_url": "https://the-ans.jp/news/764019/",
+      "source_name": "THE ANSWER",
+      "image_url": "https://the-ans.jp/wp-content/uploads/2026/12/12220814/20261212_shimada_nakai_chiba_Reuters-1-650x433.jpg",
+      "image": {
+        "url": "https://the-ans.jp/wp-content/uploads/2026/12/12220814/20261212_shimada_nakai_chiba_Reuters-1-650x433.jpg",
+        "candidates": [
+          "https://the-ans.jp/wp-content/uploads/2026/12/12220814/20261212_shimada_nakai_chiba_Reuters-1-650x433.jpg",
+          "https://the-ans.jp/wp-content/uploads/2026/12/12220814/20261212_shimada_nakai_chiba_Reuters-1.jpg",
+          "https://the-ans.jp/wp-content/themes/the-answer-pc-v2/common/img/logo_c1.png"
+        ],
+        "width": 650,
+        "height": 433,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "06",
+      "title": "ウクライナ、祝日期間の停戦案",
+      "text": "次に、世界の話題です。ウクライナ戦争をめぐり、トランプ大統領は11日、ロシアのプーチン大統領が年末年始の12月31日から1月2日までと、正教会のクリスマスを挟む1月6日から8日までの2回、戦線全域で停戦することに同意したと発表しました。ゼレンスキー大統領も停戦案への支持を表明しています。両国合わせて3404人の捕虜交換も、15日から16日に実施する計画とされています。",
+      "source_url": "https://forbesjapan.com/articles/detail/109672?read_more=1",
+      "source_name": "Forbes JAPAN",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://static.forbesjapan.com/asset/frontend/img/logo_menu_30.png?w=39"
+        ],
+        "width": 43,
+        "height": 44,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "07",
+      "title": "ロシア、新型ICBMを実戦配備",
+      "text": "ロシアのプーチン大統領は13日、核弾頭を搭載できる新型の大陸間弾道ミサイル、サルマトを実戦配備したと明らかにしました。ロシア国営タス通信が伝えました。プーチン氏は今年5月、サルマトを2026年末までに配備する計画だと述べていました。",
+      "source_url": "https://www.reuters.com/jp/world/ukraine/3K7AUHRQUNKSZC4VHXQJLGPT3M-2026-12-13/",
+      "source_name": "ロイター",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
+      }
+    },
+    {
+      "id": "08",
+      "title": "米国株、週間で下落",
+      "text": "次に、経済と市場の話題です。週末のためアメリカ市場は休場で、金曜日の終値は、S&P500が7066.17、ダウ平均が48993.88ドル、ナスダック総合が23587.96でした。主要3指数はそろって週間で下落し、AI関連株への不安や追加利上げ観測が重しとなりました。為替は1ドル161円台で推移しています。今週はオラクルの決算や、日銀の金融政策決定会合などが注目されます。",
+      "source_url": null,
+      "source_name": "",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "none"
+      }
+    },
+    {
+      "id": "09",
+      "title": "ファーウェイ、AI製品出荷100万超",
+      "text": "次に、テクノロジーの話題です。中国のファーウェイのAI向けコンピューティング製品、アセンドの2026年の出荷数量が100万を突破したと、ブルームバーグが12日に報じました。ファーウェイの幹部は、今後5年間で販売規模が10倍に拡大するとの見通しを示す一方、先端半導体の製造技術では世界の最先端に長期間遅れを取るとの認識も示しています。",
+      "source_url": "https://note.com/handotai14/n/n26bc88ec513f",
+      "source_name": "note",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://assets.st-note.com/production/uploads/images/348766314/rectangle_large_type_2_8a75983b12f2fdc989a96e633402e6ec.jpeg?fit=bounds&amp;quality=85&amp;width=1280",
+          "https://assets.st-note.com/production/uploads/images/348766314/rectangle_large_type_2_8a75983b12f2fdc989a96e633402e6ec.jpeg?width=1200"
+        ],
+        "width": null,
+        "height": null,
+        "status": "error:image:HTTPError"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。中国の習近平国家主席が今日から16日まで、20か国・地域首脳会議に出席するためアメリカのマイアミを訪問し、トランプ大統領との会談も見通されています。また、佐田岬沖では小型機に乗っていた3人の捜索が続く見通しです。以上です。よい一日を。",
+      "text": "今日の注目予定です。参議院本会議で飲食料品の消費税減税法案が採決されるほか、アメリカのマイアミではG20サミットが開幕します。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
