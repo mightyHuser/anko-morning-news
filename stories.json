@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T04:41:52+09:00",
-  "main_text_sha256": "d2edbe7ec93a3ce253e65d3e6581a5d292cd4dfd3cad1803ea27361d64ad17c4",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:41:45+09:00",
+  "main_text_sha256": "0617752224220c7f85b310e2a621d3189c5e2d4bce5a63524471f678059cc752",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
-      "title": "朝の挨拶",
-      "text": "おはようございます。12月14日月曜日の朝ニュースです。",
+      "title": "朝ニュース",
+      "text": "おはようございます。12月15日火曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,128 +22,152 @@
     },
     {
       "id": "01",
-      "title": "セルビア工場爆発、死者13人",
-      "text": "まず、海外の大きな事故の話題です。セルビアの首都ベオグラード郊外にある爆発物製造工場で12日未明に連続爆発があり、13日までに少なくとも13人が死亡し、1700人以上が負傷しました。周辺の住宅にも大きな被害が出て、約240人が入院しています。セルビアでは13日から3日間の全国哀悼に入りました。原因はまだ分かっておらず、当局が調査を始めています。",
-      "source_url": "https://www.reuters.com/jp/world/security/TT4CJ34VBVIUPHOCGDXI7DENAQ-2026-12-13/",
-      "source_name": "ロイター",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
-      }
-    },
-    {
-      "id": "02",
-      "title": "高市首相、G20へ出発",
-      "text": "次に、国内の話題です。高市早苗首相は13日午後、アメリカ南部マイアミで14日と15日に開かれるG20サミットに出席するため、羽田空港を出発しました。経済成長やエネルギー、人工知能への対応などが議題で、首相は過剰生産への対応や供給網の強靱化で国際社会が協調する必要性を訴える考えです。滞在中はEUのフォンデアライエン委員長やイタリアのメローニ首相と会談する予定で、トランプ大統領との接触も模索しています。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/13/1664947",
-      "source_name": "共同通信",
+      "title": "中国甘粛省で地震61人死亡",
+      "text": "まず海外の災害です。中国北西部の甘粛省で14日朝、マグニチュード5.8の地震があり、隣接する寧夏回族自治区と合わせて61人の死亡が確認され、120人を超える人がけがをしました。多数の家屋が倒壊し、現地では救助と復旧作業が続いています。習近平国家主席は、人命救助と負傷者の治療に全力を尽くすよう指示しました。",
+      "source_url": "https://www.sankei.com/article/20261214-H3KQHL34CRISDGZPVTNDPU6XZA/?outputType=asynd",
+      "source_name": "産経新聞",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1664947/main/photo/tm6b1e7173_3e30267d0.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
+          "https://www.sankei.com/resizer/v2/CKBDP6DDYVOURJILP6JZZJ3NCU.jpg?auth=94bdfcccc7543bef8963948f38895d5607c8c24ea4ad067ac7c6d067fed31980&amp;quality=50&amp;focal=844%2C492&amp;width=1200&amp;height=675",
+          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1220"
         ],
-        "width": 328,
-        "height": 450,
+        "width": null,
+        "height": null,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "02",
+      "title": "飲食料品の消費税1%へ",
+      "text": "国内の話題です。飲食料品の消費税率を2027年4月から2年間、現在の8パーセントから1パーセントに引き下げる消費減税が決まりました。所得に連動した就業者向けの新たな給付制度も盛り込まれています。家計負担の軽減が期待される一方、減税期間が終わった後の税率や財源をどう確保するかが今後の焦点となります。",
+      "source_url": "https://www.toonippo.co.jp/articles/-/2424137",
+      "source_name": "東奥日報",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://www.toonippo.co.jp/common/too/images/v1/common/ogp-image.png",
+          "https://www.toonippo.co.jp/common/too/images/v1/common/logo.gif"
+        ],
+        "width": 1256,
+        "height": 686,
         "status": "rejected:keyword"
       }
     },
     {
       "id": "03",
-      "title": "消費減税法案、きょう参院採決",
-      "text": "飲食料品の消費税率を2027年4月から2年間、8パーセントから1パーセントに引き下げる法案は、きょう14日の参議院本会議で採決されます。11日の特別委員会では野党の反対多数で否決されましたが、政府と与党は本会議での逆転可決を目指しています。委員会で否決された政府提出法案が本会議で可決されれば、1979年以来47年ぶりとなります。国会の会期は23日まで延長されています。",
-      "source_url": "https://topics.smt.docomo.ne.jp/article/mainichi/politics/mainichi-20261212k0000m010118000c",
-      "source_name": "毎日新聞",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261212k0000m010118000c.jpg",
-      "image": {
-        "url": "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261212k0000m010118000c.jpg",
-        "candidates": [
-          "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261212k0000m010118000c.jpg",
-          "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_logo.png"
-        ],
-        "width": 640,
-        "height": 406,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "04",
-      "title": "ANA、会員サービス一時停止",
-      "text": "全日本空輸、ANAは13日、一部システムで不正アクセスの試みが確認されたとして、マイレージクラブの会員ページを含む会員向けサービスを一時停止しました。会員情報の保護を優先する予防的な措置で、新規予約や予約変更、チェックインなどにも影響が出ています。オンラインチェックインは予約番号と搭乗者氏名の入力で手続きするよう案内されています。国内貨物サービスも一時停止されています。",
-      "source_url": "https://www.watch.impress.co.jp/docs/news/2164360.html",
-      "source_name": "Impress Watch",
-      "image_url": "https://www.watch.impress.co.jp/img/ipw/list/2164/360/ana1.jpg",
-      "image": {
-        "url": "https://www.watch.impress.co.jp/img/ipw/list/2164/360/ana1.jpg",
-        "candidates": [
-          "https://www.watch.impress.co.jp/img/ipw/list/2164/360/ana1.jpg",
-          "https://www.watch.impress.co.jp/img/watch/parts/logo/ipw.new.w700.svg"
-        ],
-        "width": 1500,
-        "height": 1000,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "05",
-      "title": "島田麻央、GPファイナル優勝",
-      "text": "フィギュアスケートのグランプリファイナル女子は12日、中国の重慶で行われ、18歳の島田麻央選手が合計247.42点の日本歴代最高得点で初優勝しました。シニア1年目での優勝は、浅田真央さん、紀平梨花さんに続く日本女子3人目です。2位に中井亜美選手、3位に千葉百音選手が入り、日本勢が初めて表彰台を独占しました。",
-      "source_url": "https://the-ans.jp/news/764019/",
-      "source_name": "THE ANSWER",
-      "image_url": "https://the-ans.jp/wp-content/uploads/2026/12/12220814/20261212_shimada_nakai_chiba_Reuters-1-650x433.jpg",
-      "image": {
-        "url": "https://the-ans.jp/wp-content/uploads/2026/12/12220814/20261212_shimada_nakai_chiba_Reuters-1-650x433.jpg",
-        "candidates": [
-          "https://the-ans.jp/wp-content/uploads/2026/12/12220814/20261212_shimada_nakai_chiba_Reuters-1-650x433.jpg",
-          "https://the-ans.jp/wp-content/uploads/2026/12/12220814/20261212_shimada_nakai_chiba_Reuters-1.jpg",
-          "https://the-ans.jp/wp-content/themes/the-answer-pc-v2/common/img/logo_c1.png"
-        ],
-        "width": 650,
-        "height": 433,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "06",
-      "title": "ウクライナ、祝日期間の停戦案",
-      "text": "次に、世界の話題です。ウクライナ戦争をめぐり、トランプ大統領は11日、ロシアのプーチン大統領が年末年始の12月31日から1月2日までと、正教会のクリスマスを挟む1月6日から8日までの2回、戦線全域で停戦することに同意したと発表しました。ゼレンスキー大統領も停戦案への支持を表明しています。両国合わせて3404人の捕虜交換も、15日から16日に実施する計画とされています。",
-      "source_url": "https://forbesjapan.com/articles/detail/109672?read_more=1",
-      "source_name": "Forbes JAPAN",
+      "title": "ルフィ事件幹部に死刑判決",
+      "text": "フィリピンから広域強盗を指示したとされる、いわゆるルフィ事件で、グループ幹部の渡辺優樹被告に東京地裁が死刑判決を言い渡しました。2022年から2023年にかけて1都3県で7件の強盗事件が起き、東京・狛江市では90歳の女性が死亡しました。殺意が認められない強盗致死事件での死刑判決は極めて異例で、裁判所は社会に与えた恐怖や果たした役割の大きさを重視しました。",
+      "source_url": "https://www.nikkei.com/article/DGXZQOUD1073H0Q6A211C2000000/",
+      "source_name": "日本経済新聞",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://static.forbesjapan.com/asset/frontend/img/logo_menu_30.png?w=39"
+          "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4023447014122026000000-1.jpg?auto=compress&amp;bg=FFFF&amp;crop=focalpoint&amp;fit=crop&amp;fm=jpg&amp;fp-x=0.08&amp;fp-y=0.3&amp;h=630&amp;w=1200&amp;s=2ae2de49dd55f1f6cb01b970428c7133",
+          "https://www.nikkei.com/.resources/k-components/icon/search-sparkle.rev-a698129.svg"
         ],
-        "width": 43,
-        "height": 44,
+        "width": null,
+        "height": null,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "04",
+      "title": "アステラス社員が帰国",
+      "text": "中国でスパイ活動を行ったとして実刑判決を受け服役していたアステラス製薬の60代の日本人男性社員が14日、刑期を終えて出所し、日本に帰国しました。2023年3月に北京で拘束されてから約3年9カ月がたち、日本政府は早期解放を求めていましたが、中国側は応じませんでした。男性は、帰国でき心から安堵しているとコメントしています。",
+      "source_url": "https://www.gifu-np.co.jp/articles/-/817001",
+      "source_name": "岐阜新聞",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://gifu-np.ismcdn.jp/mwimgs/b/0/-/img_b01836bf3469b1cd3a1d21948cbc084116082.jpg",
+          "https://gifu-np.ismcdn.jp/common/images/site/footer-logo_2022.png"
+        ],
+        "width": 450,
+        "height": 331,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "05",
+      "title": "今年の漢字は嵐",
+      "text": "2026年の世相を表す今年の漢字は、嵐に決まりました。京都・清水寺で発表され、国民的グループ、嵐の活動終了や、相次ぐ値上げが暮らしを圧迫したことなどが理由に挙げられました。2位は物価高などを反映した高、3位は雨でした。",
+      "source_url": "https://www.sankei.com/article/20261214-S5VQPMVH2ZPVNOA5BONPDGFYAY/?outputType=asynd",
+      "source_name": "産経新聞",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://www.sankei.com/resizer/v2/2GN4O3FWKRMK7EYRIAZLTIZENA.jpg?auth=2b018c2d0cfa6f16aa5a127943bfd1ae8930a3326ccb305bf017f196ac2b8a7e&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
+          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1220"
+        ],
+        "width": null,
+        "height": null,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "06",
+      "title": "G20サミットがマイアミで開幕",
+      "text": "次に、世界の話題です。20カ国・地域首脳会議、G20サミットが14日、アメリカ南部マイアミで2日間の日程で開幕しました。世界貿易の不均衡や人工知能、AIの規制について、実効性のある首脳宣言に合意できるかが注目されています。高市早苗首相も出席し、過剰生産への対応や供給網の強靱化で国際社会が協調する必要性を訴える考えです。並行して、トランプ大統領と中国の習近平国家主席の首脳会談も予定されています。",
+      "source_url": "https://www.gifu-np.co.jp/articles/-/817264",
+      "source_name": "岐阜新聞",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://gifu-np.ismcdn.jp/mwimgs/9/3/-/img_933d1f99476652072f93291c0dd8674a21243.jpg",
+          "https://gifu-np.ismcdn.jp/common/images/site/footer-logo_2022.png"
+        ],
+        "width": 450,
+        "height": 292,
         "status": "rejected:keyword"
       }
     },
     {
       "id": "07",
-      "title": "ロシア、新型ICBMを実戦配備",
-      "text": "ロシアのプーチン大統領は13日、核弾頭を搭載できる新型の大陸間弾道ミサイル、サルマトを実戦配備したと明らかにしました。ロシア国営タス通信が伝えました。プーチン氏は今年5月、サルマトを2026年末までに配備する計画だと述べていました。",
-      "source_url": "https://www.reuters.com/jp/world/ukraine/3K7AUHRQUNKSZC4VHXQJLGPT3M-2026-12-13/",
-      "source_name": "ロイター",
+      "title": "セルビア工場爆発死者14人",
+      "text": "セルビアの首都ベオグラード近郊で12日未明に起きた爆薬工場の大規模爆発では、死者が14人となり、1700人を超える人がけがをしました。周辺の住宅にも大きな被害が出て、行方不明者の捜索が続いています。当局は破壊工作などあらゆる可能性を視野に原因を調べています。",
+      "source_url": "https://www.sankei.com/article/20261214-ECMDDT6UCBKOXNV3LVDYDJFQHM/",
+      "source_name": "産経新聞",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [],
+        "candidates": [
+          "https://www.sankei.com/resizer/v2/TFQFFHGWPZMT5K6BOOU5NQPKKY.jpg?auth=989ba328689503daed6f1339e5485bf6b7cdb04172401e6e4eb47f60c44ad40a&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
+          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1220"
+        ],
         "width": null,
         "height": null,
-        "status": "error:page:HTTPError"
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "08",
-      "title": "米国株、週間で下落",
-      "text": "次に、経済と市場の話題です。週末のためアメリカ市場は休場で、金曜日の終値は、S&P500が7066.17、ダウ平均が48993.88ドル、ナスダック総合が23587.96でした。主要3指数はそろって週間で下落し、AI関連株への不安や追加利上げ観測が重しとなりました。為替は1ドル161円台で推移しています。今週はオラクルの決算や、日銀の金融政策決定会合などが注目されます。",
+      "title": "日銀短観、大企業製造業改善",
+      "text": "次に、経済と市場の話題です。日銀が発表した12月の短観では、大企業製造業の景況感を示す指数がプラス27となり、7四半期連続で改善して1991年5月以来の水準となりました。大企業非製造業もプラス36に改善しました。一方、3カ月後の先行きは製造業、非製造業とも悪化が見込まれ、AI関連需要や値上げによる需要減退への懸念も示されています。",
+      "source_url": "https://www.nikkei.com/article/DGXZQOUB093GP0Z01C26A2000000/",
+      "source_name": "日本経済新聞",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4023413014122026000000-1.jpg?auto=compress&amp;bg=FFFF&amp;crop=focalpoint&amp;fit=crop&amp;fm=jpg&amp;h=630&amp;w=1200&amp;s=9942fa70c12bef3e11d2f49caaad29b2",
+          "https://www.nikkei.com/.resources/k-components/icon/search-sparkle.rev-a698129.svg"
+        ],
+        "width": null,
+        "height": null,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "09",
+      "title": "日経平均反発、米国株は小動き",
+      "text": "14日の東京株式市場で日経平均株価は、前の週末比1118円95銭高の5万8683円56銭で取引を終えました。ハイテク株を中心に買い戻しが広がりました。夜間のアメリカ市場はまだ取引の途中ですが、ダウ平均は小幅安で推移する一方、ハイテク株比率の高いナスダック総合指数とSアンドP500は小幅高となっており、AI関連株の動きが注目されています。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -156,27 +180,24 @@
       }
     },
     {
-      "id": "09",
-      "title": "ファーウェイ、AI製品出荷100万超",
-      "text": "次に、テクノロジーの話題です。中国のファーウェイのAI向けコンピューティング製品、アセンドの2026年の出荷数量が100万を突破したと、ブルームバーグが12日に報じました。ファーウェイの幹部は、今後5年間で販売規模が10倍に拡大するとの見通しを示す一方、先端半導体の製造技術では世界の最先端に長期間遅れを取るとの認識も示しています。",
-      "source_url": "https://note.com/handotai14/n/n26bc88ec513f",
-      "source_name": "note",
+      "id": "10",
+      "title": "ナノダイヤモンドで細胞の動き測定",
+      "text": "最後に、テクノロジーと科学の話題です。量子科学技術研究開発機構と東京科学大学は、微小なダイヤモンドを細胞の骨組みであるアクチンの繊維に結びつけ、生きた細胞の中で骨組みがどう動くかを捉える手法を発表しました。がんの転移や線維症で細胞の動き方がどう変わるかを調べ、薬の評価に生かす研究への応用が期待されています。",
+      "source_url": "https://innovatopia.jp/nanotechnology/nanotechnology-news/123063/",
+      "source_name": "innovatopia",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [
-          "https://assets.st-note.com/production/uploads/images/348766314/rectangle_large_type_2_8a75983b12f2fdc989a96e633402e6ec.jpeg?fit=bounds&amp;quality=85&amp;width=1280",
-          "https://assets.st-note.com/production/uploads/images/348766314/rectangle_large_type_2_8a75983b12f2fdc989a96e633402e6ec.jpeg?width=1200"
-        ],
+        "candidates": [],
         "width": null,
         "height": null,
-        "status": "error:image:HTTPError"
+        "status": "none"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。参議院本会議で飲食料品の消費税減税法案が採決されるほか、アメリカのマイアミではG20サミットが開幕します。以上です。よい一日を。",
+      "text": "今日の注目予定です。マイアミのG20サミットは2日目を迎え、首脳宣言の取りまとめや米中首脳会談の行方が焦点です。経済指標では、中国の工業生産と小売売上高、夜にはアメリカの11月の生産者物価指数が発表されます。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
