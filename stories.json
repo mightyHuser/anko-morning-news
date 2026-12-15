@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T04:41:45+09:00",
-  "main_text_sha256": "0617752224220c7f85b310e2a621d3189c5e2d4bce5a63524471f678059cc752",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T04:42:03+09:00",
+  "main_text_sha256": "1dba271cb1c816cfde7190ebc892ea5ac736c363eda29b5b116f1055c831f726",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
-      "title": "朝ニュース",
-      "text": "おはようございます。12月15日火曜日の朝ニュースです。",
+      "title": "朝の挨拶",
+      "text": "おはようございます。12月16日水曜日の朝ニュースです。まず国内の話題です。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,182 +22,131 @@
     },
     {
       "id": "01",
-      "title": "中国甘粛省で地震61人死亡",
-      "text": "まず海外の災害です。中国北西部の甘粛省で14日朝、マグニチュード5.8の地震があり、隣接する寧夏回族自治区と合わせて61人の死亡が確認され、120人を超える人がけがをしました。多数の家屋が倒壊し、現地では救助と復旧作業が続いています。習近平国家主席は、人命救助と負傷者の治療に全力を尽くすよう指示しました。",
-      "source_url": "https://www.sankei.com/article/20261214-H3KQHL34CRISDGZPVTNDPU6XZA/?outputType=asynd",
+      "title": "小泉防衛相、文民統制に課題",
+      "text": "陸上自衛隊員らが9月に参加した私的な訓練で、20代の3等陸尉が死亡した事件をめぐり、小泉進次郎防衛大臣は15日、シビリアンコントロール上、課題があったのかもしれないと述べました。当初は格闘技イベントに参加した後に死亡したとの報告を受け、事件の実態を知ったのは今月8日の報道がきっかけだったと説明しています。情報が上がらなかった経緯については、特別防衛監察で調べ、責任が明らかになればしっかり取ってもらうとしています。",
+      "source_url": "https://www.asahi.com/articles/ASVDH0J29VDHUTIL004M.html",
+      "source_name": "朝日新聞",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
+      }
+    },
+    {
+      "id": "02",
+      "title": "定数削減法案、参院審議入りへ",
+      "text": "国会では、自民党と立憲民主党の参議院国会対策委員長が15日に会談し、衆議院を通過した衆議院議員定数削減法案を、参議院の特別委員会に付託して審議入りすることで合意しました。企業・団体献金の規制を強化する法案も付託され、16日に特別委員会を開いて、まず献金規制の法案から審議を始めることになっています。政治資金パーティーに官僚を呼んだ関芳弘文部科学大臣を、特別委員会に出席させることでも一致しました。",
+      "source_url": "https://www.sankei.com/article/20261215-T5BNVE257FK5DDRESX4NKC56RU/",
       "source_name": "産経新聞",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://www.sankei.com/resizer/v2/CKBDP6DDYVOURJILP6JZZJ3NCU.jpg?auth=94bdfcccc7543bef8963948f38895d5607c8c24ea4ad067ac7c6d067fed31980&amp;quality=50&amp;focal=844%2C492&amp;width=1200&amp;height=675",
+          "https://www.sankei.com/resizer/v2/6HVZJYE35NIM5JMU7IRVC7OMQ4.jpg?auth=489c81b6d4c35cb92777470b02318b3bc1fb2027f91f0c95c84c8465aff87ef7&amp;quality=50&amp;focal=2172%2C1149&amp;width=1200&amp;height=675",
           "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1220"
         ],
         "width": null,
         "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "02",
-      "title": "飲食料品の消費税1%へ",
-      "text": "国内の話題です。飲食料品の消費税率を2027年4月から2年間、現在の8パーセントから1パーセントに引き下げる消費減税が決まりました。所得に連動した就業者向けの新たな給付制度も盛り込まれています。家計負担の軽減が期待される一方、減税期間が終わった後の税率や財源をどう確保するかが今後の焦点となります。",
-      "source_url": "https://www.toonippo.co.jp/articles/-/2424137",
-      "source_name": "東奥日報",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://www.toonippo.co.jp/common/too/images/v1/common/ogp-image.png",
-          "https://www.toonippo.co.jp/common/too/images/v1/common/logo.gif"
-        ],
-        "width": 1256,
-        "height": 686,
         "status": "rejected:keyword"
       }
     },
     {
       "id": "03",
-      "title": "ルフィ事件幹部に死刑判決",
-      "text": "フィリピンから広域強盗を指示したとされる、いわゆるルフィ事件で、グループ幹部の渡辺優樹被告に東京地裁が死刑判決を言い渡しました。2022年から2023年にかけて1都3県で7件の強盗事件が起き、東京・狛江市では90歳の女性が死亡しました。殺意が認められない強盗致死事件での死刑判決は極めて異例で、裁判所は社会に与えた恐怖や果たした役割の大きさを重視しました。",
-      "source_url": "https://www.nikkei.com/article/DGXZQOUD1073H0Q6A211C2000000/",
-      "source_name": "日本経済新聞",
+      "title": "G20で日米中が貿易応酬",
+      "text": "次に、世界の話題です。アメリカ南部マイアミで開かれている20カ国・地域首脳会議、G20サミットでは、経済討議で日本、アメリカ、中国の首脳が貿易をめぐって応酬しました。高市早苗総理大臣は、重要鉱物の恣意的な輸出規制が、世界経済に不可欠な供給網を脅かしていると中国をけん制し、過剰生産が世界の不均衡を悪化させているとも指摘しました。中国の習近平国家主席は、流れを制限するのではなく協力を拡大すべきだと反論し、アメリカのトランプ大統領は関税などの政策で好景気を実現したと主張しました。",
+      "source_url": "https://www.sanyonews.jp/article/2038206",
+      "source_name": "山陽新聞",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4023447014122026000000-1.jpg?auto=compress&amp;bg=FFFF&amp;crop=focalpoint&amp;fit=crop&amp;fm=jpg&amp;fp-x=0.08&amp;fp-y=0.3&amp;h=630&amp;w=1200&amp;s=2ae2de49dd55f1f6cb01b970428c7133",
-          "https://www.nikkei.com/.resources/k-components/icon/search-sparkle.rev-a698129.svg"
+          "https://static.sanyonews.jp/image/article/size1/b/a/a/a/baaab6dc089044e1a1bc8d018687d023_1.jpg",
+          "https://static.sanyonews.jp/files/img/logo.svg"
         ],
-        "width": null,
-        "height": null,
+        "width": 450,
+        "height": 328,
         "status": "rejected:keyword"
       }
     },
     {
       "id": "04",
-      "title": "アステラス社員が帰国",
-      "text": "中国でスパイ活動を行ったとして実刑判決を受け服役していたアステラス製薬の60代の日本人男性社員が14日、刑期を終えて出所し、日本に帰国しました。2023年3月に北京で拘束されてから約3年9カ月がたち、日本政府は早期解放を求めていましたが、中国側は応じませんでした。男性は、帰国でき心から安堵しているとコメントしています。",
-      "source_url": "https://www.gifu-np.co.jp/articles/-/817001",
-      "source_name": "岐阜新聞",
+      "title": "G20首脳宣言、調整難航も",
+      "text": "G20は日本時間16日に2日目の討議を行って閉幕します。初日には、アメリカの高関税措置やロシアのウクライナ侵攻への非難が相次ぎ、首脳宣言の採択に向けた調整は難航しそうです。2日目は人工知能などの技術革新と、エネルギー供給網がテーマで、高市総理大臣はアジアのエネルギー供給網の強化や、人工知能をめぐる国際協力への呼びかけを行う見通しです。",
+      "source_url": "https://finance.yahoo.co.jp/news/detail/d7b499b3dfc5f45de13aa2609e4dac065ece2f6e",
+      "source_name": "時事通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://gifu-np.ismcdn.jp/mwimgs/b/0/-/img_b01836bf3469b1cd3a1d21948cbc084116082.jpg",
-          "https://gifu-np.ismcdn.jp/common/images/site/footer-logo_2022.png"
+          "https://s.yimg.jp/images/finance/common/image/ogp.png",
+          "https://s.yimg.jp/images/finance/cobranding/jijf.png"
         ],
-        "width": 450,
-        "height": 331,
-        "status": "rejected:keyword"
+        "width": 1200,
+        "height": 630,
+        "status": "rejected:size"
       }
     },
     {
       "id": "05",
-      "title": "今年の漢字は嵐",
-      "text": "2026年の世相を表す今年の漢字は、嵐に決まりました。京都・清水寺で発表され、国民的グループ、嵐の活動終了や、相次ぐ値上げが暮らしを圧迫したことなどが理由に挙げられました。2位は物価高などを反映した高、3位は雨でした。",
-      "source_url": "https://www.sankei.com/article/20261214-S5VQPMVH2ZPVNOA5BONPDGFYAY/?outputType=asynd",
-      "source_name": "産経新聞",
+      "title": "円、一時162円台に下落",
+      "text": "次に、経済と市場の話題です。15日の東京外国為替市場では円安が進み、一時1ドル162円台を付け、政府と日本銀行が円買いの為替介入をした7月30日以来、およそ4か月半ぶりの円安水準となりました。アメリカが利上げを続けるとの見方が強まり、日米の金利差拡大を意識した円売りドル買いが進んだためです。日経平均株価は15日、前の日より485円35銭安い5万8198円21銭で取引を終え、半導体関連株の下落が指数を押し下げました。日本時間16日午前2時時点の円相場は、1ドル161円92銭から93銭となっています。",
+      "source_url": "https://www.shimotsuke.co.jp/articles/-/1478284",
+      "source_name": "下野新聞",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://www.sankei.com/resizer/v2/2GN4O3FWKRMK7EYRIAZLTIZENA.jpg?auth=2b018c2d0cfa6f16aa5a127943bfd1ae8930a3326ccb305bf017f196ac2b8a7e&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
-          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1220"
+          "https://www.shimotsuke.co.jp/common/soon/images/digital/ogp-image.png",
+          "https://www.shimotsuke.co.jp/common/images/digital/logo.png"
         ],
-        "width": null,
-        "height": null,
+        "width": 1200,
+        "height": 630,
         "status": "rejected:keyword"
       }
     },
     {
       "id": "06",
-      "title": "G20サミットがマイアミで開幕",
-      "text": "次に、世界の話題です。20カ国・地域首脳会議、G20サミットが14日、アメリカ南部マイアミで2日間の日程で開幕しました。世界貿易の不均衡や人工知能、AIの規制について、実効性のある首脳宣言に合意できるかが注目されています。高市早苗首相も出席し、過剰生産への対応や供給網の強靱化で国際社会が協調する必要性を訴える考えです。並行して、トランプ大統領と中国の習近平国家主席の首脳会談も予定されています。",
-      "source_url": "https://www.gifu-np.co.jp/articles/-/817264",
-      "source_name": "岐阜新聞",
+      "title": "米株、オラクル好感し反発で開始",
+      "text": "夜間のアメリカ市場は、まだ取引の途中です。15日のニューヨーク株式相場は、オラクルの強気な売上高見通しを受けて、人工知能産業の先行きへの不安が和らぐ中、反発して始まりました。取引開始直後の時点では、ダウ工業株30種平均は前の日の終値より62ドル余り高く、ハイテク株中心のナスダック総合指数も181ポイント余り高くなっていました。ただ、これは途中経過で、終値ではありません。",
+      "source_url": "https://finance.yahoo.co.jp/news/detail/f0a6d7dbb6fb187294c70a0b23db27ba32fc2abc",
+      "source_name": "時事通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://gifu-np.ismcdn.jp/mwimgs/9/3/-/img_933d1f99476652072f93291c0dd8674a21243.jpg",
-          "https://gifu-np.ismcdn.jp/common/images/site/footer-logo_2022.png"
+          "https://s.yimg.jp/images/finance/common/image/ogp.png",
+          "https://s.yimg.jp/images/finance/cobranding/jijf.png"
         ],
-        "width": 450,
-        "height": 292,
-        "status": "rejected:keyword"
+        "width": 1200,
+        "height": 630,
+        "status": "rejected:size"
       }
     },
     {
       "id": "07",
-      "title": "セルビア工場爆発死者14人",
-      "text": "セルビアの首都ベオグラード近郊で12日未明に起きた爆薬工場の大規模爆発では、死者が14人となり、1700人を超える人がけがをしました。周辺の住宅にも大きな被害が出て、行方不明者の捜索が続いています。当局は破壊工作などあらゆる可能性を視野に原因を調べています。",
-      "source_url": "https://www.sankei.com/article/20261214-ECMDDT6UCBKOXNV3LVDYDJFQHM/",
-      "source_name": "産経新聞",
-      "image_url": null,
+      "title": "韓国、全国民向け無料AI開始",
+      "text": "最後に、テクノロジーの話題です。韓国では15日、政府の支援を受けて全国民が無料で使える人工知能サービス、みんなのAIが始まりました。SKテレコム、カカオ、KTの3事業者がそれぞれサービスを提供し、アプリやウェブサイトだけでなく、電話や文字メッセージ、カカオトーク、テレビからも利用できます。証明書の申請や高速鉄道の予約など、日常の手続きを助ける機能も備え、李在明大統領は、韓国が人工知能強国へ向かう重要な節目だと述べました。",
+      "source_url": "https://www.cna.com.tw/news/ait/202612150283.aspx",
+      "source_name": "中央通訊社",
+      "image_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261215/829x1200_wmky_0_C20261215000159.jpg",
       "image": {
-        "url": null,
+        "url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261215/829x1200_wmky_0_C20261215000159.jpg",
         "candidates": [
-          "https://www.sankei.com/resizer/v2/TFQFFHGWPZMT5K6BOOU5NQPKKY.jpg?auth=989ba328689503daed6f1339e5485bf6b7cdb04172401e6e4eb47f60c44ad40a&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
-          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1220"
+          "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261215/829x1200_wmky_0_C20261215000159.jpg",
+          "https://imgcdn.cna.com.tw/www/website/img/line-ad-s.jpg"
         ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "08",
-      "title": "日銀短観、大企業製造業改善",
-      "text": "次に、経済と市場の話題です。日銀が発表した12月の短観では、大企業製造業の景況感を示す指数がプラス27となり、7四半期連続で改善して1991年5月以来の水準となりました。大企業非製造業もプラス36に改善しました。一方、3カ月後の先行きは製造業、非製造業とも悪化が見込まれ、AI関連需要や値上げによる需要減退への懸念も示されています。",
-      "source_url": "https://www.nikkei.com/article/DGXZQOUB093GP0Z01C26A2000000/",
-      "source_name": "日本経済新聞",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4023413014122026000000-1.jpg?auto=compress&amp;bg=FFFF&amp;crop=focalpoint&amp;fit=crop&amp;fm=jpg&amp;h=630&amp;w=1200&amp;s=9942fa70c12bef3e11d2f49caaad29b2",
-          "https://www.nikkei.com/.resources/k-components/icon/search-sparkle.rev-a698129.svg"
-        ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "09",
-      "title": "日経平均反発、米国株は小動き",
-      "text": "14日の東京株式市場で日経平均株価は、前の週末比1118円95銭高の5万8683円56銭で取引を終えました。ハイテク株を中心に買い戻しが広がりました。夜間のアメリカ市場はまだ取引の途中ですが、ダウ平均は小幅安で推移する一方、ハイテク株比率の高いナスダック総合指数とSアンドP500は小幅高となっており、AI関連株の動きが注目されています。",
-      "source_url": null,
-      "source_name": "",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "none"
-      }
-    },
-    {
-      "id": "10",
-      "title": "ナノダイヤモンドで細胞の動き測定",
-      "text": "最後に、テクノロジーと科学の話題です。量子科学技術研究開発機構と東京科学大学は、微小なダイヤモンドを細胞の骨組みであるアクチンの繊維に結びつけ、生きた細胞の中で骨組みがどう動くかを捉える手法を発表しました。がんの転移や線維症で細胞の動き方がどう変わるかを調べ、薬の評価に生かす研究への応用が期待されています。",
-      "source_url": "https://innovatopia.jp/nanotechnology/nanotechnology-news/123063/",
-      "source_name": "innovatopia",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "none"
+        "width": 829,
+        "height": 1200,
+        "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。マイアミのG20サミットは2日目を迎え、首脳宣言の取りまとめや米中首脳会談の行方が焦点です。経済指標では、中国の工業生産と小売売上高、夜にはアメリカの11月の生産者物価指数が発表されます。以上です。よい一日を。",
+      "text": "今日の注目予定です。G20サミットは日本時間今日、2日目の討議を経て閉幕し、首脳宣言をまとめられるかが焦点となります。国会では参議院の特別委員会が開かれ、企業・団体献金の規制強化法案の審議が始まります。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
