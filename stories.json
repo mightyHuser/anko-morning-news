@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T04:41:50+09:00",
-  "main_text_sha256": "4d363fa42ccfaaed868d8df05865abce4eed13123529540b5e573aa7ce2b3f81",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T04:43:54+09:00",
+  "main_text_sha256": "53195aa98ae08d344574b69193e32e6c883c3b0f15f95f0522004bb20672fbe0",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
-      "title": "朝の挨拶",
-      "text": "おはようございます。12月17日木曜日の朝ニュースです。まず国内の話題です。",
+      "title": "12月18日の朝ニュース",
+      "text": "おはようございます。12月18日金曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,49 +22,87 @@
     },
     {
       "id": "01",
-      "title": "明石でアーケード倒壊、3人搬送",
-      "text": "兵庫県明石市では16日午後2時ごろ、歩道に設置されたアーケードが倒壊し、70代から90代の女性3人が下敷きになって病院に搬送されました。全員意識はあり、うち1人が骨盤を骨折する重傷の疑い、ほかの2人も頭などにけがをしています。警察は、建物の3階部分にあったベランダの床が落ちてアーケードにぶつかり、倒壊したとみて調べています。",
-      "source_url": "https://www.asahi.com/articles/ASVDJ2G28VDJPTIL010M.html?iref=ogimage_rek",
-      "source_name": "朝日新聞",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
-      }
-    },
-    {
-      "id": "02",
-      "title": "高市首相、トランプ氏と会談",
-      "text": "高市早苗総理大臣は日本時間16日朝、アメリカのマイアミでトランプ大統領とおよそ35分間会談しました。新たな国家安全保障戦略を近日中に発表すると伝え、両首脳は日米同盟とインド太平洋での緊密な連携を確認しました。ロシア当局に拘束されている北海道新聞記者の早期解放への協力も要請し、トランプ大統領から前向きな回答を得たということです。",
-      "source_url": "https://www.nikkei.com/article/DGXZQOUA119X20R11C26A2000000/",
-      "source_name": "日本経済新聞",
+      "title": "安保3文書、きょう閣議決定へ",
+      "text": "まず国内の話題です。自民党と日本維新の会は17日、安全保障関連3文書の改定に向けた政府案に合意しました。非核三原則は堅持すると記し、原子力潜水艦の導入については2027年度をめどに結論を得ると明記します。政府はきょう18日に新たな3文書を閣議決定する方針です。",
+      "source_url": "https://www.nippon.com/ja/articles/print/59097",
+      "source_name": "nippon.com",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4037673016122026000000-2.jpg?auto=compress&amp;bg=FFFF&amp;crop=focalpoint&amp;fit=crop&amp;fm=jpg&amp;fp-x=0.36&amp;fp-y=0.43&amp;h=630&amp;w=1200&amp;s=b0aaeffd75e0357154c2430cf7421f14",
-          "https://www.nikkei.com/.resources/k-components/icon/search-sparkle.rev-a698129.svg"
+          "https://nippon.ismcdn.jp/mwimgs/7/7/1200wm/img_77f519732454052c3fb3e8f322fa738e19033.jpg",
+          "https://nippon.ismcdn.jp/common/images/logo-nippon-com-white.svg"
         ],
-        "width": null,
-        "height": null,
+        "width": 450,
+        "height": 248,
         "status": "rejected:keyword"
       }
     },
     {
-      "id": "03",
-      "title": "安保3文書、与党が大筋合意へ",
-      "text": "安全保障関連3文書の改定をめぐり、自民党と日本維新の会は17日にも政府案に大筋で合意する見通しとなりました。焦点だった非核三原則と原子力潜水艦の記述で、16日の実務者協議に歩み寄りが見られたためです。政府は18日の閣議決定を目指しています。",
-      "source_url": "https://www.nishinippon.co.jp/item/1572484/",
-      "source_name": "西日本新聞",
-      "image_url": "https://www.nishinippon.co.jp/uploads/image/1970656/sns_PN2026121601001659.-.-.CI0003.jpg",
+      "id": "02",
+      "title": "法人事業税の再配分52％へ",
+      "text": "税制改正では、自民党の税制調査会が、東京とそれ以外の地域との税収格差を是正するため、法人事業税のうち地方に再配分する割合を現在のおよそ30パーセントからおよそ52パーセントに引き上げる案を了承しました。与党はきょう、来年度の税制改正大綱を決定する見通しです。",
+      "source_url": "https://news.web.nhk/newsweb/na/nd-20261217de92770",
+      "source_name": "NHK",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92770/20261217de92770_E0000285021_1_l.jpg",
       "image": {
-        "url": "https://www.nishinippon.co.jp/uploads/image/1970656/sns_PN2026121601001659.-.-.CI0003.jpg",
+        "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92770/20261217de92770_E0000285021_1_l.jpg",
         "candidates": [
-          "https://www.nishinippon.co.jp/uploads/image/1970656/sns_PN2026121601001659.-.-.CI0003.jpg",
-          "https://www.nishinippon.co.jp/assets/nnp/img/common/header/me.svg"
+          "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92770/20261217de92770_E0000285021_1_l.jpg"
+        ],
+        "width": 1920,
+        "height": 1080,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "03",
+      "title": "私的訓練で隊員死亡、5人逮捕",
+      "text": "陸上自衛隊の隊員が私的な訓練に参加した後に死亡した事件で、警察は17日、訓練を企画した陸自OBと現職隊員4人の合わせて5人を傷害の疑いで逮捕しました。9月に長野県松本市の山中で、弘前駐屯地の20代の隊員に暴行を加えた疑いが持たれています。死因はまだ特定されておらず、警察が経緯を調べています。",
+      "source_url": "https://www.fnn.jp/articles/-/1173694",
+      "source_name": "FNNプライムオンライン",
+      "image_url": "https://fnn.ismcdn.jp/mwimgs/6/d/1200/img_6def3f8a0dd4943d9e9215b365a5f07518330.jpg",
+      "image": {
+        "url": "https://fnn.ismcdn.jp/mwimgs/6/d/1200/img_6def3f8a0dd4943d9e9215b365a5f07518330.jpg",
+        "candidates": [
+          "https://fnn.ismcdn.jp/mwimgs/6/d/1200/img_6def3f8a0dd4943d9e9215b365a5f07518330.jpg",
+          "https://fnn.ismcdn.jp/common/images/logo_ver_2020.svg"
+        ],
+        "width": 1200,
+        "height": 675,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "04",
+      "title": "ロシアとウクライナ、最大の捕虜交換",
+      "text": "次に、世界の話題です。ロシアとウクライナは15日と16日の2日間で、双方合わせて2004人の捕虜を交換しました。2022年2月の全面侵攻以来、最大規模の交換で、アメリカの特使らが立ち会いました。一方で、交換が始まった15日夜にはロシアがキーウをミサイル攻撃し、少なくとも7人が死亡したと伝えられています。",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+      "source_name": "Al Jazeera",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b224e4fc73c-1797410383.jpg?resize=1200%2C630",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b224e4fc73c-1797410383.jpg?resize=1200%2C630",
+        "candidates": [
+          "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b224e4fc73c-1797410383.jpg?resize=1200%2C630",
+          "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b224e4fc73c-1797410383.jpg?resize=770%2C513&amp;quality=80"
+        ],
+        "width": 1200,
+        "height": 630,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "05",
+      "title": "米中首脳、半導体協力で一致",
+      "text": "アメリカのトランプ大統領と中国の習近平国家主席は15日の会談で、中国側の発表によると半導体分野での協力で一致しました。トランプ氏は中国へより多くの半導体を輸出する意欲を示したとされます。ただ、アメリカ国内では対中輸出規制を強める動きもあり、協力の行方は不透明です。",
+      "source_url": "https://www.jiji.com/jc/article?k=2026121601090&g=use",
+      "source_name": "時事通信",
+      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261217ds45_o.jpg",
+      "image": {
+        "url": "https://www.jiji.com/news2/kiji_photos/202612/20261217ds45_o.jpg",
+        "candidates": [
+          "https://www.jiji.com/news2/kiji_photos/202612/20261217ds45_o.jpg",
+          "https://www.jiji.com/img/logo.svg"
         ],
         "width": 1200,
         "height": 800,
@@ -72,116 +110,80 @@
       }
     },
     {
-      "id": "04",
-      "title": "タイムズカー漏えい、社長辞任へ",
-      "text": "カーシェアリングのタイムズカーで約146万件の運転免許証画像などが流出した問題で、運営するパーク24は16日に決算会見を開き、次期社長が改めて謝罪しました。西川光一社長は来年1月に引責辞任する予定で、見舞金の支払いなどに対応する55億円の特別損失を計上しています。金銭被害などの相談窓口は来年2月に開設する予定です。",
-      "source_url": "https://www.fnn.jp/articles/-/1172635",
-      "source_name": "FNNプライムオンライン",
-      "image_url": "https://fnn.ismcdn.jp/mwimgs/d/e/1200/img_de8da582508e635a70ca253d06df1b05978680.jpg",
-      "image": {
-        "url": "https://fnn.ismcdn.jp/mwimgs/d/e/1200/img_de8da582508e635a70ca253d06df1b05978680.jpg",
-        "candidates": [
-          "https://fnn.ismcdn.jp/mwimgs/d/e/1200/img_de8da582508e635a70ca253d06df1b05978680.jpg",
-          "https://fnn.ismcdn.jp/common/images/logo_ver_2020.svg"
-        ],
-        "width": 1200,
-        "height": 675,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "05",
-      "title": "北朝鮮、黄海へミサイル発射",
-      "text": "次に、世界の話題です。韓国軍によりますと、北朝鮮は16日午後4時20分ごろ、北西部の定州付近から黄海に向けて、近距離弾道ミサイルを含む飛翔体数発を発射しました。弾道ミサイルの発射は今月10日以来で、今年21回目とされています。米中首脳会談で朝鮮半島情勢が協議され、米韓首脳会談も近く予定される中での発射となりました。",
-      "source_url": "https://www.sankei.com/article/20261216-IB76Z5SKXBKCTPYVFX7554TRYY/?outputType=asynd",
-      "source_name": "産経ニュース",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://www.sankei.com/resizer/v2/23CDWB2SAZPO5FN2IQ2VB52V5I.jpg?auth=4ffc81eee7859bef5442f4b1f711a1abd89fb71ef5ec767b9419fa9d0a91695f&amp;quality=50&amp;focal=1302%2C602&amp;width=1200&amp;height=675",
-          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1220"
-        ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
       "id": "06",
-      "title": "米中首脳、半導体協力で合意",
-      "text": "アメリカのトランプ大統領と中国の習近平国家主席は15日、マイアミで夕食を交えておよそ2時間半会談しました。中国外務省によりますと、両首脳は半導体分野で協力することで合意し、トランプ大統領は中国へより多くの半導体を輸出する用意があると表明しました。日本や朝鮮半島の問題についても意見を交わしたということです。",
-      "source_url": "https://www.fnn.jp/articles/-/1172588",
-      "source_name": "FNNプライムオンライン",
-      "image_url": "https://fnn.ismcdn.jp/mwimgs/3/3/1200/img_33b6fbec856497400b6acfe84b90107a449823.jpg",
+      "title": "米株、半導体株中心に大幅高",
+      "text": "次に、経済と市場の話題です。ニューヨーク株式市場は、半導体やハイテク株への買いが広がり、主要な指数がそろって大きく上昇しています。日本時間午前3時半ごろの途中経過では、ダウ平均がおよそ2.1パーセント高、ナスダック総合指数がおよそ4パーセント高となっていました。取引はまだ続いています。",
+      "source_url": "https://news.pro.gold/ja/n/7388756",
+      "source_name": "ProGold速報",
+      "image_url": "https://news.pro.gold/flash/og-ja.png",
       "image": {
-        "url": "https://fnn.ismcdn.jp/mwimgs/3/3/1200/img_33b6fbec856497400b6acfe84b90107a449823.jpg",
+        "url": "https://news.pro.gold/flash/og-ja.png",
         "candidates": [
-          "https://fnn.ismcdn.jp/mwimgs/3/3/1200/img_33b6fbec856497400b6acfe84b90107a449823.jpg",
-          "https://fnn.ismcdn.jp/common/images/logo_ver_2020.svg"
+          "https://news.pro.gold/flash/og-ja.png",
+          "https://news.pro.gold/flash/progold-logo.svg"
         ],
         "width": 1200,
-        "height": 675,
+        "height": 630,
         "status": "ok"
       }
     },
     {
       "id": "07",
-      "title": "11月貿易赤字1兆2166億円",
-      "text": "次に、経済と市場の話題です。財務省が発表した11月の貿易収支は1兆2166億円の赤字で、赤字は7か月連続となりました。原油価格の高止まりで輸入額が大きく増え、輸出の伸びを上回ったためです。16日の東京市場では円安も進み、円相場は一時1ドル162円台を付けました。",
-      "source_url": "https://www.jiji.com/jc/article?k=2026121600402",
-      "source_name": "時事通信",
-      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261216ax02S_o.jpg",
-      "image": {
-        "url": "https://www.jiji.com/news2/kiji_photos/202612/20261216ax02S_o.jpg",
-        "candidates": [
-          "https://www.jiji.com/news2/kiji_photos/202612/20261216ax02S_o.jpg",
-          "https://www.jiji.com/img/logo.svg"
-        ],
-        "width": 1024,
-        "height": 740,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "08",
-      "title": "米株はもみ合い、半導体が支え",
-      "text": "夜間のアメリカ市場は、まだ取引の途中です。16日のニューヨーク株式相場は、追加利上げへの警戒が重荷となる一方、半導体や人工知能関連株への買いが支えとなり、ダウ工業株30種平均はもみ合いで始まりました。ハイテク株中心のナスダック総合指数は反発して始まっています。11月のアメリカの小売売上高は前月比横ばいで、市場予想と一致しました。",
-      "source_url": "https://www.nikkei.com/article/DGXZQOFL16BYL0W6A211C2000000/",
-      "source_name": "日本経済新聞",
+      "title": "日銀、きょう利上げ判断へ",
+      "text": "日本銀行は17日から金融政策決定会合を開いていて、きょう政策金利を現在の1.25パーセント程度から1.5パーセント程度へ引き上げる方向で議論しています。実現すれば今年3回目の利上げで、政策金利は1995年以来およそ31年ぶりの高水準となります。結果はきょう昼ごろ公表される見込みです。",
+      "source_url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021145876.shtml",
+      "source_name": "神戸新聞NEXT",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-          "https://www.nikkei.com/.resources/k-components/icon/search-sparkle.rev-a698129.svg"
+          "https://i.kobe-np.co.jp/news/zenkoku/compact/202612/img/a_21145993.jpg",
+          "https://i.smartnews-ads.com/p?id=5fc5f5fa3c1329c23887c8ea&e=PageView"
         ],
-        "width": 1200,
-        "height": 630,
-        "status": "rejected:keyword"
+        "width": 315,
+        "height": 450,
+        "status": "rejected:type"
+      }
+    },
+    {
+      "id": "08",
+      "title": "ほぼ室温で超電導を実現",
+      "text": "次に、テクノロジーと科学の話題です。中国・吉林大学などのチームは、水素、ランタン、スカンジウムの化合物を使い、摂氏およそ14度というほぼ室温の環境で、電気抵抗がゼロになる超電導を実現したと科学誌ネイチャーに発表しました。ただし約200万気圧という極めて高い圧力が必要で、実用化には課題が残ります。",
+      "source_url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Science_Environment_Health&no=2026121701000598",
+      "source_name": "山形新聞",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://www.yamagata-np.jp/images/title.gif",
+          "https://www.facebook.com/tr?id=735566451254136&ev=PageView&noscript=1"
+        ],
+        "width": null,
+        "height": null,
+        "status": "rejected:type"
       }
     },
     {
       "id": "09",
-      "title": "エヌビディア、中国向け出荷停止か",
-      "text": "最後に、テクノロジーの話題です。ロイター通信は、エヌビディアがアメリカの輸出規制に合わせて性能を抑えた中国向け人工知能チップについて、中国の顧客への出荷を止めると伝えたと報じました。対象は4製品とされ、新製品の小規模な出荷予定も取り消したということです。米中首脳が半導体協力で合意した一方で、規制をめぐる不透明さは残っています。",
-      "source_url": "https://hooly.jp/world/2026-12-16-tech/",
-      "source_name": "Hooly World",
-      "image_url": "https://hooly.jp/images/world/2026-12-16-tech/hero.jpg",
+      "title": "自動運転レベル4の普及加速へ",
+      "text": "国土交通省は17日、国内の自動運転を推進する会議を開き、井林国土交通大臣が、特定の条件下で運転手なしの走行が可能なレベル4の普及に向け、必要な法改正の検討も含めて取り組みを加速させるよう指示しました。神奈川県平塚市では路線バスでの実証実験も進められています。",
+      "source_url": "https://news.web.nhk/newsweb/na/nd-20261217de93008",
+      "source_name": "NHK",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93008/20261217de93008_E0000284931_1_l.jpg",
       "image": {
-        "url": "https://hooly.jp/images/world/2026-12-16-tech/hero.jpg",
+        "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93008/20261217de93008_E0000284931_1_l.jpg",
         "candidates": [
-          "https://hooly.jp/images/world/2026-12-16-tech/hero.jpg"
+          "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93008/20261217de93008_E0000284931_1_l.jpg"
         ],
-        "width": 1672,
-        "height": 941,
+        "width": 1920,
+        "height": 1080,
         "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。安全保障関連3文書の改定をめぐり、与党の実務者協議が再び開かれ、大筋合意に至るかが焦点となります。北朝鮮のミサイル発射を受け、関係国の対応にも注目が集まります。以上です。よい一日を。",
+      "text": "今日の注目予定です。政府は安全保障関連3文書を閣議決定するほか、与党が来年度の税制改正大綱を決定する見通しです。日銀の金融政策決定会合の結果も昼ごろ公表され、植田総裁の会見が午後3時半から予定されています。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
