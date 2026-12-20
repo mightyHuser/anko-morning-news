@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T04:42:16+09:00",
-  "main_text_sha256": "6d19ea6d53658caccd520ee922dd42b8c98d8631a41b4f8712a50eaf93dc1eba",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T04:42:18+09:00",
+  "main_text_sha256": "cd85bb0d43a698d5178a4142e4eb68aa2327737f634147e8d6039b535fa50326",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝のあいさつ",
-      "text": "おはようございます。12月20日日曜日の朝ニュースです。",
+      "text": "おはようございます。12月21日月曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -23,115 +23,63 @@
     {
       "id": "01",
       "title": "後発地震への注意続く",
-      "text": "まず、地震への備えです。18日夜、北海道東方沖でマグニチュード7.4、北海道別海町で最大震度5強の地震があり、気象庁は北海道・三陸沖後発地震注意情報を発表しています。北海道から千葉県の7道県182市町村が対象で、今後1週間ほどは、すぐに避難できる態勢の維持など特別な備えが呼びかけられています。必ず大きな地震が起きるという情報ではなく、事前の避難は求められていませんが、避難場所や持ち出し品の確認をお願いします。",
-      "source_url": "https://www.sanspo.com/article/20261219-KBJ67T4KDFLYVABNUQOOVW3ACU/",
-      "source_name": "サンケイスポーツ",
-      "image_url": null,
+      "text": "まず、地震への備えです。18日夜の北海道東方沖の地震を受けて発表された北海道・三陸沖後発地震注意情報が続いています。対象は北海道から千葉県の7道県182市町村で、気象庁などは1週間程度、すぐに避難できる態勢の維持や非常持ち出し品の携帯など、特別な備えを呼びかけています。事前の避難や経済活動の制限は求められていませんが、避難場所や家族との連絡手段の確認をお願いします。",
+      "source_url": "https://www.iwate-np.co.jp/article/2026/12/20/199511",
+      "source_name": "岩手日報",
+      "image_url": "https://cdn.iwate-np.co.jp/media-static/article/199511/thumbnail/sw4b0-tm6b276d64_b86291010.jpg",
       "image": {
-        "url": null,
+        "url": "https://cdn.iwate-np.co.jp/media-static/article/199511/thumbnail/sw4b0-tm6b276d64_b86291010.jpg",
         "candidates": [
-          "https://www.sanspo.com/resizer/v2/B3XJM56RDVO7FHDZUDHIE6EF74.jpg?auth=e03dbf00c2a9a434c1b6ee3145630f64d3c9f53955db0bf3c4c5c0757717de18&amp;quality=50&amp;focal=1631%2C1207&amp;width=1200&amp;height=675",
-          "https://www.sanspo.com/pf/resources/icons/sites/sanspo.svg?d=703"
+          "https://cdn.iwate-np.co.jp/media-static/article/199511/thumbnail/sw4b0-tm6b276d64_b86291010.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
+        "width": 1200,
+        "height": 675,
+        "status": "ok"
       }
     },
     {
       "id": "02",
-      "title": "岸和田の公園で車事故",
-      "text": "国内の話題です。大阪府岸和田市の浜工業公園で19日午後、車が車止めのポールをなぎ倒して園内に入り、歩いていた39歳の女性が下敷きになって死亡しました。一緒にいた4歳のめいは、壊れたマンホールのような穴に転落して重傷です。警察は運転していた39歳の男を逮捕し、男は驚いてアクセルとブレーキを踏み間違えたと話しているということです。",
-      "source_url": "https://news.jp/i/1506934725172232676",
-      "source_name": "NEWSjp",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1507045824484622725/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1507045824484622725/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
-        ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "03",
-      "title": "ウクライナ、クリミア橋を攻撃",
-      "text": "次に、世界の話題です。ウクライナは18日、ロシアとクリミア半島を結ぶケルチ橋を再び攻撃し、鉄道の運行が数時間止まりました。ロシア側は致命的な損傷はないとしています。アメリカの仲介で、クリスマスや年末年始などに48時間の停戦が3回予定されていますが、ゼレンスキー大統領は、停戦を来年1月8日以降も延ばすようトランプ大統領に求めました。",
-      "source_url": null,
-      "source_name": "",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "none"
-      }
-    },
-    {
-      "id": "04",
-      "title": "トランプ氏、在韓米軍撤退に言及",
-      "text": "アメリカのトランプ大統領は18日、韓国の李在明大統領と会談し、対韓貿易赤字が解決しなければ在韓米軍を撤退させざるを得ないと述べ、駐留経費の負担増を求めました。また、北朝鮮の金正恩総書記との会談が来年のどこかで実現するとの期待も示しました。実際の在韓米軍は約2万8500人規模で、韓国側も経費を負担しています。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/19/1666479",
+      "title": "定数削減法案、会期末へ攻防",
+      "text": "国内の話題です。臨時国会の会期末が23日に迫るなか、衆議院の比例定数を31議席減らす法案を巡る与野党の攻防が最終局面に入っています。野党は参議院での審議入りの条件として、高市首相が出席する予算委員会の集中審議の確約を求め、与党が目指した今日の審議入りは見送られました。残る審議日程は窮屈で、成立の見通しは立っていません。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/19/1666541",
       "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1666479/main/photo/tm6b25d0bd_2f4b63510.jpg",
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1666541/main/photo/tm6b263465_8f722e260.jpg",
           "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
         "width": 450,
-        "height": 300,
+        "height": 265,
         "status": "rejected:keyword"
       }
     },
     {
-      "id": "05",
-      "title": "日銀、政策金利1.5%へ",
-      "text": "次に、経済の話題です。日本銀行は18日、政策金利を1.25パーセント程度から1.5パーセント程度へ引き上げました。今年3回目の利上げで、1.5パーセントは1995年以来、約31年ぶりの高水準です。植田総裁は、今後の利上げペースに予断はなく、毎回の会合で判断すると述べました。新しい金利は21日から適用されます。",
-      "source_url": "https://topics.smt.docomo.ne.jp/article/mainichi/business/mainichi-20261218k0000m020007000c",
-      "source_name": "毎日新聞",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261218k0000m020007000c.jpg",
+      "id": "03",
+      "title": "ドンキ系、顧客情報74万件漏えい",
+      "text": "ドン・キホーテなどを展開するパン・パシフィック・インターナショナルホールディングスは、電子マネー、マジカのサーバーへの不正アクセスで、顧客情報74万8千件余りが漏えいしたと発表しました。電話番号や氏名、メールアドレスのほか、クレジットカード番号547件、銀行口座番号582件、パスポート番号169件も含まれます。18日時点で二次被害の具体的な報告は確認されておらず、不審な電話やメールへの注意が呼びかけられています。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/20/1666620",
+      "source_name": "共同通信",
+      "image_url": null,
       "image": {
-        "url": "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261218k0000m020007000c.jpg",
+        "url": null,
         "candidates": [
-          "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261218k0000m020007000c.jpg",
-          "https://img.topics.smt.news.goo.ne.jp/-/20261218013440/img/dmenu_logo.png"
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1666620/main/photo/tm6b274c91_4db7fd980.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": 640,
-        "height": 460,
-        "status": "ok"
+        "width": 450,
+        "height": 360,
+        "status": "rejected:keyword"
       }
     },
     {
-      "id": "06",
-      "title": "米国株3日続伸、ドル円161円台",
-      "text": "週末の米国市場は休場で、18日の取引では主要指数が3日続伸しました。ダウ平均は600ドル余り高い4万9574ドル、ナスダックは1.92パーセント高で引けました。ドル円は日銀の利上げ後に一時160円台後半まで円高が進みましたが、その後は161円台後半に戻しています。金曜の日経平均は6万482円で取引を終えました。",
-      "source_url": "https://www.zaikei.co.jp/article/20261219/883274.html",
-      "source_name": "財経新聞",
-      "image_url": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg",
-      "image": {
-        "url": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg",
-        "candidates": [
-          "https://www.zaikei.co.jp/images/zaikei_og_image.jpg",
-          "https://www.facebook.com/tr?id=218371325168924&ev=PageView&noscript=1"
-        ],
-        "width": 600,
-        "height": 600,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "07",
-      "title": "AIが生物学の仮説270件を提示",
-      "text": "最後に、テクノロジーと科学の話題です。アメリカのAI企業アンソロピックは、AIエージェントが公開データから見つけた生物学の仮説270件を公開し、実験で確かめる研究者に最大1億ドルの助成を用意すると発表しました。仮説は発見そのものではなく、ほとんどはまだ実験で確認されていません。AIが出す候補を、人が実験で検証する仕組みづくりが進んでいます。",
-      "source_url": "https://dongascience.com/en/news/81480",
-      "source_name": "DongA Science",
+      "id": "04",
+      "title": "M-1は豪快キャプテンが優勝",
+      "text": "昨夜のM-1グランプリ2026決勝では、お笑いコンビ、豪快キャプテンが第22代王者に輝きました。過去最多の1万2663組がエントリーし、豪快キャプテンはファーストラウンド3位から最終決戦に進み、審査員9人のうち6票を集めて真空ジェシカを振り切りました。優勝賞金は1000万円です。",
+      "source_url": "https://www.oricon.co.jp/news/2501164/full/",
+      "source_name": "オリコンニュース",
       "image_url": null,
       "image": {
         "url": null,
@@ -142,9 +90,81 @@
       }
     },
     {
+      "id": "05",
+      "title": "ウクライナ、防空支援の遅れ訴え",
+      "text": "次に、世界の話題です。ウクライナのゼレンスキー大統領は20日、ロシアがこの1週間で攻撃ドローン約2200機、航空爆弾1000発以上、ミサイル25発を発射したと明らかにしました。ザポリージャでは変電所が損傷し、4万世帯余りが停電したということです。ゼレンスキー大統領は、アメリカの弾道ミサイル防衛用迎撃ミサイルの供与承認が長く待たされているとして、速やかな対応を求めました。",
+      "source_url": "https://www.ariva.de/news/selenskyj-warten-zu-lange-auf-flugabwehrpakete-12247449?utm_medium=referral&utm_campaign=dpa-AFX",
+      "source_name": "dpa-AFX",
+      "image_url": "https://www.ariva.de/news/attachments/bild.jpg?fid=a6b37d2fcad5dfab8e594f910a3b1440&resize_x=1200&resize_y=675",
+      "image": {
+        "url": "https://www.ariva.de/news/attachments/bild.jpg?fid=a6b37d2fcad5dfab8e594f910a3b1440&resize_x=1200&resize_y=675",
+        "candidates": [
+          "https://www.ariva.de/news/attachments/bild.jpg?fid=a6b37d2fcad5dfab8e594f910a3b1440&resize_x=1200&resize_y=675",
+          "https://static.ariva.de/assets/company-logos/DE0006231004.png",
+          "https://www.ariva.de/static-images/ariva-logo.svg"
+        ],
+        "width": 948,
+        "height": 533,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "06",
+      "title": "G20宣言、気候や戦争に触れず",
+      "text": "アメリカのマイアミで開かれたG20首脳会議は、成長やエネルギー安全保障、イノベーション、貿易などを盛り込んだドラル宣言を出しました。一方で、気候変動やウクライナ戦争には触れておらず、ブラジルは宣言を支持しませんでした。南アフリカが招かれなかったことも含め、参加国の間での意見の隔たりが目立つ会議となりました。",
+      "source_url": "https://thenational.co.za/thought/2026-12-20-trump-s-g20-summit-squanders-chance-to-confront-deepening-global-crises/",
+      "source_name": "The National",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://images.newsteam.io/image/400/GbSdY1y2zdMK5HM5Nv1uGTD3rHthEMJ7HNkEfbjvmjZ5DhaF1h49UvTmRCbegys6cu8vcr817F3tpVDeHaMx8vyHJ9QUWx6fR41Xn9VzMoypkhLfj4WhJ4J9MidNWzdsTtErFtehCYsvH5Jh5pxWP",
+          "https://thenational.co.za/_next/static/media/preferred-source-black.3q9x9-wekuyml.png"
+        ],
+        "width": 338,
+        "height": 107,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "07",
+      "title": "日銀の新政策金利、今日から適用",
+      "text": "次に、経済の話題です。日本銀行が18日に決めた、政策金利を1.5パーセント程度へ引き上げる方針が、今日から適用されます。補完当座預金に付ける金利は1.5パーセント、基準貸付利率は1.75パーセントとなります。週末の市場は休場で、金曜日の日経平均は6万482円、ドル円は161円台後半で取引を終えていました。今日の東京市場で、利上げを受けた値動きが注目されます。",
+      "source_url": "https://hedge.guide/news/boj-20261218.html",
+      "source_name": "HEDGE GUIDE",
+      "image_url": "https://hedge.guide/wp-content/uploads/2026/12/boj-20261218.jpg",
+      "image": {
+        "url": "https://hedge.guide/wp-content/uploads/2026/12/boj-20261218.jpg",
+        "candidates": [
+          "https://hedge.guide/wp-content/uploads/2026/12/boj-20261218.jpg",
+          "https://hedge.guide/wp-content/uploads/2017/08/logo.png"
+        ],
+        "width": 1000,
+        "height": 667,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "08",
+      "title": "Meta、ローカル向けAIモデル公開",
+      "text": "最後に、テクノロジーの話題です。メタは、約300億パラメーターのオープンウェイトAIモデル、ミューズ・グリマー1.5を公開しました。商用利用しやすいアパッチ2.0ライセンスで、32ギガバイトのメモリーを積んだマックや、単体のグラフィックスボードでオフライン動作するとされています。画像や動画の入力にも対応し、手元のパソコンで動かせるAIの選択肢が広がっています。",
+      "source_url": "https://tech-digest-psi.vercel.app/posts/2026-12-19-extra-helium-rattle-glimmer/meta-muse-glimmer-1-5/",
+      "source_name": "週刊テックダイジェスト",
+      "image_url": "https://tech-digest-psi.vercel.app/images/2026-12-19-extra-helium-rattle-glimmer/muse-glimmer-hero.jpg",
+      "image": {
+        "url": "https://tech-digest-psi.vercel.app/images/2026-12-19-extra-helium-rattle-glimmer/muse-glimmer-hero.jpg",
+        "candidates": [
+          "https://tech-digest-psi.vercel.app/images/2026-12-19-extra-helium-rattle-glimmer/muse-glimmer-hero.jpg"
+        ],
+        "width": 1200,
+        "height": 630,
+        "status": "ok"
+      }
+    },
+    {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。千葉市の幕張メッセでは、漫画やアニメのイベント、ジャンプフェスタが最終日を迎えます。また、北海道・三陸沖の後発地震への注意の呼びかけが続いています。以上です。よい一日を。",
+      "text": "今日の注目予定です。日銀の新しい政策金利が適用され、東京市場が週明けの取引を始めます。国会では、23日の会期末に向けた与野党の協議が続き、北海道・三陸沖の後発地震への注意も続いています。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
