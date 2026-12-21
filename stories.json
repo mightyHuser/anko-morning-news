@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T04:42:18+09:00",
-  "main_text_sha256": "cd85bb0d43a698d5178a4142e4eb68aa2327737f634147e8d6039b535fa50326",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T04:42:33+09:00",
+  "main_text_sha256": "fc5e107ddf2e2c60dc9427e12207c65b415b112fa6a8caca6581a7dcf7694ff2",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝のあいさつ",
-      "text": "おはようございます。12月21日月曜日の朝ニュースです。",
+      "text": "おはようございます。12月22日火曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,139 +22,162 @@
     },
     {
       "id": "01",
-      "title": "後発地震への注意続く",
-      "text": "まず、地震への備えです。18日夜の北海道東方沖の地震を受けて発表された北海道・三陸沖後発地震注意情報が続いています。対象は北海道から千葉県の7道県182市町村で、気象庁などは1週間程度、すぐに避難できる態勢の維持や非常持ち出し品の携帯など、特別な備えを呼びかけています。事前の避難や経済活動の制限は求められていませんが、避難場所や家族との連絡手段の確認をお願いします。",
-      "source_url": "https://www.iwate-np.co.jp/article/2026/12/20/199511",
-      "source_name": "岩手日報",
-      "image_url": "https://cdn.iwate-np.co.jp/media-static/article/199511/thumbnail/sw4b0-tm6b276d64_b86291010.jpg",
-      "image": {
-        "url": "https://cdn.iwate-np.co.jp/media-static/article/199511/thumbnail/sw4b0-tm6b276d64_b86291010.jpg",
-        "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/article/199511/thumbnail/sw4b0-tm6b276d64_b86291010.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
-        ],
-        "width": 1200,
-        "height": 675,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "02",
-      "title": "定数削減法案、会期末へ攻防",
-      "text": "国内の話題です。臨時国会の会期末が23日に迫るなか、衆議院の比例定数を31議席減らす法案を巡る与野党の攻防が最終局面に入っています。野党は参議院での審議入りの条件として、高市首相が出席する予算委員会の集中審議の確約を求め、与党が目指した今日の審議入りは見送られました。残る審議日程は窮屈で、成立の見通しは立っていません。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/19/1666541",
-      "source_name": "共同通信",
+      "title": "山口のトンネルで車両火災",
+      "text": "まず、国内の事故です。21日午前、山口県防府市の国道2号、防府第3トンネルで大型トラックが燃える火事があり、トンネル内にいた約60人が煙を吸うなどして体調不良を訴え、34人が病院に搬送されました。火は約35分後に消し止められました。付近は通行止めとなり、警察が状況を調べています。",
+      "source_url": "https://news.jp/i/1507626517074903144",
+      "source_name": "NEWSjp",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1666541/main/photo/tm6b263465_8f722e260.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1507651104623510439/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1507651104623510439/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+        ],
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "02",
+      "title": "双葉町、初の避難指示解除",
+      "text": "福島県双葉町では21日、東京電力福島第一原発事故の帰還困難区域のうち、帰還を希望する住民の生活圏を国が除染する特定帰還居住区域で、初めて避難指示が解除されました。対象は三字と羽鳥の2地区、約113ヘクタールで、51世帯146人が住民登録しています。事故から約15年9カ月ぶりに居住が可能になりましたが、町全体の8割超は今も解除されていません。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/21/1666748",
+      "source_name": "岩手日報",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1666748/main/photo/tm6b288ba0_a72c4f180.jpg",
           "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
         "width": 450,
-        "height": 265,
+        "height": 300,
         "status": "rejected:keyword"
       }
     },
     {
       "id": "03",
-      "title": "ドンキ系、顧客情報74万件漏えい",
-      "text": "ドン・キホーテなどを展開するパン・パシフィック・インターナショナルホールディングスは、電子マネー、マジカのサーバーへの不正アクセスで、顧客情報74万8千件余りが漏えいしたと発表しました。電話番号や氏名、メールアドレスのほか、クレジットカード番号547件、銀行口座番号582件、パスポート番号169件も含まれます。18日時点で二次被害の具体的な報告は確認されておらず、不審な電話やメールへの注意が呼びかけられています。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/20/1666620",
-      "source_name": "共同通信",
-      "image_url": null,
+      "title": "損保ジャパン、情報漏えい最大2757万件",
+      "text": "損害保険ジャパンは21日、顧客向けアンケートを委託していた外部システムへの不正アクセスで、氏名や住所、電話番号などの顧客情報が、最大で約2757万件漏えいした可能性があると発表しました。クレジットカード番号や口座情報、マイナンバーは現時点で確認されておらず、二次被害も確認されていません。同社は対象の顧客に個別に連絡する方針で、不審な電話やメールへの注意を呼びかけています。",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
+      "source_name": "ITmedia NEWS",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004258/10015484/2048",
       "image": {
-        "url": null,
+        "url": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004258/10015484/2048",
         "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1666620/main/photo/tm6b274c91_4db7fd980.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
+          "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004258/10015484/2048",
+          "https://www.itmedia.co.jp/common/images/logo/itmedia_news.svg"
         ],
-        "width": 450,
-        "height": 360,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "04",
-      "title": "M-1は豪快キャプテンが優勝",
-      "text": "昨夜のM-1グランプリ2026決勝では、お笑いコンビ、豪快キャプテンが第22代王者に輝きました。過去最多の1万2663組がエントリーし、豪快キャプテンはファーストラウンド3位から最終決戦に進み、審査員9人のうち6票を集めて真空ジェシカを振り切りました。優勝賞金は1000万円です。",
-      "source_url": "https://www.oricon.co.jp/news/2501164/full/",
-      "source_name": "オリコンニュース",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
-      }
-    },
-    {
-      "id": "05",
-      "title": "ウクライナ、防空支援の遅れ訴え",
-      "text": "次に、世界の話題です。ウクライナのゼレンスキー大統領は20日、ロシアがこの1週間で攻撃ドローン約2200機、航空爆弾1000発以上、ミサイル25発を発射したと明らかにしました。ザポリージャでは変電所が損傷し、4万世帯余りが停電したということです。ゼレンスキー大統領は、アメリカの弾道ミサイル防衛用迎撃ミサイルの供与承認が長く待たされているとして、速やかな対応を求めました。",
-      "source_url": "https://www.ariva.de/news/selenskyj-warten-zu-lange-auf-flugabwehrpakete-12247449?utm_medium=referral&utm_campaign=dpa-AFX",
-      "source_name": "dpa-AFX",
-      "image_url": "https://www.ariva.de/news/attachments/bild.jpg?fid=a6b37d2fcad5dfab8e594f910a3b1440&resize_x=1200&resize_y=675",
-      "image": {
-        "url": "https://www.ariva.de/news/attachments/bild.jpg?fid=a6b37d2fcad5dfab8e594f910a3b1440&resize_x=1200&resize_y=675",
-        "candidates": [
-          "https://www.ariva.de/news/attachments/bild.jpg?fid=a6b37d2fcad5dfab8e594f910a3b1440&resize_x=1200&resize_y=675",
-          "https://static.ariva.de/assets/company-logos/DE0006231004.png",
-          "https://www.ariva.de/static-images/ariva-logo.svg"
-        ],
-        "width": 948,
-        "height": 533,
+        "width": 1059,
+        "height": 554,
         "status": "ok"
       }
     },
     {
-      "id": "06",
-      "title": "G20宣言、気候や戦争に触れず",
-      "text": "アメリカのマイアミで開かれたG20首脳会議は、成長やエネルギー安全保障、イノベーション、貿易などを盛り込んだドラル宣言を出しました。一方で、気候変動やウクライナ戦争には触れておらず、ブラジルは宣言を支持しませんでした。南アフリカが招かれなかったことも含め、参加国の間での意見の隔たりが目立つ会議となりました。",
-      "source_url": "https://thenational.co.za/thought/2026-12-20-trump-s-g20-summit-squanders-chance-to-confront-deepening-global-crises/",
-      "source_name": "The National",
+      "id": "04",
+      "title": "陸自隊員死亡、防衛相への報告判明",
+      "text": "陸上自衛隊の3等陸尉が私的な訓練の参加後に死亡した事件で、小泉進次郎防衛大臣側へ送られた報告メールの内容が21日、明らかになりました。死亡から3日後の9月27日のメールは特別速報として扱われ、司法解剖で全身に無数のあざがあったことや、警察が人為的な行為と判断して捜査していることが記されていました。小泉大臣は今日、参議院外交防衛委員会で当時の対応を問われる見通しです。",
+      "source_url": "https://www.sanspo.com/article/20261221-7V7SNUJVDBLAHPMZHOAMQHJS4A/",
+      "source_name": "サンスポ",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://images.newsteam.io/image/400/GbSdY1y2zdMK5HM5Nv1uGTD3rHthEMJ7HNkEfbjvmjZ5DhaF1h49UvTmRCbegys6cu8vcr817F3tpVDeHaMx8vyHJ9QUWx6fR41Xn9VzMoypkhLfj4WhJ4J9MidNWzdsTtErFtehCYsvH5Jh5pxWP",
-          "https://thenational.co.za/_next/static/media/preferred-source-black.3q9x9-wekuyml.png"
+          "https://www.sanspo.com/resizer/v2/7N3TVC6SINKWNDENXQ4FD6PUNI.jpg?auth=1d7c14bf231fd10d30b844eb6c0035b4783255f06e58250f499bd51e94f037e7&amp;quality=50&amp;focal=2126%2C471&amp;width=1200&amp;height=675",
+          "https://www.sanspo.com/pf/resources/icons/sites/sanspo.svg?d=703"
         ],
-        "width": 338,
-        "height": 107,
+        "width": null,
+        "height": null,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "05",
+      "title": "定数削減法案、今日審議入り",
+      "text": "国会では、衆議院の比例定数を31議席減らす法案について、与野党が今日の参議院政治改革特別委員会での審議入りで合意しました。野党が求めていた、高市早苗首相が出席する予算委員会の集中審議も開催が確認されています。共同提出した自民党、日本維新の会、国民民主党は、会期末の23日までの成立を目指しますが、採決の日程は決まっておらず、成立できるかは不透明です。",
+      "source_url": "https://news.jp/i/1507595813692981874",
+      "source_name": "NEWSjp",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1507599721137078862/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1507599721137078862/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+        ],
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "06",
+      "title": "ウクライナ、クリミア橋を攻撃",
+      "text": "次に、世界の話題です。ウクライナ軍参謀本部は20日、ロシアが一方的に併合したクリミア半島とロシア本土を結ぶ橋の鉄道部分を攻撃し、鉄道輸送が完全に停止したと発表しました。20回を超える命中があったとしています。ロシア側も交通の停止を認め、再開の時期は示されていません。道路部分も11月から閉鎖されており、クリミアへの補給路への影響が注目されます。",
+      "source_url": "https://bbc.github.io/world-service-rss/japanese.html",
+      "source_name": "BBC Japanese",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
+        ],
+        "width": 240,
+        "height": 135,
         "status": "rejected:size"
       }
     },
     {
       "id": "07",
-      "title": "日銀の新政策金利、今日から適用",
-      "text": "次に、経済の話題です。日本銀行が18日に決めた、政策金利を1.5パーセント程度へ引き上げる方針が、今日から適用されます。補完当座預金に付ける金利は1.5パーセント、基準貸付利率は1.75パーセントとなります。週末の市場は休場で、金曜日の日経平均は6万482円、ドル円は161円台後半で取引を終えていました。今日の東京市場で、利上げを受けた値動きが注目されます。",
-      "source_url": "https://hedge.guide/news/boj-20261218.html",
-      "source_name": "HEDGE GUIDE",
-      "image_url": "https://hedge.guide/wp-content/uploads/2026/12/boj-20261218.jpg",
+      "title": "フィリピン副大統領にソット氏指名",
+      "text": "フィリピンのマルコス大統領は21日、弾劾で罷免されたサラ・ドゥテルテ前副大統領の後任に、上院議員のヴィセンテ・ソット氏を指名しました。就任には上下両院の承認が必要で、承認されれば2028年6月までの残りの任期を務めます。ソット氏は2022年の副大統領選挙でドゥテルテ氏に敗れていました。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/21/1666777",
+      "source_name": "岩手日報",
+      "image_url": null,
       "image": {
-        "url": "https://hedge.guide/wp-content/uploads/2026/12/boj-20261218.jpg",
+        "url": null,
         "candidates": [
-          "https://hedge.guide/wp-content/uploads/2026/12/boj-20261218.jpg",
-          "https://hedge.guide/wp-content/uploads/2017/08/logo.png"
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1666777/main/photo/tm6b289e23_e9fced210.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": 1000,
-        "height": 667,
-        "status": "ok"
+        "width": 640,
+        "height": 360,
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "08",
-      "title": "Meta、ローカル向けAIモデル公開",
-      "text": "最後に、テクノロジーの話題です。メタは、約300億パラメーターのオープンウェイトAIモデル、ミューズ・グリマー1.5を公開しました。商用利用しやすいアパッチ2.0ライセンスで、32ギガバイトのメモリーを積んだマックや、単体のグラフィックスボードでオフライン動作するとされています。画像や動画の入力にも対応し、手元のパソコンで動かせるAIの選択肢が広がっています。",
-      "source_url": "https://tech-digest-psi.vercel.app/posts/2026-12-19-extra-helium-rattle-glimmer/meta-muse-glimmer-1-5/",
-      "source_name": "週刊テックダイジェスト",
-      "image_url": "https://tech-digest-psi.vercel.app/images/2026-12-19-extra-helium-rattle-glimmer/muse-glimmer-hero.jpg",
+      "title": "日経平均、3日続伸し6万1438円",
+      "text": "次に、経済の話題です。21日の東京株式市場で、日経平均株価は前週末より956円高い6万1438円で取引を終え、3営業日続けて上昇しました。終値で6万1000円台を回復するのは12営業日ぶりです。前週末のアメリカ市場でハイテク株が買われた流れを受け、東証プライムの値上がり銘柄は7割を超えました。",
+      "source_url": "https://news.jp/i/1507634695830586160",
+      "source_name": "NEWSjp",
+      "image_url": null,
       "image": {
-        "url": "https://tech-digest-psi.vercel.app/images/2026-12-19-extra-helium-rattle-glimmer/muse-glimmer-hero.jpg",
+        "url": null,
         "candidates": [
-          "https://tech-digest-psi.vercel.app/images/2026-12-19-extra-helium-rattle-glimmer/muse-glimmer-hero.jpg"
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1507638981685952537/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1507638981685952537/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+        ],
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "09",
+      "title": "米国株、取引途中で小幅高",
+      "text": "アメリカ市場は21日の取引途中で、主要指数がそろって小幅に上昇しています。現地時間の午後1時45分時点で、ダウ平均は0.35パーセント高、エスアンドピー500は0.53パーセント高、ナスダック総合指数は0.35パーセント高でした。クリスマスを控えた短い取引週で、先週の反発を引き継いでいます。終値ではありません。",
+      "source_url": "https://wiseview.ai/news/stock-market-today-2026-12-21",
+      "source_name": "WiseView",
+      "image_url": "https://wiseview.ai/news/stock-market-today-2026-12-21/card.png",
+      "image": {
+        "url": "https://wiseview.ai/news/stock-market-today-2026-12-21/card.png",
+        "candidates": [
+          "https://wiseview.ai/news/stock-market-today-2026-12-21/card.png",
+          "https://www.facebook.com/tr?id=2859009077793559&amp;ev=PageView&amp;noscript=1"
         ],
         "width": 1200,
         "height": 630,
@@ -162,9 +185,27 @@
       }
     },
     {
+      "id": "10",
+      "title": "SLIM、月のマントル由来の鉱物発見",
+      "text": "最後に、科学の話題です。宇宙航空研究開発機構、JAXAや岡山大学などの研究チームは21日、2024年に月面へ着陸した探査機スリムの観測で、月の地下深くにあるマントルに由来するとみられる鉱物、かんらん石を発見したと発表しました。月が冷え固まる途中で、地下の浅い部分と深い部分が入れ替わったとする仮説を裏付ける証拠だとしています。月の成り立ちの解明につながる成果です。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/21/1666906",
+      "source_name": "岩手日報",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1666906/main/photo/tm6b28f9f5_fdcb0eea0.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
+        ],
+        "width": 450,
+        "height": 300,
+        "status": "rejected:keyword"
+      }
+    },
+    {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。日銀の新しい政策金利が適用され、東京市場が週明けの取引を始めます。国会では、23日の会期末に向けた与野党の協議が続き、北海道・三陸沖の後発地震への注意も続いています。以上です。よい一日を。",
+      "text": "今日の注目予定です。国会では定数削減法案が参議院で審議入りし、陸上自衛隊員の死亡事件を巡って小泉防衛大臣への質疑も行われます。会期末は明日23日で、法案の採決日程を巡る与野党の攻防が続きます。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
