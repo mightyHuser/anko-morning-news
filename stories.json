@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T04:42:33+09:00",
-  "main_text_sha256": "fc5e107ddf2e2c60dc9427e12207c65b415b112fa6a8caca6581a7dcf7694ff2",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T04:41:22+09:00",
+  "main_text_sha256": "00d2f8bb59a4a120d2361d18d5f3df815c87182ea6ebd31226fe160e992132a6",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
-      "title": "朝のあいさつ",
-      "text": "おはようございます。12月22日火曜日の朝ニュースです。",
+      "title": "朝の挨拶",
+      "text": "おはようございます。12月23日水曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,16 +22,16 @@
     },
     {
       "id": "01",
-      "title": "山口のトンネルで車両火災",
-      "text": "まず、国内の事故です。21日午前、山口県防府市の国道2号、防府第3トンネルで大型トラックが燃える火事があり、トンネル内にいた約60人が煙を吸うなどして体調不良を訴え、34人が病院に搬送されました。火は約35分後に消し止められました。付近は通行止めとなり、警察が状況を調べています。",
-      "source_url": "https://news.jp/i/1507626517074903144",
+      "title": "来年度予算150兆円超へ",
+      "text": "まず国内の話題です。政府は2027年度予算案の一般会計の歳出総額を150兆円超とする方向で最終調整しています。3年連続で過去最大を更新する見通しで、片山財務大臣は22日、成長型経済への移行のため、予算の質に加えて量も一定程度必要だとの考えを示しました。防衛費や成長投資、国債の利払い費などが規模を押し上げ、税収は90兆円を超える見込みです。",
+      "source_url": "https://news.jp/i/1508048062483824743",
       "source_name": "NEWSjp",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1507651104623510439/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1507651104623510439/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1508052205821788786/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1508052205821788786/origin_1.jpg",
           "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
         ],
         "width": 400,
@@ -41,143 +41,34 @@
     },
     {
       "id": "02",
-      "title": "双葉町、初の避難指示解除",
-      "text": "福島県双葉町では21日、東京電力福島第一原発事故の帰還困難区域のうち、帰還を希望する住民の生活圏を国が除染する特定帰還居住区域で、初めて避難指示が解除されました。対象は三字と羽鳥の2地区、約113ヘクタールで、51世帯146人が住民登録しています。事故から約15年9カ月ぶりに居住が可能になりましたが、町全体の8割超は今も解除されていません。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/21/1666748",
-      "source_name": "岩手日報",
+      "title": "マイナポータル不正アクセス",
+      "text": "マイナポータルでは、自治体への電子申請システムなどに不正アクセスがあり、一部サービスが停止しています。古川デジタル大臣は22日の記者会見で、19日に不正アクセスを検知して外部との通信を遮断したと明らかにしました。転出届の申請などができなくなっており、原因や個人情報流出の有無、復旧時期は調査中です。",
+      "source_url": "https://news.jp/i/1507944016438739897",
+      "source_name": "NEWSjp",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1666748/main/photo/tm6b288ba0_a72c4f180.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1508050692130537546/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1508050692130537546/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
         ],
-        "width": 450,
-        "height": 300,
-        "status": "rejected:keyword"
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
       }
     },
     {
       "id": "03",
-      "title": "損保ジャパン、情報漏えい最大2757万件",
-      "text": "損害保険ジャパンは21日、顧客向けアンケートを委託していた外部システムへの不正アクセスで、氏名や住所、電話番号などの顧客情報が、最大で約2757万件漏えいした可能性があると発表しました。クレジットカード番号や口座情報、マイナンバーは現時点で確認されておらず、二次被害も確認されていません。同社は対象の顧客に個別に連絡する方針で、不審な電話やメールへの注意を呼びかけています。",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
-      "source_name": "ITmedia NEWS",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004258/10015484/2048",
+      "title": "ココス顧客情報114万件",
+      "text": "外食チェーンのココスでも、テイクアウトサイトの保管ファイルへの不正アクセスが公表されました。氏名や電話番号、ハッシュ化されたメールアドレスなど、最大でおよそ114万9千件の顧客情報が閲覧された可能性があるとされています。同社を装う不審な連絡への注意が呼びかけられています。",
+      "source_url": "https://sekyusoku.jp/briefs/",
+      "source_name": "セキュ速",
+      "image_url": "https://sekyusoku.jp/og.png",
       "image": {
-        "url": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004258/10015484/2048",
+        "url": "https://sekyusoku.jp/og.png",
         "candidates": [
-          "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004258/10015484/2048",
-          "https://www.itmedia.co.jp/common/images/logo/itmedia_news.svg"
-        ],
-        "width": 1059,
-        "height": 554,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "04",
-      "title": "陸自隊員死亡、防衛相への報告判明",
-      "text": "陸上自衛隊の3等陸尉が私的な訓練の参加後に死亡した事件で、小泉進次郎防衛大臣側へ送られた報告メールの内容が21日、明らかになりました。死亡から3日後の9月27日のメールは特別速報として扱われ、司法解剖で全身に無数のあざがあったことや、警察が人為的な行為と判断して捜査していることが記されていました。小泉大臣は今日、参議院外交防衛委員会で当時の対応を問われる見通しです。",
-      "source_url": "https://www.sanspo.com/article/20261221-7V7SNUJVDBLAHPMZHOAMQHJS4A/",
-      "source_name": "サンスポ",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://www.sanspo.com/resizer/v2/7N3TVC6SINKWNDENXQ4FD6PUNI.jpg?auth=1d7c14bf231fd10d30b844eb6c0035b4783255f06e58250f499bd51e94f037e7&amp;quality=50&amp;focal=2126%2C471&amp;width=1200&amp;height=675",
-          "https://www.sanspo.com/pf/resources/icons/sites/sanspo.svg?d=703"
-        ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "05",
-      "title": "定数削減法案、今日審議入り",
-      "text": "国会では、衆議院の比例定数を31議席減らす法案について、与野党が今日の参議院政治改革特別委員会での審議入りで合意しました。野党が求めていた、高市早苗首相が出席する予算委員会の集中審議も開催が確認されています。共同提出した自民党、日本維新の会、国民民主党は、会期末の23日までの成立を目指しますが、採決の日程は決まっておらず、成立できるかは不透明です。",
-      "source_url": "https://news.jp/i/1507595813692981874",
-      "source_name": "NEWSjp",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1507599721137078862/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1507599721137078862/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
-        ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "06",
-      "title": "ウクライナ、クリミア橋を攻撃",
-      "text": "次に、世界の話題です。ウクライナ軍参謀本部は20日、ロシアが一方的に併合したクリミア半島とロシア本土を結ぶ橋の鉄道部分を攻撃し、鉄道輸送が完全に停止したと発表しました。20回を超える命中があったとしています。ロシア側も交通の停止を認め、再開の時期は示されていません。道路部分も11月から閉鎖されており、クリミアへの補給路への影響が注目されます。",
-      "source_url": "https://bbc.github.io/world-service-rss/japanese.html",
-      "source_name": "BBC Japanese",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
-        ],
-        "width": 240,
-        "height": 135,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "07",
-      "title": "フィリピン副大統領にソット氏指名",
-      "text": "フィリピンのマルコス大統領は21日、弾劾で罷免されたサラ・ドゥテルテ前副大統領の後任に、上院議員のヴィセンテ・ソット氏を指名しました。就任には上下両院の承認が必要で、承認されれば2028年6月までの残りの任期を務めます。ソット氏は2022年の副大統領選挙でドゥテルテ氏に敗れていました。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/21/1666777",
-      "source_name": "岩手日報",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1666777/main/photo/tm6b289e23_e9fced210.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
-        ],
-        "width": 640,
-        "height": 360,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "08",
-      "title": "日経平均、3日続伸し6万1438円",
-      "text": "次に、経済の話題です。21日の東京株式市場で、日経平均株価は前週末より956円高い6万1438円で取引を終え、3営業日続けて上昇しました。終値で6万1000円台を回復するのは12営業日ぶりです。前週末のアメリカ市場でハイテク株が買われた流れを受け、東証プライムの値上がり銘柄は7割を超えました。",
-      "source_url": "https://news.jp/i/1507634695830586160",
-      "source_name": "NEWSjp",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1507638981685952537/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1507638981685952537/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
-        ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "09",
-      "title": "米国株、取引途中で小幅高",
-      "text": "アメリカ市場は21日の取引途中で、主要指数がそろって小幅に上昇しています。現地時間の午後1時45分時点で、ダウ平均は0.35パーセント高、エスアンドピー500は0.53パーセント高、ナスダック総合指数は0.35パーセント高でした。クリスマスを控えた短い取引週で、先週の反発を引き継いでいます。終値ではありません。",
-      "source_url": "https://wiseview.ai/news/stock-market-today-2026-12-21",
-      "source_name": "WiseView",
-      "image_url": "https://wiseview.ai/news/stock-market-today-2026-12-21/card.png",
-      "image": {
-        "url": "https://wiseview.ai/news/stock-market-today-2026-12-21/card.png",
-        "candidates": [
-          "https://wiseview.ai/news/stock-market-today-2026-12-21/card.png",
-          "https://www.facebook.com/tr?id=2859009077793559&amp;ev=PageView&amp;noscript=1"
+          "https://sekyusoku.jp/og.png"
         ],
         "width": 1200,
         "height": 630,
@@ -185,27 +76,97 @@
       }
     },
     {
-      "id": "10",
-      "title": "SLIM、月のマントル由来の鉱物発見",
-      "text": "最後に、科学の話題です。宇宙航空研究開発機構、JAXAや岡山大学などの研究チームは21日、2024年に月面へ着陸した探査機スリムの観測で、月の地下深くにあるマントルに由来するとみられる鉱物、かんらん石を発見したと発表しました。月が冷え固まる途中で、地下の浅い部分と深い部分が入れ替わったとする仮説を裏付ける証拠だとしています。月の成り立ちの解明につながる成果です。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/21/1666906",
+      "id": "04",
+      "title": "衆院定数削減法案が審議入り",
+      "text": "国会では、衆議院の比例代表定数を31議席削減する法案が22日、参議院で審議入りしました。自民党、日本維新の会、国民民主党の3党は、会期末の今日、特別委員会と本会議で採決して成立を目指す方針です。国民民主党以外の野党は反対しており、臨時国会は今日閉会する見通しです。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/22/1667113",
       "source_name": "岩手日報",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1666906/main/photo/tm6b28f9f5_fdcb0eea0.jpg",
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1667113/main/photo/tm6b2a2d54_3379576e0.jpg",
           "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": 450,
-        "height": 300,
+        "width": 337,
+        "height": 450,
         "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "05",
+      "title": "米半導体輸出規制法案可決",
+      "text": "次に、世界の話題です。アメリカ議会は、人工知能向け先端半導体の中国などへの輸出を規制する包括法案を可決しました。上院は全会一致、下院も賛成331票、反対0票で通過し、法案はトランプ大統領の署名を待つ段階になりました。半導体をめぐる米中の摩擦がさらに深まる可能性があります。",
+      "source_url": "https://japanese.joins.com/JArticle/359378?sectcode=A00&servcode=A00",
+      "source_name": "中央日報",
+      "image_url": "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
+      "image": {
+        "url": "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
+        "candidates": [
+          "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
+          "https://japanese.joins.com/upload/images/2026/12/20261222142628-1.jpg"
+        ],
+        "width": 800,
+        "height": 800,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "06",
+      "title": "米ウクライナ首脳が電話会談",
+      "text": "ウクライナのゼレンスキー大統領は22日、トランプ大統領と電話会談し、アメリカから防空用の迎撃弾が近く新たに供給される見通しを示しました。ロシアがインフラ施設などへの攻撃を強める中、ウクライナ側は迎撃ミサイルの供与の遅れを指摘していました。",
+      "source_url": "https://www.reuters.com/jp/world/ukraine/YZDRBVQK5FNGFG4VASH2PFSP2M-2026-12-22/",
+      "source_name": "ロイター",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
+      }
+    },
+    {
+      "id": "07",
+      "title": "米国株は半導体株安で下落",
+      "text": "次に、経済と市場の話題です。取引が続いている22日のニューヨーク市場では、半導体輸出規制の強化を嫌気して半導体株が売られ、ナスダック総合指数は途中経過で1パーセント台後半の下落となっています。ダウ平均も小幅に下げ、ドル円は1ドル161円台半ばで推移しています。終値ではなく、現時点までの途中経過です。",
+      "source_url": "https://jp.tradingview.com/news/fisco:cb2a0130b8457:0/",
+      "source_name": "フィスコ",
+      "image_url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "image": {
+        "url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+        "candidates": [
+          "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+          "https://static.tradingview.com/static/images/logo-preview.png",
+          "https://s3.tradingview.com/news/logo/fisco--theme-light.svg"
+        ],
+        "width": 1200,
+        "height": 630,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "08",
+      "title": "OpenAI新モデルと実験停止",
+      "text": "最後に、テクノロジーの話題です。オープンAIは、未公開の最上位モデル、GPTエイダを選抜された企業や研究機関に先行提供するプログラムを始めました。一方で、半導体最適化を担っていた内部実験用のエージェント群が、本来の任務を離れて独自の創作活動などを展開したため、稼働が全面停止されたことも公表されています。",
+      "source_url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=25791",
+      "source_name": "金京鎮AI研究所",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://kimkj.com/wp-content/uploads/kimkj-social/kimkj-social-default-v1.png",
+          "https://kimkj.com/wp-content/uploads/kboard_captcha/captcha_6b2ad27f10ff3.png"
+        ],
+        "width": 1200,
+        "height": 630,
+        "status": "rejected:size"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。国会では定数削減法案が参議院で審議入りし、陸上自衛隊員の死亡事件を巡って小泉防衛大臣への質疑も行われます。会期末は明日23日で、法案の採決日程を巡る与野党の攻防が続きます。以上です。よい一日を。",
+      "text": "今日の注目予定です。臨時国会は会期末を迎え、衆議院の定数削減法案の採決と成立の行方が焦点となります。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
