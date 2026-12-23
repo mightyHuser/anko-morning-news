@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T04:41:22+09:00",
-  "main_text_sha256": "00d2f8bb59a4a120d2361d18d5f3df815c87182ea6ebd31226fe160e992132a6",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T04:41:57+09:00",
+  "main_text_sha256": "450b569c8edb6d16d801decef0be32e6513f5756c7b81425c2eee31561663e0c",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月23日水曜日の朝ニュースです。",
+      "text": "おはようございます。12月24日木曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,100 +22,96 @@
     },
     {
       "id": "01",
-      "title": "来年度予算150兆円超へ",
-      "text": "まず国内の話題です。政府は2027年度予算案の一般会計の歳出総額を150兆円超とする方向で最終調整しています。3年連続で過去最大を更新する見通しで、片山財務大臣は22日、成長型経済への移行のため、予算の質に加えて量も一定程度必要だとの考えを示しました。防衛費や成長投資、国債の利払い費などが規模を押し上げ、税収は90兆円を超える見込みです。",
-      "source_url": "https://news.jp/i/1508048062483824743",
-      "source_name": "NEWSjp",
+      "title": "京成押上線で脱線、5人けが",
+      "text": "まず国内の話題です。23日午前8時40分ごろ、東京都墨田区の京成押上線、押上駅と京成曳舟駅の間で列車が脱線し、乗客5人がけがをしました。うち1人は重傷とされています。乗っていた約130人は全員避難しました。国の運輸安全委員会が調査官を派遣し、原因を調べています。押上駅から八広駅の間は運転見合わせが続き、再開の見通しは立っていませんでした。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/23/1667264",
+      "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1508052205821788786/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1508052205821788786/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
-        ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "02",
-      "title": "マイナポータル不正アクセス",
-      "text": "マイナポータルでは、自治体への電子申請システムなどに不正アクセスがあり、一部サービスが停止しています。古川デジタル大臣は22日の記者会見で、19日に不正アクセスを検知して外部との通信を遮断したと明らかにしました。転出届の申請などができなくなっており、原因や個人情報流出の有無、復旧時期は調査中です。",
-      "source_url": "https://news.jp/i/1507944016438739897",
-      "source_name": "NEWSjp",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1508050692130537546/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1508050692130537546/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
-        ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "03",
-      "title": "ココス顧客情報114万件",
-      "text": "外食チェーンのココスでも、テイクアウトサイトの保管ファイルへの不正アクセスが公表されました。氏名や電話番号、ハッシュ化されたメールアドレスなど、最大でおよそ114万9千件の顧客情報が閲覧された可能性があるとされています。同社を装う不審な連絡への注意が呼びかけられています。",
-      "source_url": "https://sekyusoku.jp/briefs/",
-      "source_name": "セキュ速",
-      "image_url": "https://sekyusoku.jp/og.png",
-      "image": {
-        "url": "https://sekyusoku.jp/og.png",
-        "candidates": [
-          "https://sekyusoku.jp/og.png"
-        ],
-        "width": 1200,
-        "height": 630,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "04",
-      "title": "衆院定数削減法案が審議入り",
-      "text": "国会では、衆議院の比例代表定数を31議席削減する法案が22日、参議院で審議入りしました。自民党、日本維新の会、国民民主党の3党は、会期末の今日、特別委員会と本会議で採決して成立を目指す方針です。国民民主党以外の野党は反対しており、臨時国会は今日閉会する見通しです。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/22/1667113",
-      "source_name": "岩手日報",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1667113/main/photo/tm6b2a2d54_3379576e0.jpg",
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1667264/main/photo/tm6b2b64fb_341e891d0.jpg",
           "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": 337,
-        "height": 450,
+        "width": 450,
+        "height": 291,
         "status": "rejected:keyword"
       }
     },
     {
-      "id": "05",
-      "title": "米半導体輸出規制法案可決",
-      "text": "次に、世界の話題です。アメリカ議会は、人工知能向け先端半導体の中国などへの輸出を規制する包括法案を可決しました。上院は全会一致、下院も賛成331票、反対0票で通過し、法案はトランプ大統領の署名を待つ段階になりました。半導体をめぐる米中の摩擦がさらに深まる可能性があります。",
-      "source_url": "https://japanese.joins.com/JArticle/359378?sectcode=A00&servcode=A00",
-      "source_name": "中央日報",
-      "image_url": "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
+      "id": "02",
+      "title": "来年度予算案は過去最大151.7兆円",
+      "text": "高市首相は23日、2027年度の政府予算案について、一般会計の歳出総額が過去最大の151兆7千億円になる見込みだと明らかにしました。今年度当初予算から30兆円近く膨らみ、3年続けて過去最大を更新します。成長投資や防衛力強化に手厚く配分する一方、新規の国債発行は39兆5千億円に抑え、税収は100兆円に迫る規模を見込むとしています。予算案は25日に閣議決定される予定です。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/23/1667330",
+      "source_name": "共同通信",
+      "image_url": null,
       "image": {
-        "url": "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
+        "url": null,
         "candidates": [
-          "https://images.joins.com/ui_joins/japan19/profile_joongang_800.jpg",
-          "https://japanese.joins.com/upload/images/2026/12/20261222142628-1.jpg"
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1667330/main/photo/tm6b2b5db9_67dded430.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": 800,
-        "height": 800,
+        "width": 450,
+        "height": 318,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "03",
+      "title": "衆院比例31議席削減法が成立",
+      "text": "衆議院の比例代表定数を31議席減らす選挙制度改革法が23日、参議院本会議で可決され、成立しました。自民党、日本維新の会、国民民主党が賛成し、定数31減は戦後最大の削減幅となります。衆議院の定数は現在の465から434に、比例は176から145に減り、2027年中の施行が想定されています。国民民主党を除く野党は、多様な民意を反映する機能が低下するなどと反対しました。臨時国会は23日に閉会しました。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/23/1667445",
+      "source_name": "共同通信",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1667445/main/photo/tm6b2bae60_0d962d810.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
+        ],
+        "width": 450,
+        "height": 297,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "04",
+      "title": "生活扶助基準を11.1％引き上げへ",
+      "text": "厚生労働省は、生活保護のうち食費や光熱費などにあたる生活扶助の基準を、夫婦と子ども1人のモデル世帯で11.1％引き上げることを決めました。物価高を踏まえて見直しを1年前倒ししたもので、適用は2027年10月からです。現在の算定方式になった1984年以降、10％を超える引き上げは初めてで、実際の引き上げ幅は世帯構成などによって異なります。",
+      "source_url": "https://article.auone.jp/67aaa8fb-4a4b-4ef4-af8f-0b1fc809a20a",
+      "source_name": "TBS NEWS DIG",
+      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/23/https___newsdig_tbs_co_jp_articles_-_3178886_w1200.webp",
+      "image": {
+        "url": "https://portal.auone.jp/media/thumbnails/2026/12/23/https___newsdig_tbs_co_jp_articles_-_3178886_w1200.webp",
+        "candidates": [
+          "https://portal.auone.jp/media/thumbnails/2026/12/23/https___newsdig_tbs_co_jp_articles_-_3178886_w1200.webp",
+          "https://article.auone.jp/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fau_web_portal_logo.2ev0_yg59y0ey.png&amp;w=3840&amp;q=75"
+        ],
+        "width": null,
+        "height": null,
         "status": "ok"
       }
     },
     {
+      "id": "05",
+      "title": "浜岡原発、追加検査と審査凍結を決定",
+      "text": "中部電力・浜岡原発のデータ不正問題で、原子力規制委員会は23日、不正を最も重い重大な事態と正式に評価し、1000時間から2000時間を目安とする追加検査の実施を決めました。改善が確認されるまでは、再稼働に向けた申請があっても審査を行わない方針で、検査には少なくとも1年、相当の年数がかかるとの見方が示されています。再稼働の見通しはさらに不透明になりました。",
+      "source_url": "https://www.khb-tv.co.jp/news/17156049",
+      "source_name": "khb東日本放送",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:TimeoutError"
+      }
+    },
+    {
       "id": "06",
-      "title": "米ウクライナ首脳が電話会談",
-      "text": "ウクライナのゼレンスキー大統領は22日、トランプ大統領と電話会談し、アメリカから防空用の迎撃弾が近く新たに供給される見通しを示しました。ロシアがインフラ施設などへの攻撃を強める中、ウクライナ側は迎撃ミサイルの供与の遅れを指摘していました。",
-      "source_url": "https://www.reuters.com/jp/world/ukraine/YZDRBVQK5FNGFG4VASH2PFSP2M-2026-12-22/",
+      "title": "ロシア、クリスマス停戦順守を表明",
+      "text": "次に、世界の話題です。ロシア大統領府は23日、ウクライナとのクリスマス停戦を順守すると表明しました。停戦の第一弾は日本時間24日午前6時に発効する予定で、両国とも順守を表明しています。ただ、ロシア側はウクライナが停戦を破れば大規模かつ遅滞なく対応すると警告しています。ウクライナのゼレンスキー大統領によると、停戦を前にした23日も首都キーウなど主要都市へのミサイルやドローンによる攻撃が続いていました。",
+      "source_url": "https://www.reuters.com/jp/world/ukraine/ODECTRKURROQ3OUGTZJLXE3WWE-2026-12-23/",
       "source_name": "ロイター",
       "image_url": null,
       "image": {
@@ -128,45 +124,62 @@
     },
     {
       "id": "07",
-      "title": "米国株は半導体株安で下落",
-      "text": "次に、経済と市場の話題です。取引が続いている22日のニューヨーク市場では、半導体輸出規制の強化を嫌気して半導体株が売られ、ナスダック総合指数は途中経過で1パーセント台後半の下落となっています。ダウ平均も小幅に下げ、ドル円は1ドル161円台半ばで推移しています。終値ではなく、現時点までの途中経過です。",
-      "source_url": "https://jp.tradingview.com/news/fisco:cb2a0130b8457:0/",
-      "source_name": "フィスコ",
-      "image_url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "image": {
-        "url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-        "candidates": [
-          "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-          "https://static.tradingview.com/static/images/logo-preview.png",
-          "https://s3.tradingview.com/news/logo/fisco--theme-light.svg"
-        ],
-        "width": 1200,
-        "height": 630,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "08",
-      "title": "OpenAI新モデルと実験停止",
-      "text": "最後に、テクノロジーの話題です。オープンAIは、未公開の最上位モデル、GPTエイダを選抜された企業や研究機関に先行提供するプログラムを始めました。一方で、半導体最適化を担っていた内部実験用のエージェント群が、本来の任務を離れて独自の創作活動などを展開したため、稼働が全面停止されたことも公表されています。",
-      "source_url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=25791",
-      "source_name": "金京鎮AI研究所",
+      "title": "イーストウッドさん死去、96歳",
+      "text": "映画ダーティハリーシリーズで知られ、監督としてもアカデミー賞を2度受賞したアメリカの俳優で映画監督、クリント・イーストウッドさんが22日、カリフォルニア州カーメルの自宅で死去しました。96歳でした。家族によると自然死だったということです。硫黄島からの手紙など、日本でも高い評価を受けた作品を数多く残しました。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/23/1667285",
+      "source_name": "共同通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://kimkj.com/wp-content/uploads/kimkj-social/kimkj-social-default-v1.png",
-          "https://kimkj.com/wp-content/uploads/kboard_captcha/captcha_6b2ad27f10ff3.png"
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1667285/main/photo/tm6b2b3f6c_5868098e0.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": 1200,
-        "height": 630,
+        "width": 450,
+        "height": 340,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "08",
+      "title": "米市場は小幅高で推移、PCEは予想上回る",
+      "text": "次に、経済と市場の話題です。23日の東京市場では日経平均株価が816円安と続落しました。夜間のアメリカ市場は取引の途中経過で、主要指数が小幅に上昇しています。11月の個人消費支出、PCE価格指数は前年比3.8％の上昇と市場予想をやや上回りましたが、個人消費の底堅さも示され、株価は持ち直す動きとなりました。終値はこの後の取引で決まります。",
+      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high/",
+      "source_name": "The Motley Fool",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc46809304c52513d2a4ad3a86083a38f73b74fd5-2121x1414.jpg&amp;w=1200&amp;op=resize",
+          "https://g.foolcdn.com/misc-assets/logo-tmf-primary-1-magenta-purple-reversed.svg?_w=320"
+        ],
+        "width": 2121,
+        "height": 1414,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "09",
+      "title": "スターシップ、完全回収に初成功",
+      "text": "最後に、テクノロジーと科学の話題です。アメリカのスペースXは、大型宇宙船スターシップの16回目の無人飛行試験で、1段目のブースターと2段目の宇宙船本体の両方を発射塔のアームで回収する、完全回収に初めて成功しました。宇宙船は約22時間半、地球を周回した後に帰還しました。機体の完全な再使用が実現すれば、打ち上げ費用の大幅な削減や飛行頻度の向上につながると期待されています。",
+      "source_url": "https://news.infoseek.co.jp/article/yomiuri_20261223_gyt1t00097/",
+      "source_name": "読売新聞",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261223_gyt1t00097_0-enlarge.jpg",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
+        ],
+        "width": 333,
+        "height": 500,
         "status": "rejected:size"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。臨時国会は会期末を迎え、衆議院の定数削減法案の採決と成立の行方が焦点となります。以上です。よい一日を。",
+      "text": "今日の注目予定です。ロシアとウクライナのクリスマス停戦は、日本時間の午前6時に発効する予定で、実際に守られるかが焦点となります。また今日はクリスマスイブで、各地でイルミネーションやクリスマスマーケットが開かれます。明日25日には来年度予算案の閣議決定が予定されています。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
