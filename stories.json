@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T04:41:29+09:00",
-  "main_text_sha256": "8ce33781a7593c096fa565e39f34f8ad8d1b1943665429b9a6ff76e8b913caf7",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T04:41:54+09:00",
+  "main_text_sha256": "748ef4859a6e85a760e6d1d08a3bd132bdfb5179e52c5659a6e022a1381aba20",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
-      "title": "朝の挨拶",
-      "text": "おはようございます。12月25日金曜日の朝ニュースです。",
+      "title": "12月26日の朝ニュース",
+      "text": "おはようございます。12月26日土曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,154 +22,168 @@
     },
     {
       "id": "01",
-      "title": "京成押上線、再開は25日か26日目指す",
-      "text": "まず国内の話題です。東京の京成押上線で23日に起きた脱線事故で、京成電鉄は24日、運転を見合わせている押上線について、25日か26日中の運転再開を目指すと発表しました。事故では乗客5人が重軽傷を負い、脱線した車両の搬出や破損した設備の復旧が続いています。再開すれば、都営浅草線や京急線への直通運転も同じ時期に再開する見通しで、具体的な時刻は見込みが立ち次第発表されます。",
-      "source_url": "https://www.khb-tv.co.jp/news/17162189",
-      "source_name": "khb東日本放送",
+      "title": "京成押上線、今日中の再開目指す",
+      "text": "まず交通の話題です。23日に脱線事故が起きた京成押上線は、25日も終日運休となりました。京成電鉄は、今日26日も始発からの運転再開は見込めないものの、今日中の再開を目指して車両の撤去や線路の整備を進めています。利用する方は、最新の運行情報を確認してください。",
+      "source_url": "https://news.infoseek.co.jp/article/ntv_2026122503333187/",
+      "source_name": "日テレNEWS NNN",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://news.tv-asahi.co.jp/articles_img/000557739_640.jpg",
-          "https://p.potaufeu.asahi.com/khb/img/common/logo.svg"
+          "https://media.image.infoseek.co.jp/isnews/photos/ntv/ntv_2026122503333187_0-enlarge.jpg",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
         ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
+        "width": 550,
+        "height": 309,
+        "status": "rejected:size"
       }
     },
     {
       "id": "02",
-      "title": "ホンダ、日産に資本提携含む関係強化打診",
-      "text": "自動車業界では、ホンダが日産自動車に資本提携を含めた関係強化を打診したことが24日、明らかになりました。両社は2025年2月に経営統合の交渉を打ち切っていましたが、再び本格的な協議に進む可能性があります。日産をめぐっては、トヨタ自動車とエンジン分野で提携交渉を始めたことも報じられており、業界再編の行方が注目されます。",
-      "source_url": "https://topics.smt.docomo.ne.jp/article/mainichi/business/mainichi-20261224k0000m020229000c",
-      "source_name": "毎日新聞",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261224k0000m020229000c.jpg",
+      "title": "後発地震注意の呼びかけ終了",
+      "text": "国内の話題です。18日に北海道東方沖で最大震度5強を観測した地震を受けて出されていた、北海道・三陸沖後発地震注意情報の特別な備えの呼びかけは、25日午後10時で終了しました。気象庁などは、大規模地震の可能性がなくなったわけではないとして、家具の固定や避難場所の確認など、日頃からの備えを続けるよう呼びかけています。",
+      "source_url": "https://news.infoseek.co.jp/article/yomiuri_20261225_gyt1t00377/",
+      "source_name": "読売新聞",
+      "image_url": null,
       "image": {
-        "url": "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261224k0000m020229000c.jpg",
+        "url": null,
         "candidates": [
-          "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261224k0000m020229000c.jpg",
-          "https://img.topics.smt.news.goo.ne.jp/-/20261218013440/img/dmenu_logo.png"
+          "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261225_gyt1t00377_0-enlarge.jpg",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
         ],
-        "width": 640,
-        "height": 480,
-        "status": "ok"
+        "width": 500,
+        "height": 375,
+        "status": "rejected:size"
       }
     },
     {
       "id": "03",
-      "title": "次期学習指導要領、情報教育を拡充",
-      "text": "教育では、中央教育審議会が24日、次期学習指導要領の改定案を文部科学大臣に答申しました。人工知能が広がる時代に対応するため、小学校の総合的な探究の時間に情報の領域を新設し、中学校には情報・技術科を設けるなど、情報教育を大幅に拡充します。全面実施は小学校が2030年度、中学校が2031年度からの想定です。",
-      "source_url": "https://news.jp/i/1508743251083854447",
-      "source_name": "共同通信",
-      "image_url": null,
+      "title": "来年度予算案を閣議決定",
+      "text": "政府は25日、来年度の予算案を閣議決定しました。一般会計の総額は約151兆6587億円で、過去最大です。成長投資や防衛力の強化に重点を置く一方、新規の国債発行額は約39兆5000億円に抑えるとしています。今後は国会で審議されます。",
+      "source_url": "https://yuzufuka.com/news/stream/2026/12/25/",
+      "source_name": "ゆずふかニュース",
+      "image_url": "https://yuzufuka.com/assets/news/yuzufuka-news-editorial-ogp-1200.jpg",
       "image": {
-        "url": null,
+        "url": "https://yuzufuka.com/assets/news/yuzufuka-news-editorial-ogp-1200.jpg",
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1508748413999825131/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1508748413999825131/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+          "https://yuzufuka.com/assets/news/yuzufuka-news-editorial-ogp-1200.jpg",
+          "https://yuzufuka.com/assets/news/yuzufuka-news-lockup-gold-384.png"
         ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
+        "width": 1200,
+        "height": 630,
+        "status": "ok"
       }
     },
     {
       "id": "04",
-      "title": "ロシアとウクライナ、クリスマス停戦入り",
-      "text": "次に、世界の話題です。ロシアとウクライナは日本時間24日午前6時1分から、クリスマスに合わせた48時間の一時停戦に入りました。アメリカの仲介で、年末年始と来年1月6日のロシア正教のクリスマスにも停戦が予定されています。停戦直前まで攻撃が続き多くの死傷者が出たため、合意が守られるかが焦点で、ウクライナのゼレンスキー大統領は停戦の延長も提案しています。",
-      "source_url": "https://www.sanspo.com/article/20261224-ZQHZ7WSOOFJWZLGG3SUQ65VO3Q/",
-      "source_name": "サンスポ",
-      "image_url": null,
+      "title": "マイナポータル関連で漏えいの可能性",
+      "text": "デジタル庁は25日、マイナポータルから利用する電子申請システムなどに不正アクセスがあり、約30万人分の個人情報が漏えいした可能性があると発表しました。氏名や住所のほか、マイナンバーが約9000人分、口座番号が約1万1000人分含まれるとしています。マイナポータル本体への不正アクセスはないとされ、復旧は来年1月のできるだけ早い時期を目指すとしています。なりすましメールなどへの注意も呼びかけられています。",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html",
+      "source_name": "ITmedia",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news090.jpg",
       "image": {
-        "url": null,
+        "url": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news090.jpg",
         "candidates": [
-          "https://www.sanspo.com/resizer/v2/AXGH4I5QTZNY3FAI3EYXWYNZBI.jpg?auth=726cff68d5412d3a1a7b4429cd3ae3159570b5b66a5165f511770ce10769b54d&amp;quality=50&amp;focal=2079%2C1224&amp;width=1200&amp;height=675",
-          "https://www.sanspo.com/pf/resources/icons/sites/sanspo.svg?d=703"
+          "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news090.jpg",
+          "https://image.itmedia.co.jp/images/logo/pcvheader_enterprise.png"
         ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
+        "width": 1200,
+        "height": 628,
+        "status": "ok"
       }
     },
     {
       "id": "05",
-      "title": "パキスタン葬儀で自爆テロ、27人死亡",
-      "text": "パキスタン北西部のカイバル・パクトゥンクワ州では24日、葬儀会場で自爆テロがあり、少なくとも27人が死亡し、50人を超える人が負傷したと報じられました。現場には多くの参列者が集まっていました。ザルダリ大統領は、葬儀や市民を標的にした行為を強く非難しています。",
-      "source_url": "https://news.infoseek.co.jp/article/jiji_2026122401128/",
-      "source_name": "時事通信",
-      "image_url": null,
+      "title": "ウクライナのクリスマス停戦",
+      "text": "次に、世界の話題です。ロシアとウクライナの間で始まった48時間のクリスマス停戦について、両国の大統領は24日、停戦はおおむね維持されているとの見方を示しました。ただし前線では散発的な違反が報告され、死傷者も出たとされています。ウクライナと支援各国は年末年始を通じた停戦の継続を求めていますが、ロシア側は延長に慎重な姿勢を示しています。",
+      "source_url": "https://d33fn5lypxzr2z.cloudfront.net/japanese/articles/cxlyyv7mly36o",
+      "source_name": "BBCニュース",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_japanese/1a54/live/71ae0bc0-fff8-11f1-8866-3fee12e551b1.jpg",
       "image": {
-        "url": null,
+        "url": "https://ichef.bbci.co.uk/news/1200/branded_japanese/1a54/live/71ae0bc0-fff8-11f1-8866-3fee12e551b1.jpg",
         "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/jiji/jiji_2026122401128_0-enlarge.jpg",
-          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
+          "https://ichef.bbci.co.uk/news/1200/branded_japanese/1a54/live/71ae0bc0-fff8-11f1-8866-3fee12e551b1.jpg",
+          "https://static.files.bbci.co.uk/ws/simorgh-assets/public/images/icons/ws-header-logo.svg"
         ],
-        "width": 450,
-        "height": 300,
-        "status": "rejected:size"
+        "width": 1024,
+        "height": 576,
+        "status": "ok"
       }
     },
     {
       "id": "06",
-      "title": "米中、貿易休戦を2027年7月まで延長",
-      "text": "アメリカと中国は、来年1月10日に期限を迎える貿易休戦を6か月延長し、2027年7月10日までとすることで合意したと発表しました。高い関税や輸出規制の一部を止める措置が続き、経済への不必要な混乱を避ける狙いがあります。一方で、半導体の輸出規制をめぐる動きも残っており、対立の火種が消えたわけではありません。",
-      "source_url": "https://www.dlri.co.jp/report/macro/684841.html",
-      "source_name": "第一ライフ資産運用経済研究所",
+      "title": "米、半導体輸出規制法案に署名へ",
+      "text": "アメリカのトランプ大統領は24日、中国などへの先端AI半導体の輸出規制を強める法案に署名する意向を示しました。拒否権は行使しない考えです。中国外務省は、法案が実施されれば対抗措置を取ると警告しています。一方で米中は、貿易休戦を来年7月10日まで延ばすことで合意したと発表しています。",
+      "source_url": "https://forbesjapan.com/articles/detail/110118?n=5&e=108311",
+      "source_name": "Forbes JAPAN",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://www.dlri.co.jp/images/icon/ogp_logo5.png",
-          "https://www.dlri.co.jp/images/icon/top-logo-2026.png"
+          "https://static.forbesjapan.com/asset/frontend/img/logo_menu_30.png?w=39"
         ],
-        "width": 1200,
-        "height": 630,
+        "width": 43,
+        "height": 44,
         "status": "rejected:keyword"
       }
     },
     {
       "id": "07",
-      "title": "ニューヨーク株続伸、ダウ432ドル高",
-      "text": "次に、経済と市場の話題です。24日のニューヨーク株式市場は、クリスマス前日で短縮取引となるなか続伸しました。ダウ工業株30種平均は前日比432ドル69セント高の5万539ドル15セント、ハイテク株主体のナスダック総合指数は158ポイント高の2万5187ポイントで取引を終えました。米中の貿易摩擦が和らぐとの期待から、幅広い銘柄に買いが入りました。25日はクリスマスのためアメリカ市場は休場です。",
-      "source_url": "https://news.jp/i/1508906705137156972",
-      "source_name": "共同通信",
+      "title": "東京株は反落、米市場は休場",
+      "text": "次に、経済と市場の話題です。25日の東京株式市場で日経平均株価は、前日より370円35銭安い6万245円4銭で取引を終えました。アメリカの半導体輸出規制への警戒感から、AIや半導体関連株が売られました。アメリカ市場はクリスマスのため休場で、前日の短縮取引ではダウ平均が432ドルあまり上昇していました。ドル円相場は1ドル161円台後半で推移しています。",
+      "source_url": "https://news.infoseek.co.jp/article/25reutersJAPAN_KBN3XU0AG/",
+      "source_name": "ロイター",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_limit,w_200,h_200,f_auto,q_auto:eco/ch/units/39166665832988672/profile_7.png",
-          "https://img.jp.ekkowassets.com/c_limit,w_300,h_300,f_auto,q_auto:eco/ch/units/39166665832988672/profile_7.png",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+          "https://media.image.infoseek.co.jp/isnews/photos/reuters/25reutersJAPAN_KBN3XU0AG_0-enlarge.JPG",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
         ],
-        "width": 200,
-        "height": 200,
+        "width": 450,
+        "height": 315,
         "status": "rejected:size"
       }
     },
     {
       "id": "08",
-      "title": "じゃんぱら、約78万件の個人情報漏えい",
-      "text": "次に、テクノロジーの話題です。中古パソコンやスマートフォンの売買を手掛けるじゃんぱらは、業務委託先の開発環境を経由した不正アクセスで、会員情報など計約78万件の個人情報が漏えいしたと発表しました。氏名や住所、メールアドレスのほか、一部には銀行口座番号も含まれます。同社は全会員の従来のパスワードを無効化し、正規サイトでの変更を呼びかけています。同じパスワードを他で使っている場合は、そちらの変更も検討が必要です。",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
-      "source_name": "ITmedia NEWS",
-      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/24/2000004373/10015872/2048",
+      "title": "サカナAIに最大220億円支援",
+      "text": "次に、テクノロジーの話題です。経済産業省は25日、AI開発の新興企業サカナAIに対し、研究開発費として最大220億円を支援すると発表しました。ロボットなどを動かすフィジカルAIを見据え、言語モデルと世界モデルを開発する取り組みで、成果は国産AI開発企業ノエトラにも提供されます。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/25/1667885",
+      "source_name": "共同通信",
+      "image_url": null,
       "image": {
-        "url": "https://www.itmedia.co.jp/news/article/ogp/2612/24/2000004373/10015872/2048",
+        "url": null,
         "candidates": [
-          "https://www.itmedia.co.jp/news/article/ogp/2612/24/2000004373/10015872/2048",
-          "https://www.itmedia.co.jp/common/images/logo/itmedia_news.svg"
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1667885/main/photo/tm6b2de8fe_f6dc71220.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
         ],
-        "width": 1230,
-        "height": 643,
+        "width": 640,
+        "height": 360,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "09",
+      "title": "国立情報学研究所とサカナAIが協定",
+      "text": "また、国立情報学研究所とサカナAIは25日、AIシステム開発に向けた協定を結びました。国産の大規模言語モデルを、複数のモデルを協調させるサカナAIのシステムに組み込み、性能と信頼性を保ちながら利用コストを抑える狙いです。",
+      "source_url": "https://labmemo.com/ai-news-roundup-2026-12-25/",
+      "source_name": "LabMemo",
+      "image_url": "https://labmemo.com/wp-content/uploads/2026/12/ai-news-roundup-2026-12-25-eyecatch.png",
+      "image": {
+        "url": "https://labmemo.com/wp-content/uploads/2026/12/ai-news-roundup-2026-12-25-eyecatch.png",
+        "candidates": [
+          "https://labmemo.com/wp-content/uploads/2026/12/ai-news-roundup-2026-12-25-eyecatch.png"
+        ],
+        "width": 1200,
+        "height": 630,
         "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。今日はクリスマスで、各地のイルミネーションやクリスマスマーケットの多くが最終日を迎えます。京成押上線の運転再開に向けた発表があるかも注目されます。以上です。よい一日を。",
+      "text": "今日の注目予定です。幕張メッセでは音楽フェスティバル、カウントダウン・ジャパンが今日から始まります。また、京成押上線は今日中の運転再開を目指しており、再開時刻の発表が注目されます。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
