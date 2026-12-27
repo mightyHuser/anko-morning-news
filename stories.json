@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T04:41:51+09:00",
-  "main_text_sha256": "00460de6352852efb0cf2289f2ac7e2e6704fe90dd6fde72bf271c49bd69c289",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T04:41:32+09:00",
+  "main_text_sha256": "ba9bca9034b3472d09a405776f0499b5221c5c5787dc86b4ad3a95ef4010dfb2",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月27日日曜日の朝ニュースです。",
+      "text": "おはようございます。12月28日月曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,10 +22,10 @@
     },
     {
       "id": "01",
-      "title": "いわき住宅火災で2人死亡",
-      "text": "まず国内の話題です。26日夜遅く、福島県いわき市で住宅1棟が全焼する火事があり、焼け跡から2人が遺体で見つかりました。この家に住む70代の兄弟と連絡が取れておらず、警察が身元の確認を進めています。",
-      "source_url": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
-      "source_name": "NHK",
+      "title": "北海道岩内町で6棟火災",
+      "text": "まず国内の話題です。北海道岩内町で27日未明、新聞販売店兼住宅を含む6棟が焼ける火災があり、焼け跡から4人の遺体が見つかりました。火元とみられる住宅には6人が暮らし、50代の男性1人が病院に運ばれましたが、残る5人と連絡が取れていません。火は通報からおよそ20時間後の27日夜に鎮火し、警察と消防が身元の確認と出火原因の調査を進めています。",
+      "source_url": "https://www.asahi.com/articles/ASVDW0J2FVDWUTIL001M.html?iref=ogimage_rek",
+      "source_name": "朝日新聞",
       "image_url": null,
       "image": {
         "url": null,
@@ -37,10 +37,10 @@
     },
     {
       "id": "02",
-      "title": "京成押上線が全線再開",
-      "text": "東京の京成押上線は、23日に起きた脱線事故で運転を見合わせていましたが、26日午後3時すぎ、青砥駅から押上駅までの全線で運転を再開しました。事故では乗客5人がけがをしました。脱線したとみられる場所の線路は東京都が管理し、来月交換する予定だったことも分かっています。事故の原因は運輸安全委員会などが調べています。",
-      "source_url": "https://news.tv-asahi.co.jp/news_society/articles/900207277.html",
-      "source_name": "テレビ朝日",
+      "title": "宮崎県知事に東国原氏",
+      "text": "宮崎県知事選挙は27日に投開票され、元職の東国原英夫氏が、5選を目指した現職の河野俊嗣氏らを破って2回目の当選を決めました。2011年の退任から16年ぶりの返り咲きで、投票率は60.52パーセントと前回を上回りました。任期は来年1月21日からです。",
+      "source_url": "https://www.asahi.com/articles/ASVDW0V4BVDWTIPE006M.html?iref=ogimage_rek",
+      "source_name": "朝日新聞",
       "image_url": null,
       "image": {
         "url": null,
@@ -52,34 +52,33 @@
     },
     {
       "id": "03",
-      "title": "2027年度予算案151兆円超",
-      "text": "政府が25日に閣議決定した2027年度予算案は、一般会計の総額が151兆円を超え、過去最大となりました。防衛費はおよそ13兆4000億円で、初めて10兆円を超えました。無人機や長射程ミサイルの強化に充てるほか、成長投資の特別枠として13兆1000億円規模も計上されています。予算案は年明けの通常国会で審議されます。",
-      "source_url": "https://www.nikkei.com/article/DGXZQOUA221X80S6A221C2000000/",
-      "source_name": "日本経済新聞",
-      "image_url": null,
+      "title": "個人情報漏えい6億件超",
+      "text": "今年、企業などから漏えいした可能性がある個人情報は延べ6億3792万件に上り、昨年のおよそ19倍で過去最多となったことが、サイバーセキュリティー会社マクニカの調査で分かりました。1月から12月14日までに公表された不正アクセス事案は642件で、人工知能を悪用したとみられる攻撃も相次いだとされています。",
+      "source_url": "https://www.tokyo-np.co.jp/article/537811",
+      "source_name": "東京新聞",
+      "image_url": "https://static.tokyo-np.co.jp/image/article/size1/2/b/f/f/2bff594d4ed90b7f116539219e372ed6_1.jpg",
       "image": {
-        "url": null,
+        "url": "https://static.tokyo-np.co.jp/image/article/size1/2/b/f/f/2bff594d4ed90b7f116539219e372ed6_1.jpg",
         "candidates": [
-          "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4088901025122026000000-1.jpg?auto=compress&amp;bg=FFFF&amp;crop=focalpoint&amp;fit=crop&amp;fm=jpg&amp;fp-x=0.75&amp;fp-y=0.45&amp;h=630&amp;w=1200&amp;s=5fbedae85f8256a4ac2c5339bffe9d85",
-          "https://www.nikkei.com/.resources/k-components/icon/search-sparkle.rev-a698129.svg"
+          "https://static.tokyo-np.co.jp/image/article/size1/2/b/f/f/2bff594d4ed90b7f116539219e372ed6_1.jpg"
         ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
+        "width": 1016,
+        "height": 1016,
+        "status": "ok"
       }
     },
     {
       "id": "04",
-      "title": "年末の帰省ラッシュ本格化",
-      "text": "年末年始の帰省や旅行のラッシュが26日から本格的に始まり、各地の主要駅や空港は混雑しました。JR各社によりますと、新幹線と在来線の指定席予約のピークは下りが29日、上りが来月3日です。成田空港では26日に約5万7000人が出国する予定で、出国のピークを迎えました。",
-      "source_url": "https://www.sankei.com/article/20261226-U7EUQYFWMZLVNKLYLWTURM3GNA/",
-      "source_name": "産経ニュース",
+      "title": "フィギュア世界選手権代表",
+      "text": "フィギュアスケートの全日本選手権は27日に閉幕し、男子は三浦佳生選手、女子は前日に中井亜美選手がそれぞれ初優勝しました。来年3月にフィンランドで開かれる世界選手権の日本代表には、男子の三浦選手、中田璃士選手、佐藤駿選手、女子の中井選手、島田麻央選手、住吉りをん選手らが選ばれました。",
+      "source_url": "https://www.sanspo.com/article/20261227-36S7FOBEYBDFRKB26JNBTZMWGM/",
+      "source_name": "サンスポ",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://www.sankei.com/resizer/v2/IBU3MYDJPNIYPFHNUN4G7VTFF4.jpg?auth=d4a329bbb470d095b8ff82970fcaa47e14cac86a84a68fff2016e9e2ef611d74&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
-          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1222"
+          "https://www.sanspo.com/resizer/v2/4A43M6AJYNO2XJRH4J4O6AKA6U.jpg?auth=7c0ce95144d81be2e06e23d27ed72af96b7787c3eac7701172fddfb223b25794&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
+          "https://www.sanspo.com/pf/resources/icons/sites/sanspo.svg?d=703"
         ],
         "width": null,
         "height": null,
@@ -88,55 +87,101 @@
     },
     {
       "id": "05",
-      "title": "キーウに再びミサイル攻撃",
-      "text": "次に、世界の話題です。クリスマスにあわせたロシアとウクライナの一時的な停戦が日本時間の26日朝に終了し、その約1時間後、ウクライナの首都キーウが弾道ミサイルの攻撃を受け、1人が死亡しました。停戦は延長されず、激しい戦闘の再開が懸念されています。",
-      "source_url": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
-      "source_name": "NHK",
+      "title": "有馬記念クロワデュノール優勝",
+      "text": "競馬の有馬記念では1番人気のクロワデュノールが優勝し、ジーワン5勝目を挙げました。騎乗したクリスチャン・デムーロ騎手は、このレースで2年連続の優勝となりました。",
+      "source_url": "https://www.sankei.com/article/20261227-QEZTCVL44FJ2HGB3USJGHSMYMM/",
+      "source_name": "産経新聞",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [],
+        "candidates": [
+          "https://www.sankei.com/resizer/v2/SA6YN6FGXRI5HKAHDCA2QP426Q.jpg?auth=dfb9c8894db500aec72222709b319bd4ef67abe9176089f81595685e252e7f4d&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
+          "https://www.sankei.com/resizer/v2/MWCQLRFH7ZLH7PBXACO4ZDMIMI.jpg?auth=de7306bd7e44fe13c64083e2d1a6accd93255b173480b714e44a4c755db47691&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
+          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1222"
+        ],
         "width": null,
         "height": null,
-        "status": "error:page:HTTPError"
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "06",
-      "title": "ロシア、日本企業幹部を入国禁止",
-      "text": "ロシアは、ウクライナ支援などに取り組む日本企業の幹部16人について、ロシアへの入国を無期限で禁止しました。日本政府がロシアに科した制裁への対抗措置だとしています。対象には、ウクライナに迎撃用の無人機を供給する企業の代表なども含まれています。",
-      "source_url": "https://news.web.nhk/newsweb/na/nd-20261225de97272",
-      "source_name": "NHK",
-      "image_url": null,
+      "title": "ウクライナ攻撃再開",
+      "text": "次に、世界の話題です。ロシアはクリスマスに合わせた48時間の停戦が終わった直後、ウクライナの首都キーウなどをミサイルと無人機で攻撃しました。キーウでは1人が死亡、13人が負傷し、発電や給水、暖房の設備にも被害が出ました。ゼレンスキー大統領は、北朝鮮製の弾道ミサイルが使われたとして、ロシアが年末にさらなる大規模攻撃を準備していると警告しています。",
+      "source_url": "https://www.newsweekjapan.jp/articles/-/344535",
+      "source_name": "ニューズウィーク日本版",
+      "image_url": "https://newsweekjapan.ismcdn.jp/mwimgs/2/b/1200x/img_2b43fd5a03ff6d9f43757ce86929891652616.jpg",
       "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
+        "url": "https://newsweekjapan.ismcdn.jp/mwimgs/2/b/1200x/img_2b43fd5a03ff6d9f43757ce86929891652616.jpg",
+        "candidates": [
+          "https://newsweekjapan.ismcdn.jp/mwimgs/2/b/1200x/img_2b43fd5a03ff6d9f43757ce86929891652616.jpg",
+          "https://newsweekjapan.ismcdn.jp/common/images/newsweek/logo.svg"
+        ],
+        "width": 1200,
+        "height": 848,
+        "status": "ok"
       }
     },
     {
       "id": "07",
-      "title": "米、半導体輸出規制を強化へ",
-      "text": "アメリカのトランプ大統領は、中国などへの先端半導体や製造装置の輸出規制を強化する法案に署名する考えを示しました。法案は最も先端的なチップの輸出を禁じ、第三国経由の不正な転用を防ぐため、輸出したチップの位置を追跡する仕組みも導入します。同盟国にも規制強化を求める内容で、日本企業への影響も注目されます。",
-      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261225de97847/",
-      "source_name": "NHK WORLD-JAPAN",
+      "title": "イスラエル、ヒズボラ幹部殺害",
+      "text": "イスラエル軍はレバノンの首都ベイルート近郊を空爆し、親イラン組織ヒズボラの軍事部門トップを殺害したと発表しました。ヒズボラも27日に死亡を確認し、レバノンのアウン大統領は主権への侵害だと批判しました。イスラエルの新政権発足後、ベイルート近郊への攻撃は初めてで、報復による戦闘再燃が懸念されています。",
+      "source_url": "https://www.sankei.com/article/20261227-LAGNP3PH7BJATKZNP7EHQMDU3A/",
+      "source_name": "産経新聞",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [],
+        "candidates": [
+          "https://www.sankei.com/resizer/v2/KY3WWNGVURN53JMYCSEAHASJQU.jpg?auth=1b24c8aa9ea6df92492f3b9fc71676fe55da0dc07d16e8f8f06d9ddb58e7cf7c&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
+          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1222"
+        ],
         "width": null,
         "height": null,
-        "status": "error:page:HTTPError"
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "08",
-      "title": "米国株は週末で休場",
-      "text": "次に、経済と市場の話題です。アメリカの株式市場は週末で休場しています。直近の取引となった24日の短縮取引では、ダウ平均株価が432ドルあまり上昇して5万539ドルとなり、過去最高値を更新しました。SアンドP500とナスダック総合指数も上昇し、クリスマスを挟む週をそろって値上がりして終えています。",
-      "source_url": "https://signals.themenonlab.com/blog/weekend-watch-2026-12-26/",
-      "source_name": "Ray's Finance Intel",
+      "title": "コンゴでエボラ死者7千人超",
+      "text": "アフリカのコンゴ民主共和国ではエボラ出血熱の流行が収まらず、感染者は1万3946人、死者は7021人に達しました。今回のウイルスには承認されたワクチンや治療薬がなく、東部の武力紛争で医療活動も滞っています。世界保健機関が5月に緊急事態を宣言してから7か月が過ぎましたが、収束の見通しは立っていません。",
+      "source_url": "https://www.sankei.com/article/20261227-KXG3ZC27RBIFFKYTZFJEYRQSQY/",
+      "source_name": "産経新聞",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://www.sankei.com/resizer/v2/KAP7NZWPEBMAVJUSEUVH5N5E2U.jpg?auth=a08a0899657acbadde0466f9472d50a3b40f14625092066c255b753fcf5f4d43&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
+          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1222"
+        ],
+        "width": null,
+        "height": null,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "09",
+      "title": "セルビア大統領選挙",
+      "text": "セルビアでは27日、大統領選挙の投票が行われました。学生主導の勢力が推す化学教授のラドミル・サイチッチ氏が有力とみられていますが、この時点では最終結果は確定していません。選挙は今月、20人が死亡した軍需工場の爆発の影響で、各候補が選挙運動を休止する中で実施されました。",
+      "source_url": "https://www.channelnewsasia.com/world/serbia-vote-president-factory-blast-deadly-6738146",
+      "source_name": "CNA",
+      "image_url": "https://dam.mediacorp.sg/image/upload/s--FlEAdQvh--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Serbia_Election_47288.jpg?itok=0WvVZODW",
+      "image": {
+        "url": "https://dam.mediacorp.sg/image/upload/s--FlEAdQvh--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Serbia_Election_47288.jpg?itok=0WvVZODW",
+        "candidates": [
+          "https://dam.mediacorp.sg/image/upload/s--FlEAdQvh--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Serbia_Election_47288.jpg?itok=0WvVZODW",
+          "https://www.channelnewsasia.com/sites/default/themes/mc_cna_theme/images/logo.svg?v=2"
+        ],
+        "width": 1200,
+        "height": 676,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "10",
+      "title": "週明けの市場動向",
+      "text": "次に、経済と市場の話題です。東京市場と米国市場は週末で休場でした。日経平均株価は25日に370円安の6万245円で終え、米国では24日の短縮取引で主要指数がそろって上昇しました。外国為替市場では円相場が1ドル161円台後半の水準で週末を迎えています。今日から両市場とも取引が再開され、半導体関連株の動きや円相場が焦点となります。",
+      "source_url": null,
+      "source_name": "",
       "image_url": null,
       "image": {
         "url": null,
@@ -147,16 +192,17 @@
       }
     },
     {
-      "id": "09",
-      "title": "大規模AIモデルを公開",
-      "text": "次に、テクノロジーの話題です。中国のアントグループ系の開発チームが、テキストや画像、動画を扱える大規模なAIモデル、リン3.3フラッシュの重みを公開しました。全体のパラメーターは5600億で、利用条件は比較的自由度の高いMITライセンスです。日本では、SBインテュイションズが日本固有の知識を問うAIの評価用ベンチマークの拡張版を紹介しました。",
-      "source_url": "https://labmemo.com/ai-news-roundup-2026-12-26/",
-      "source_name": "LabMemo",
-      "image_url": "https://labmemo.com/wp-content/uploads/2026/12/ai-news-roundup-2026-12-26-eyecatch.png",
+      "id": "11",
+      "title": "ベネッセ全デジタル停止",
+      "text": "次に、テクノロジーの話題です。ベネッセコーポレーションは、一部の会員サイトで不正アクセスを検知したとして、進研ゼミなど個人向けと学校向けの全デジタルサービスを止めています。学校向けは来年1月5日ごろまでの停止が予定され、個人向けの再開時期は未定です。個人情報が漏えいしたかどうかは、まだ公表されていません。",
+      "source_url": "https://www.tech-ledger.net/articles/benesse-unauthorized-access-all-digital-services-stopped/",
+      "source_name": "TECH/LEDGER",
+      "image_url": "https://www.tech-ledger.net/images/articles/benesse-unauthorized-access-all-digital-services-stopped-og.jpg",
       "image": {
-        "url": "https://labmemo.com/wp-content/uploads/2026/12/ai-news-roundup-2026-12-26-eyecatch.png",
+        "url": "https://www.tech-ledger.net/images/articles/benesse-unauthorized-access-all-digital-services-stopped-og.jpg",
         "candidates": [
-          "https://labmemo.com/wp-content/uploads/2026/12/ai-news-roundup-2026-12-26-eyecatch.png"
+          "https://www.tech-ledger.net/images/articles/benesse-unauthorized-access-all-digital-services-stopped-og.jpg",
+          "https://www.tech-ledger.net/images/articles/benesse-unauthorized-access-all-digital-services-stopped-1600.webp"
         ],
         "width": 1200,
         "height": 630,
@@ -166,7 +212,7 @@
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。サッカー天皇杯の準決勝2試合が行われ、柏レイソルとガンバ大阪、鹿島アントラーズと横浜FCが対戦します。フィギュアスケートの全日本選手権も最終日を迎えます。以上です。よい一日を。",
+      "text": "今日の注目予定です。日本銀行は午前8時50分に、今月の金融政策決定会合での主な意見を公表します。東京市場は年内最後の週に入り、30日に大納会を迎えます。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
