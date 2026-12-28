@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T04:41:32+09:00",
-  "main_text_sha256": "ba9bca9034b3472d09a405776f0499b5221c5c5787dc86b4ad3a95ef4010dfb2",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T04:42:02+09:00",
+  "main_text_sha256": "6c7b745283a4c403096a8061ea3fd61d8f9a3469f9793124185e6987531cb09c",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月28日月曜日の朝ニュースです。",
+      "text": "おはようございます。12月29日火曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,25 +22,83 @@
     },
     {
       "id": "01",
-      "title": "北海道岩内町で6棟火災",
-      "text": "まず国内の話題です。北海道岩内町で27日未明、新聞販売店兼住宅を含む6棟が焼ける火災があり、焼け跡から4人の遺体が見つかりました。火元とみられる住宅には6人が暮らし、50代の男性1人が病院に運ばれましたが、残る5人と連絡が取れていません。火は通報からおよそ20時間後の27日夜に鎮火し、警察と消防が身元の確認と出火原因の調査を進めています。",
-      "source_url": "https://www.asahi.com/articles/ASVDW0J2FVDWUTIL001M.html?iref=ogimage_rek",
+      "title": "関文科相が辞任、後任は高階氏",
+      "text": "まず国内の話題です。関芳弘文部科学相は28日、政治資金パーティーをめぐる問題を受けて高市早苗首相に辞表を提出し、受理されました。高市首相は任命責任を重く受け止めると述べ、後任に高階恵美子元厚生労働副大臣を起用しました。年明けの通常国会への影響を避けるため、国会閉会のタイミングでの辞任となりました。",
+      "source_url": "https://topics.smt.docomo.ne.jp/article/asahi/nation/ASVDX05QVVDXUTFK002M",
       "source_name": "朝日新聞",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
+        "candidates": [
+          "https://img.topics.smt.news.goo.ne.jp/picture/asahi/m_ASVDX05QVVDXUTFK002M.jpg",
+          "https://img.topics.smt.news.goo.ne.jp/-/20261218013440/img/dmenu_logo.png"
+        ],
+        "width": 300,
+        "height": 200,
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "02",
-      "title": "宮崎県知事に東国原氏",
-      "text": "宮崎県知事選挙は27日に投開票され、元職の東国原英夫氏が、5選を目指した現職の河野俊嗣氏らを破って2回目の当選を決めました。2011年の退任から16年ぶりの返り咲きで、投票率は60.52パーセントと前回を上回りました。任期は来年1月21日からです。",
-      "source_url": "https://www.asahi.com/articles/ASVDW0V4BVDWTIPE006M.html?iref=ogimage_rek",
-      "source_name": "朝日新聞",
+      "title": "植松死刑囚ら2人の死刑執行",
+      "text": "法務省は28日、相模原市の障害者施設、津久井やまゆり園で2016年に入所者19人を殺害した植松聖死刑囚と、仮釈放中に広島県福山市で女性を殺害した西山省三死刑囚の死刑を執行しました。植松死刑囚は3回目の再審請求中でしたが、山下貴司法相は慎重な検討のうえで執行を命じたと説明しました。",
+      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/28/1668328",
+      "source_name": "共同通信",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1668328/main/photo/tm6b31d8db_57013ee70.jpg",
+          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
+        ],
+        "width": 318,
+        "height": 450,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "03",
+      "title": "米軍がキューバを精密攻撃",
+      "text": "次に、世界の話題です。トランプ米大統領は28日、米軍がキューバの首都ハバナ港の軍事施設と海軍の造船所に精密攻撃を実施し、破壊したと発表しました。攻撃用無人機やミサイルの開発計画を排除する目的で、作戦は完全に成功したと主張しています。キューバのロドリゲス外相は米国と断交すると表明し、緊張が高まっています。",
+      "source_url": "https://news.jp/i/1510182612020314243",
+      "source_name": "共同通信",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1510290952100971213/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1510290952100971213/origin_1.jpg",
+          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
+        ],
+        "width": 400,
+        "height": 210,
+        "status": "rejected:size"
+      }
+    },
+    {
+      "id": "04",
+      "title": "キーウに無人機攻撃、警戒続く",
+      "text": "ウクライナでは、クリスマス停戦の終了後、ロシアの攻撃が再開しています。28日夜には首都キーウに無人機が飛来し、建物や道路で火災が発生しましたが、死傷者は報告されていません。ゼレンスキー大統領は、年末年始の次の停戦を前に大規模攻撃が行われる可能性があると警告しています。",
+      "source_url": "https://csseurasia.com/research/2455",
+      "source_name": "CSS Eurasia",
+      "image_url": "https://csseurasia.com/data/img/2455-b0758ba9-1200.webp",
+      "image": {
+        "url": "https://csseurasia.com/data/img/2455-b0758ba9-1200.webp",
+        "candidates": [
+          "https://csseurasia.com/data/img/2455-b0758ba9-1200.webp",
+          "https://csseurasia.com/research/assets/img/logo.webp"
+        ],
+        "width": null,
+        "height": null,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "05",
+      "title": "セルビア大統領にサイチッチ氏",
+      "text": "セルビアの大統領選挙では、学生主導の勢力が推す化学教授、ラドミル・サイチッチ氏が得票率84.75パーセントで大勝しました。投票率はおよそ33パーセントと低く、旧与党のボイコットで社会の分断も浮き彫りになりました。サイチッチ氏は任期中に欧州連合への加盟に向けて大きく前進したいと述べています。",
+      "source_url": "https://www.reuters.com/world/landslide-win-serbias-presidential-vote-underlines-student-movements-ascendancy-2026-12-28/",
+      "source_name": "ロイター",
       "image_url": null,
       "image": {
         "url": null,
@@ -51,158 +109,34 @@
       }
     },
     {
-      "id": "03",
-      "title": "個人情報漏えい6億件超",
-      "text": "今年、企業などから漏えいした可能性がある個人情報は延べ6億3792万件に上り、昨年のおよそ19倍で過去最多となったことが、サイバーセキュリティー会社マクニカの調査で分かりました。1月から12月14日までに公表された不正アクセス事案は642件で、人工知能を悪用したとみられる攻撃も相次いだとされています。",
-      "source_url": "https://www.tokyo-np.co.jp/article/537811",
-      "source_name": "東京新聞",
-      "image_url": "https://static.tokyo-np.co.jp/image/article/size1/2/b/f/f/2bff594d4ed90b7f116539219e372ed6_1.jpg",
-      "image": {
-        "url": "https://static.tokyo-np.co.jp/image/article/size1/2/b/f/f/2bff594d4ed90b7f116539219e372ed6_1.jpg",
-        "candidates": [
-          "https://static.tokyo-np.co.jp/image/article/size1/2/b/f/f/2bff594d4ed90b7f116539219e372ed6_1.jpg"
-        ],
-        "width": 1016,
-        "height": 1016,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "04",
-      "title": "フィギュア世界選手権代表",
-      "text": "フィギュアスケートの全日本選手権は27日に閉幕し、男子は三浦佳生選手、女子は前日に中井亜美選手がそれぞれ初優勝しました。来年3月にフィンランドで開かれる世界選手権の日本代表には、男子の三浦選手、中田璃士選手、佐藤駿選手、女子の中井選手、島田麻央選手、住吉りをん選手らが選ばれました。",
-      "source_url": "https://www.sanspo.com/article/20261227-36S7FOBEYBDFRKB26JNBTZMWGM/",
-      "source_name": "サンスポ",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://www.sanspo.com/resizer/v2/4A43M6AJYNO2XJRH4J4O6AKA6U.jpg?auth=7c0ce95144d81be2e06e23d27ed72af96b7787c3eac7701172fddfb223b25794&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
-          "https://www.sanspo.com/pf/resources/icons/sites/sanspo.svg?d=703"
-        ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "05",
-      "title": "有馬記念クロワデュノール優勝",
-      "text": "競馬の有馬記念では1番人気のクロワデュノールが優勝し、ジーワン5勝目を挙げました。騎乗したクリスチャン・デムーロ騎手は、このレースで2年連続の優勝となりました。",
-      "source_url": "https://www.sankei.com/article/20261227-QEZTCVL44FJ2HGB3USJGHSMYMM/",
-      "source_name": "産経新聞",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://www.sankei.com/resizer/v2/SA6YN6FGXRI5HKAHDCA2QP426Q.jpg?auth=dfb9c8894db500aec72222709b319bd4ef67abe9176089f81595685e252e7f4d&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
-          "https://www.sankei.com/resizer/v2/MWCQLRFH7ZLH7PBXACO4ZDMIMI.jpg?auth=de7306bd7e44fe13c64083e2d1a6accd93255b173480b714e44a4c755db47691&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
-          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1222"
-        ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
       "id": "06",
-      "title": "ウクライナ攻撃再開",
-      "text": "次に、世界の話題です。ロシアはクリスマスに合わせた48時間の停戦が終わった直後、ウクライナの首都キーウなどをミサイルと無人機で攻撃しました。キーウでは1人が死亡、13人が負傷し、発電や給水、暖房の設備にも被害が出ました。ゼレンスキー大統領は、北朝鮮製の弾道ミサイルが使われたとして、ロシアが年末にさらなる大規模攻撃を準備していると警告しています。",
-      "source_url": "https://www.newsweekjapan.jp/articles/-/344535",
-      "source_name": "ニューズウィーク日本版",
-      "image_url": "https://newsweekjapan.ismcdn.jp/mwimgs/2/b/1200x/img_2b43fd5a03ff6d9f43757ce86929891652616.jpg",
+      "title": "日経平均は6万円割れ、円安進む",
+      "text": "次に、経済と市場の話題です。28日の東京市場で日経平均株価は297円安の5万9947円で終え、終値で6万円を割り込みました。アメリカの半導体輸出規制をめぐる動きで半導体関連株が売られました。外国為替市場では円安が進み、円相場は一時1ドル162円台後半と、およそ5か月ぶりの円安水準になりました。",
+      "source_url": "https://www.oanda.jp/lab-education/market_news/mn_1050861_202612281540/",
+      "source_name": "OANDA",
+      "image_url": null,
       "image": {
-        "url": "https://newsweekjapan.ismcdn.jp/mwimgs/2/b/1200x/img_2b43fd5a03ff6d9f43757ce86929891652616.jpg",
+        "url": null,
         "candidates": [
-          "https://newsweekjapan.ismcdn.jp/mwimgs/2/b/1200x/img_2b43fd5a03ff6d9f43757ce86929891652616.jpg",
-          "https://newsweekjapan.ismcdn.jp/common/images/newsweek/logo.svg"
+          "https://www.oanda.jp/lab-education/wp-content/themes/lab_education/image/logo-lab_top.svg?c4b0d0e25e021c8acdd4f5d686ce68eb"
         ],
-        "width": 1200,
-        "height": 848,
-        "status": "ok"
+        "width": null,
+        "height": null,
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "07",
-      "title": "イスラエル、ヒズボラ幹部殺害",
-      "text": "イスラエル軍はレバノンの首都ベイルート近郊を空爆し、親イラン組織ヒズボラの軍事部門トップを殺害したと発表しました。ヒズボラも27日に死亡を確認し、レバノンのアウン大統領は主権への侵害だと批判しました。イスラエルの新政権発足後、ベイルート近郊への攻撃は初めてで、報復による戦闘再燃が懸念されています。",
-      "source_url": "https://www.sankei.com/article/20261227-LAGNP3PH7BJATKZNP7EHQMDU3A/",
-      "source_name": "産経新聞",
-      "image_url": null,
+      "title": "米国株は取引途中で下落",
+      "text": "米国市場はまだ取引の途中です。日本時間の未明時点では、ダウ平均株価が小幅に下落し、ナスダック総合指数は0.7パーセントほど下げています。半導体株の下落が重荷となっていて、円相場は1ドル162円台後半で推移しています。終値ではなく、途中経過の数字です。",
+      "source_url": "https://jp.tradingview.com/news/fisco:de2d31ed28457:0/",
+      "source_name": "フィスコ",
+      "image_url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
       "image": {
-        "url": null,
+        "url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
         "candidates": [
-          "https://www.sankei.com/resizer/v2/KY3WWNGVURN53JMYCSEAHASJQU.jpg?auth=1b24c8aa9ea6df92492f3b9fc71676fe55da0dc07d16e8f8f06d9ddb58e7cf7c&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
-          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1222"
-        ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "08",
-      "title": "コンゴでエボラ死者7千人超",
-      "text": "アフリカのコンゴ民主共和国ではエボラ出血熱の流行が収まらず、感染者は1万3946人、死者は7021人に達しました。今回のウイルスには承認されたワクチンや治療薬がなく、東部の武力紛争で医療活動も滞っています。世界保健機関が5月に緊急事態を宣言してから7か月が過ぎましたが、収束の見通しは立っていません。",
-      "source_url": "https://www.sankei.com/article/20261227-KXG3ZC27RBIFFKYTZFJEYRQSQY/",
-      "source_name": "産経新聞",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://www.sankei.com/resizer/v2/KAP7NZWPEBMAVJUSEUVH5N5E2U.jpg?auth=a08a0899657acbadde0466f9472d50a3b40f14625092066c255b753fcf5f4d43&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
-          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1222"
-        ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "09",
-      "title": "セルビア大統領選挙",
-      "text": "セルビアでは27日、大統領選挙の投票が行われました。学生主導の勢力が推す化学教授のラドミル・サイチッチ氏が有力とみられていますが、この時点では最終結果は確定していません。選挙は今月、20人が死亡した軍需工場の爆発の影響で、各候補が選挙運動を休止する中で実施されました。",
-      "source_url": "https://www.channelnewsasia.com/world/serbia-vote-president-factory-blast-deadly-6738146",
-      "source_name": "CNA",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--FlEAdQvh--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Serbia_Election_47288.jpg?itok=0WvVZODW",
-      "image": {
-        "url": "https://dam.mediacorp.sg/image/upload/s--FlEAdQvh--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Serbia_Election_47288.jpg?itok=0WvVZODW",
-        "candidates": [
-          "https://dam.mediacorp.sg/image/upload/s--FlEAdQvh--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Serbia_Election_47288.jpg?itok=0WvVZODW",
-          "https://www.channelnewsasia.com/sites/default/themes/mc_cna_theme/images/logo.svg?v=2"
-        ],
-        "width": 1200,
-        "height": 676,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "10",
-      "title": "週明けの市場動向",
-      "text": "次に、経済と市場の話題です。東京市場と米国市場は週末で休場でした。日経平均株価は25日に370円安の6万245円で終え、米国では24日の短縮取引で主要指数がそろって上昇しました。外国為替市場では円相場が1ドル161円台後半の水準で週末を迎えています。今日から両市場とも取引が再開され、半導体関連株の動きや円相場が焦点となります。",
-      "source_url": null,
-      "source_name": "",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "none"
-      }
-    },
-    {
-      "id": "11",
-      "title": "ベネッセ全デジタル停止",
-      "text": "次に、テクノロジーの話題です。ベネッセコーポレーションは、一部の会員サイトで不正アクセスを検知したとして、進研ゼミなど個人向けと学校向けの全デジタルサービスを止めています。学校向けは来年1月5日ごろまでの停止が予定され、個人向けの再開時期は未定です。個人情報が漏えいしたかどうかは、まだ公表されていません。",
-      "source_url": "https://www.tech-ledger.net/articles/benesse-unauthorized-access-all-digital-services-stopped/",
-      "source_name": "TECH/LEDGER",
-      "image_url": "https://www.tech-ledger.net/images/articles/benesse-unauthorized-access-all-digital-services-stopped-og.jpg",
-      "image": {
-        "url": "https://www.tech-ledger.net/images/articles/benesse-unauthorized-access-all-digital-services-stopped-og.jpg",
-        "candidates": [
-          "https://www.tech-ledger.net/images/articles/benesse-unauthorized-access-all-digital-services-stopped-og.jpg",
-          "https://www.tech-ledger.net/images/articles/benesse-unauthorized-access-all-digital-services-stopped-1600.webp"
+          "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+          "https://s3.tradingview.com/news/logo/fisco--theme-light.svg"
         ],
         "width": 1200,
         "height": 630,
@@ -210,9 +144,45 @@
       }
     },
     {
+      "id": "08",
+      "title": "米半導体規制法が成立見通し",
+      "text": "次に、テクノロジーの話題です。トランプ米大統領は、中国などへの先端人工知能半導体の輸出規制を強める法案に署名しない一方、拒否権も行使せず、署名なしで成立する流れを容認しました。法案は来年1月1日ごろに成立する見通しで、最先端チップの中国向け輸出許可は原則として認められなくなります。",
+      "source_url": "https://sectoron.net/trump-lets-export-controls-modernization-act-become-law-unsigned-2026/",
+      "source_name": "SectorOn",
+      "image_url": "https://sectoron.net/wp-content/uploads/2026/12/export-controls-unsigned-cover-2026.webp",
+      "image": {
+        "url": "https://sectoron.net/wp-content/uploads/2026/12/export-controls-unsigned-cover-2026.webp",
+        "candidates": [
+          "https://sectoron.net/wp-content/uploads/2026/12/export-controls-unsigned-cover-2026.webp",
+          "https://sectoron.net/wp-content/uploads/2026/11/Sector-On-Logo-투명-.png"
+        ],
+        "width": null,
+        "height": null,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "09",
+      "title": "イオンネットスーパー一時停止",
+      "text": "イオンリテールは、ネットスーパーのサイトで第三者による不正アクセスを確認し、サイトを一時停止しています。影響範囲は調査中で、再開時期は未定です。停止前に確定した注文については、予約商品も含めて予定どおり配達するとしています。年末の買い物で利用予定の方はご注意ください。",
+      "source_url": "https://www.watch.impress.co.jp/docs/news/2168666.html",
+      "source_name": "Impress Watch",
+      "image_url": "https://www.watch.impress.co.jp/img/ipw/list/2168/666/aeon1.jpg",
+      "image": {
+        "url": "https://www.watch.impress.co.jp/img/ipw/list/2168/666/aeon1.jpg",
+        "candidates": [
+          "https://www.watch.impress.co.jp/img/ipw/list/2168/666/aeon1.jpg",
+          "https://www.watch.impress.co.jp/img/watch/parts/logo/ipw.new.w700.svg"
+        ],
+        "width": 1103,
+        "height": 735,
+        "status": "ok"
+      }
+    },
+    {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。日本銀行は午前8時50分に、今月の金融政策決定会合での主な意見を公表します。東京市場は年内最後の週に入り、30日に大納会を迎えます。以上です。よい一日を。",
+      "text": "今日の注目予定です。夜11時にアメリカの10月の住宅価格指数が発表されます。東京市場は明日30日に年内最後の取引となる大納会を迎えます。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
