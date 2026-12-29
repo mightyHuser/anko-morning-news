@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T04:42:02+09:00",
-  "main_text_sha256": "6c7b745283a4c403096a8061ea3fd61d8f9a3469f9793124185e6987531cb09c",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T04:41:23+09:00",
+  "main_text_sha256": "637dd5a5d5476592d3d920ffcb78d7207d9d778ed81842223dd817a50fd44abd",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月29日火曜日の朝ニュースです。",
+      "text": "おはようございます。12月30日水曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,71 +22,51 @@
     },
     {
       "id": "01",
-      "title": "関文科相が辞任、後任は高階氏",
-      "text": "まず国内の話題です。関芳弘文部科学相は28日、政治資金パーティーをめぐる問題を受けて高市早苗首相に辞表を提出し、受理されました。高市首相は任命責任を重く受け止めると述べ、後任に高階恵美子元厚生労働副大臣を起用しました。年明けの通常国会への影響を避けるため、国会閉会のタイミングでの辞任となりました。",
-      "source_url": "https://topics.smt.docomo.ne.jp/article/asahi/nation/ASVDX05QVVDXUTFK002M",
-      "source_name": "朝日新聞",
-      "image_url": null,
+      "title": "JR予讃線で特急とトラック衝突",
+      "text": "まず国内の話題です。29日午前、高松市のJR予讃線の踏切で、立ち往生していたトラックに特急いしづち8号が衝突しました。列車の運転士が顔に軽いけがをしましたが、乗客およそ20人とトラックの運転手にけがはありませんでした。高松と坂出の間は運転を見合わせ、帰省ラッシュに影響が出ましたが、午後3時20分ごろに運転を再開しました。",
+      "source_url": "https://news.ntv.co.jp/category/society/dcc28d07d5304366ba798cfa561ca7c0",
+      "source_name": "日本テレビ",
+      "image_url": "https://news.ntv.co.jp/gimage/n24/articles/c5c1440a8ff8495ab7529b5a08480f90/78a2bc82e38d13fd15855c5e71bb8f9d28be9724b684ed375c32c9bb0d82afb3.jpg?w=1200",
       "image": {
-        "url": null,
+        "url": "https://news.ntv.co.jp/gimage/n24/articles/c5c1440a8ff8495ab7529b5a08480f90/78a2bc82e38d13fd15855c5e71bb8f9d28be9724b684ed375c32c9bb0d82afb3.jpg?w=1200",
         "candidates": [
-          "https://img.topics.smt.news.goo.ne.jp/picture/asahi/m_ASVDX05QVVDXUTFK002M.jpg",
-          "https://img.topics.smt.news.goo.ne.jp/-/20261218013440/img/dmenu_logo.png"
+          "https://news.ntv.co.jp/gimage/n24/articles/c5c1440a8ff8495ab7529b5a08480f90/78a2bc82e38d13fd15855c5e71bb8f9d28be9724b684ed375c32c9bb0d82afb3.jpg?w=1200",
+          "https://news.ntv.co.jp/images/provider_logos/logos/NTV_H32px.png"
         ],
-        "width": 300,
-        "height": 200,
-        "status": "rejected:keyword"
+        "width": 1200,
+        "height": 675,
+        "status": "ok"
       }
     },
     {
       "id": "02",
-      "title": "植松死刑囚ら2人の死刑執行",
-      "text": "法務省は28日、相模原市の障害者施設、津久井やまゆり園で2016年に入所者19人を殺害した植松聖死刑囚と、仮釈放中に広島県福山市で女性を殺害した西山省三死刑囚の死刑を執行しました。植松死刑囚は3回目の再審請求中でしたが、山下貴司法相は慎重な検討のうえで執行を命じたと説明しました。",
-      "source_url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/28/1668328",
-      "source_name": "共同通信",
-      "image_url": null,
+      "title": "コミックマーケットが開幕",
+      "text": "東京ビッグサイトでは29日、コミックマーケット109が始まりました。初日は1万1000を超えるサークルが出展し、開場前から長い列ができました。今回は31日までの3日間開催で、主催者は期間中45万人の来場を見込んでいます。",
+      "source_url": "https://www.nhk.or.jp/nhkworld/news/20261229de99279/",
+      "source_name": "NHK",
+      "image_url": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261229de99279_E0000322698_L.jpg",
       "image": {
-        "url": null,
+        "url": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261229de99279_E0000322698_L.jpg",
         "candidates": [
-          "https://cdn.iwate-np.co.jp/media-static/kyodo-article/1668328/main/photo/tm6b31d8db_57013ee70.jpg",
-          "https://cdn.iwate-np.co.jp/assets/build/assets/icon-menu.svg?v=oiB7ONMI"
+          "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261229de99279_E0000322698_L.jpg"
         ],
-        "width": 318,
-        "height": 450,
-        "status": "rejected:keyword"
+        "width": 1920,
+        "height": 1080,
+        "status": "ok"
       }
     },
     {
       "id": "03",
-      "title": "米軍がキューバを精密攻撃",
-      "text": "次に、世界の話題です。トランプ米大統領は28日、米軍がキューバの首都ハバナ港の軍事施設と海軍の造船所に精密攻撃を実施し、破壊したと発表しました。攻撃用無人機やミサイルの開発計画を排除する目的で、作戦は完全に成功したと主張しています。キューバのロドリゲス外相は米国と断交すると表明し、緊張が高まっています。",
-      "source_url": "https://news.jp/i/1510182612020314243",
-      "source_name": "共同通信",
-      "image_url": null,
+      "title": "キューバ攻撃、日本人全員無事",
+      "text": "次に、世界の話題です。アメリカのキューバ攻撃をめぐり、トランプ大統領はキューバ側が要求に応じなければ追加攻撃もあり得ると示唆しました。キューバのディアスカネル大統領はアメリカとの国交断絶を明言し、攻撃の口実は虚偽だと反論しています。茂木外務大臣は、キューバに滞在する日本人およそ40人全員の安全が確認できたと発表しました。",
+      "source_url": "https://article.auone.jp/547f6a9d-a8f9-493a-8796-9d07221c4b25",
+      "source_name": "FNNプライムオンライン",
+      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/29/https___news_jp_i_1510576899246244377_w1280.webp",
       "image": {
-        "url": null,
+        "url": "https://portal.auone.jp/media/thumbnails/2026/12/29/https___news_jp_i_1510576899246244377_w1280.webp",
         "candidates": [
-          "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1510290952100971213/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_fill,g_face,w_600,h_315,f_auto,q_auto:eco/ch/images/1510290952100971213/origin_1.jpg",
-          "https://img.jp.ekkowassets.com/c_limit,w_400,h_60,f_auto,q_auto:eco/ch/units/39166665832988672/header_13.png"
-        ],
-        "width": 400,
-        "height": 210,
-        "status": "rejected:size"
-      }
-    },
-    {
-      "id": "04",
-      "title": "キーウに無人機攻撃、警戒続く",
-      "text": "ウクライナでは、クリスマス停戦の終了後、ロシアの攻撃が再開しています。28日夜には首都キーウに無人機が飛来し、建物や道路で火災が発生しましたが、死傷者は報告されていません。ゼレンスキー大統領は、年末年始の次の停戦を前に大規模攻撃が行われる可能性があると警告しています。",
-      "source_url": "https://csseurasia.com/research/2455",
-      "source_name": "CSS Eurasia",
-      "image_url": "https://csseurasia.com/data/img/2455-b0758ba9-1200.webp",
-      "image": {
-        "url": "https://csseurasia.com/data/img/2455-b0758ba9-1200.webp",
-        "candidates": [
-          "https://csseurasia.com/data/img/2455-b0758ba9-1200.webp",
-          "https://csseurasia.com/research/assets/img/logo.webp"
+          "https://portal.auone.jp/media/thumbnails/2026/12/29/https___news_jp_i_1510576899246244377_w1280.webp",
+          "https://article.auone.jp/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fau_web_portal_logo.2ev0_yg59y0ey.png&amp;w=3840&amp;q=75"
         ],
         "width": null,
         "height": null,
@@ -94,10 +74,10 @@
       }
     },
     {
-      "id": "05",
-      "title": "セルビア大統領にサイチッチ氏",
-      "text": "セルビアの大統領選挙では、学生主導の勢力が推す化学教授、ラドミル・サイチッチ氏が得票率84.75パーセントで大勝しました。投票率はおよそ33パーセントと低く、旧与党のボイコットで社会の分断も浮き彫りになりました。サイチッチ氏は任期中に欧州連合への加盟に向けて大きく前進したいと述べています。",
-      "source_url": "https://www.reuters.com/world/landslide-win-serbias-presidential-vote-underlines-student-movements-ascendancy-2026-12-28/",
+      "id": "04",
+      "title": "ロ・ウ捕虜交換と年末停戦へ",
+      "text": "ウクライナ情勢では、トランプ米大統領が29日、ロシアとウクライナが30日と31日にベラルーシで合計1400人の捕虜を交換する見通しだと発表しました。双方700人ずつを解放する計画です。また、新年の停戦がモスクワ時間の31日午前0時1分に始まるとし、双方が合意を守るよう期待を示しました。",
+      "source_url": "https://www.reuters.com/jp/world/ukraine/XT5NGEICJFPK3P3NNXNIP3AMOQ-2026-12-29/",
       "source_name": "ロイター",
       "image_url": null,
       "image": {
@@ -109,34 +89,53 @@
       }
     },
     {
-      "id": "06",
-      "title": "日経平均は6万円割れ、円安進む",
-      "text": "次に、経済と市場の話題です。28日の東京市場で日経平均株価は297円安の5万9947円で終え、終値で6万円を割り込みました。アメリカの半導体輸出規制をめぐる動きで半導体関連株が売られました。外国為替市場では円安が進み、円相場は一時1ドル162円台後半と、およそ5か月ぶりの円安水準になりました。",
-      "source_url": "https://www.oanda.jp/lab-education/market_news/mn_1050861_202612281540/",
-      "source_name": "OANDA",
+      "id": "05",
+      "title": "韓国最高裁長官の弾劾審判開始",
+      "text": "韓国では、最高裁長官に対する弾劾訴追をめぐり、憲法裁判所が29日、初の弁論準備手続きを行い、事実上審判が始まりました。与党側は現職や前職の最高裁判事ら30人以上を証人申請しています。長官側は、権力分立と裁判の独立を否定する違憲な訴追だとして、本格審理の前に却下するよう求めています。",
+      "source_url": "https://www.jiji.com/jc/article?k=2026122900533&g=int",
+      "source_name": "時事通信",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://www.oanda.jp/lab-education/wp-content/themes/lab_education/image/logo-lab_top.svg?c4b0d0e25e021c8acdd4f5d686ce68eb"
+          "https://www.jiji.com/img/jijicom_og_image.png",
+          "https://www.jiji.com/img/sns-logo.jpg",
+          "https://www.jiji.com/img/logo.svg"
         ],
-        "width": null,
-        "height": null,
+        "width": 1200,
+        "height": 630,
         "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "06",
+      "title": "日経平均は6万円台を回復",
+      "text": "次に、経済と市場の話題です。29日の東京市場で日経平均株価は808円高の6万755円で終え、3日ぶりに反発して6万円台を取り戻しました。アメリカで半導体株が買い戻された流れを受け、半導体関連株が上昇しました。円相場は1ドル162円台後半で推移し、円安水準が続いています。",
+      "source_url": "https://kabu.naogoron.com/%e3%80%9012%e6%9c%8829%e6%97%a5%e3%80%91%e6%97%a5%e7%b5%8c%e5%b9%b3%e5%9d%87808%e5%86%86%e9%ab%98%e3%81%ae6%e4%b8%87755%e5%86%86%e3%80%813%e6%97%a5%e3%81%b6%e3%82%8a%e5%8f%8d%e7%99%ba-topix%e3%81%af75/",
+      "source_name": "チャチャッとチャート分析",
+      "image_url": "https://kabu.naogoron.com/wp-content/uploads/2026/12/thumbnail_upload-20.jpg",
+      "image": {
+        "url": "https://kabu.naogoron.com/wp-content/uploads/2026/12/thumbnail_upload-20.jpg",
+        "candidates": [
+          "https://kabu.naogoron.com/wp-content/uploads/2026/12/thumbnail_upload-20.jpg"
+        ],
+        "width": 900,
+        "height": 506,
+        "status": "ok"
       }
     },
     {
       "id": "07",
       "title": "米国株は取引途中で下落",
-      "text": "米国市場はまだ取引の途中です。日本時間の未明時点では、ダウ平均株価が小幅に下落し、ナスダック総合指数は0.7パーセントほど下げています。半導体株の下落が重荷となっていて、円相場は1ドル162円台後半で推移しています。終値ではなく、途中経過の数字です。",
-      "source_url": "https://jp.tradingview.com/news/fisco:de2d31ed28457:0/",
-      "source_name": "フィスコ",
-      "image_url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "text": "米国市場はまだ取引の途中です。日本時間の未明時点では、ダウ平均株価が0.3パーセントほど、ナスダック総合指数が0.7パーセントほど下落しています。アメリカの長期金利が5パーセント台で推移し、半導体株の弱さも重荷となっています。終値ではなく、途中経過の数字です。",
+      "source_url": "https://wiseview.ai/news/stock-market-today-2026-12-29",
+      "source_name": "WiseView",
+      "image_url": "https://wiseview.ai/news/stock-market-today-2026-12-29/card.png",
       "image": {
-        "url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+        "url": "https://wiseview.ai/news/stock-market-today-2026-12-29/card.png",
         "candidates": [
-          "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-          "https://s3.tradingview.com/news/logo/fisco--theme-light.svg"
+          "https://wiseview.ai/news/stock-market-today-2026-12-29/card.png",
+          "https://www.facebook.com/tr?id=2859009077793559&amp;ev=PageView&amp;noscript=1"
         ],
         "width": 1200,
         "height": 630,
@@ -145,44 +144,60 @@
     },
     {
       "id": "08",
-      "title": "米半導体規制法が成立見通し",
-      "text": "次に、テクノロジーの話題です。トランプ米大統領は、中国などへの先端人工知能半導体の輸出規制を強める法案に署名しない一方、拒否権も行使せず、署名なしで成立する流れを容認しました。法案は来年1月1日ごろに成立する見通しで、最先端チップの中国向け輸出許可は原則として認められなくなります。",
-      "source_url": "https://sectoron.net/trump-lets-export-controls-modernization-act-become-law-unsigned-2026/",
-      "source_name": "SectorOn",
-      "image_url": "https://sectoron.net/wp-content/uploads/2026/12/export-controls-unsigned-cover-2026.webp",
+      "title": "ヨーカ堂、中国法人株9割譲渡",
+      "text": "イトーヨーカ堂が、中国四川省成都市などで店舗を展開する現地法人の株式の保有比率を10パーセントに引き下げ、残る90パーセントを中国企業に譲渡したことが29日に分かりました。成都市などの店舗は現地法人が引き続き運営し、通常どおり営業するということです。",
+      "source_url": "https://www.sankei.com/article/20261229-256B53ORWVOK7OCID5OEJ6CRBQ/",
+      "source_name": "産経ニュース",
+      "image_url": null,
       "image": {
-        "url": "https://sectoron.net/wp-content/uploads/2026/12/export-controls-unsigned-cover-2026.webp",
+        "url": null,
         "candidates": [
-          "https://sectoron.net/wp-content/uploads/2026/12/export-controls-unsigned-cover-2026.webp",
-          "https://sectoron.net/wp-content/uploads/2026/11/Sector-On-Logo-투명-.png"
+          "https://www.sankei.com/resizer/v2/JF7TNPQAWJIARHX6YNZIZLM3WA.jpg?auth=1503dca82f6c7a47356e1519ee997189e4878a213bbbfbecf0999be308669110&amp;quality=50&amp;focal=1802%2C829&amp;width=1200&amp;height=675",
+          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1222"
         ],
         "width": null,
         "height": null,
-        "status": "ok"
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "09",
-      "title": "イオンネットスーパー一時停止",
-      "text": "イオンリテールは、ネットスーパーのサイトで第三者による不正アクセスを確認し、サイトを一時停止しています。影響範囲は調査中で、再開時期は未定です。停止前に確定した注文については、予約商品も含めて予定どおり配達するとしています。年末の買い物で利用予定の方はご注意ください。",
-      "source_url": "https://www.watch.impress.co.jp/docs/news/2168666.html",
-      "source_name": "Impress Watch",
-      "image_url": "https://www.watch.impress.co.jp/img/ipw/list/2168/666/aeon1.jpg",
+      "title": "小学館で228万人情報漏えいか",
+      "text": "次に、テクノロジーの話題です。小学館は29日、小学館IDなどのシステムに不正アクセスがあり、およそ228万人分の個人情報が漏えいした可能性があると発表しました。メールアドレスや氏名、購入や配送に関する情報が対象で、クレジットカード情報の漏えいはないとしています。二次被害は確認されておらず、小学館IDは安全を確認してサービスを再開しています。",
+      "source_url": "https://news.web.nhk/newsweb/na/nd-20261229de99318",
+      "source_name": "NHK",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99318/20261229de99318_E0000322818_1_l.jpg",
       "image": {
-        "url": "https://www.watch.impress.co.jp/img/ipw/list/2168/666/aeon1.jpg",
+        "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99318/20261229de99318_E0000322818_1_l.jpg",
         "candidates": [
-          "https://www.watch.impress.co.jp/img/ipw/list/2168/666/aeon1.jpg",
-          "https://www.watch.impress.co.jp/img/watch/parts/logo/ipw.new.w700.svg"
+          "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99318/20261229de99318_E0000322818_1_l.jpg"
         ],
-        "width": 1103,
-        "height": 735,
+        "width": 1920,
+        "height": 1080,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "10",
+      "title": "情報漏えい、今年8億7000万件超",
+      "text": "国内の情報漏えいは今年、記録的な規模になっています。1月から12月下旬までに不正アクセスで漏えいした、または漏えいした可能性がある情報は8億7000万件あまりと、去年のおよそ17倍に上りました。年末年始は企業の監視体制が手薄になりやすい時期で、パスワードの使い回しを避けるなどの備えが呼びかけられています。",
+      "source_url": "https://news.web.nhk/newsweb/na/nd-20261229de99254",
+      "source_name": "NHK",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99254/20261229de99254_E0000322705_1_l.jpg",
+      "image": {
+        "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99254/20261229de99254_E0000322705_1_l.jpg",
+        "candidates": [
+          "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99254/20261229de99254_E0000322705_1_l.jpg"
+        ],
+        "width": 1920,
+        "height": 1080,
         "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。夜11時にアメリカの10月の住宅価格指数が発表されます。東京市場は明日30日に年内最後の取引となる大納会を迎えます。以上です。よい一日を。",
+      "text": "今日の注目予定です。東京市場は年内最後の取引となる大納会を迎えます。ロシアとウクライナの捕虜交換も今日から始まる予定です。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
