@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T04:41:23+09:00",
-  "main_text_sha256": "637dd5a5d5476592d3d920ffcb78d7207d9d778ed81842223dd817a50fd44abd",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T04:41:52+09:00",
+  "main_text_sha256": "3cff28a63a331dbd027b872eb5cc99878ad18ee2d1a1f2c7d0ecf3d0309ad69f",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月30日水曜日の朝ニュースです。",
+      "text": "おはようございます。12月31日木曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,62 +22,78 @@
     },
     {
       "id": "01",
-      "title": "JR予讃線で特急とトラック衝突",
-      "text": "まず国内の話題です。29日午前、高松市のJR予讃線の踏切で、立ち往生していたトラックに特急いしづち8号が衝突しました。列車の運転士が顔に軽いけがをしましたが、乗客およそ20人とトラックの運転手にけがはありませんでした。高松と坂出の間は運転を見合わせ、帰省ラッシュに影響が出ましたが、午後3時20分ごろに運転を再開しました。",
-      "source_url": "https://news.ntv.co.jp/category/society/dcc28d07d5304366ba798cfa561ca7c0",
-      "source_name": "日本テレビ",
-      "image_url": "https://news.ntv.co.jp/gimage/n24/articles/c5c1440a8ff8495ab7529b5a08480f90/78a2bc82e38d13fd15855c5e71bb8f9d28be9724b684ed375c32c9bb0d82afb3.jpg?w=1200",
+      "title": "東北新幹線が一時運転見合わせ",
+      "text": "まず国内の話題です。東北新幹線は30日午後4時ごろ、白石蔵王駅と福島駅の間を走っていた上り列車で異常な音が確認され、東京駅と盛岡駅の間の上下線で一時運転を見合わせました。車両を点検した結果、異常は確認されず、午後5時5分に全線で運転を再開しました。帰省ラッシュのピークと重なり、仙台駅などでは混雑が見られました。",
+      "source_url": "https://news.web.nhk/newsweb/na/nd-20261230de99495",
+      "source_name": "NHK",
+      "image_url": null,
       "image": {
-        "url": "https://news.ntv.co.jp/gimage/n24/articles/c5c1440a8ff8495ab7529b5a08480f90/78a2bc82e38d13fd15855c5e71bb8f9d28be9724b684ed375c32c9bb0d82afb3.jpg?w=1200",
-        "candidates": [
-          "https://news.ntv.co.jp/gimage/n24/articles/c5c1440a8ff8495ab7529b5a08480f90/78a2bc82e38d13fd15855c5e71bb8f9d28be9724b684ed375c32c9bb0d82afb3.jpg?w=1200",
-          "https://news.ntv.co.jp/images/provider_logos/logos/NTV_H32px.png"
-        ],
-        "width": 1200,
-        "height": 675,
-        "status": "ok"
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
       }
     },
     {
       "id": "02",
-      "title": "コミックマーケットが開幕",
-      "text": "東京ビッグサイトでは29日、コミックマーケット109が始まりました。初日は1万1000を超えるサークルが出展し、開場前から長い列ができました。今回は31日までの3日間開催で、主催者は期間中45万人の来場を見込んでいます。",
-      "source_url": "https://www.nhk.or.jp/nhkworld/news/20261229de99279/",
-      "source_name": "NHK",
-      "image_url": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261229de99279_E0000322698_L.jpg",
+      "title": "小学館IDに不正アクセス",
+      "text": "小学館は、共通アカウントの小学館IDなどのシステムに不正アクセスがあり、メールアドレスや氏名など、約228万人分の個人情報が漏えいした可能性があると発表しました。クレジットカード情報の漏えいはなく、現時点で二次被害は確認されていないということです。25日に不審なアクセスが確認され、小学館IDは安全を確認したとして再開しています。漏えいの有無や範囲は引き続き調査中です。",
+      "source_url": "https://news.infoseek.co.jp/article/yomiuri_20261230_gyt1t00131/",
+      "source_name": "読売新聞",
+      "image_url": null,
       "image": {
-        "url": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261229de99279_E0000322698_L.jpg",
+        "url": null,
         "candidates": [
-          "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261229de99279_E0000322698_L.jpg"
+          "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261230_gyt1t00131_0-enlarge.jpg",
+          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
         ],
-        "width": 1920,
-        "height": 1080,
-        "status": "ok"
+        "width": 500,
+        "height": 377,
+        "status": "rejected:size"
       }
     },
     {
       "id": "03",
-      "title": "キューバ攻撃、日本人全員無事",
-      "text": "次に、世界の話題です。アメリカのキューバ攻撃をめぐり、トランプ大統領はキューバ側が要求に応じなければ追加攻撃もあり得ると示唆しました。キューバのディアスカネル大統領はアメリカとの国交断絶を明言し、攻撃の口実は虚偽だと反論しています。茂木外務大臣は、キューバに滞在する日本人およそ40人全員の安全が確認できたと発表しました。",
-      "source_url": "https://article.auone.jp/547f6a9d-a8f9-493a-8796-9d07221c4b25",
-      "source_name": "FNNプライムオンライン",
-      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/29/https___news_jp_i_1510576899246244377_w1280.webp",
+      "title": "能登地震、自宅再建断念・困難38％",
+      "text": "能登半島地震で被災し、仮設住宅で暮らす113人を対象にした共同通信のアンケートでは、38パーセントに当たる43人が、自宅の再建を断念したり、見通しが立っていなかったりすることが分かりました。高額な再建費用や工事の長期化を理由に挙げる人が目立ちました。地震から来月1日で3年となりますが、12月1日時点で約1万2000人が仮設住宅での生活を続けています。",
+      "source_url": "https://www.sankei.com/article/20261230-MCNOAYQKARKNVMA74UBHC22VYA/",
+      "source_name": "産経ニュース",
+      "image_url": null,
       "image": {
-        "url": "https://portal.auone.jp/media/thumbnails/2026/12/29/https___news_jp_i_1510576899246244377_w1280.webp",
+        "url": null,
         "candidates": [
-          "https://portal.auone.jp/media/thumbnails/2026/12/29/https___news_jp_i_1510576899246244377_w1280.webp",
-          "https://article.auone.jp/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fau_web_portal_logo.2ev0_yg59y0ey.png&amp;w=3840&amp;q=75"
+          "https://www.sankei.com/resizer/v2/ETXDVCNBFVJ4BAWOM3ZZX77LHE.jpg?auth=d597a1a9c8f4cb1c215dec516e536943ff0743b3a433235b38b9e9a67946d22d&amp;quality=50&amp;focal=1874%2C1319&amp;width=1200&amp;height=675",
+          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1222"
         ],
         "width": null,
         "height": null,
-        "status": "ok"
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "04",
-      "title": "ロ・ウ捕虜交換と年末停戦へ",
-      "text": "ウクライナ情勢では、トランプ米大統領が29日、ロシアとウクライナが30日と31日にベラルーシで合計1400人の捕虜を交換する見通しだと発表しました。双方700人ずつを解放する計画です。また、新年の停戦がモスクワ時間の31日午前0時1分に始まるとし、双方が合意を守るよう期待を示しました。",
-      "source_url": "https://www.reuters.com/jp/world/ukraine/XT5NGEICJFPK3P3NNXNIP3AMOQ-2026-12-29/",
+      "title": "米のキューバ攻撃、安保理で批判",
+      "text": "次に、世界の話題です。アメリカによるキューバへの軍事攻撃をめぐり、国連安全保障理事会は緊急会合を開き、中国やロシアなどが国際法違反だと非難し、イギリスやフランスも懸念を示しました。アメリカは、軍事的脅威から本土を守るために行動したと正当化しています。ルビオ国務長官がキューバ指導部と電話で接触し、進展がなければ追加の軍事行動もあり得ると警告したと報じられ、交渉の見通しは不透明です。",
+      "source_url": "https://www.47news.jp/15451756.html",
+      "source_name": "共同通信",
+      "image_url": "https://img.cf.47news.jp/public/photo/207fa9397c68bd5201d860f751758c02/photo.jpg",
+      "image": {
+        "url": "https://img.cf.47news.jp/public/photo/207fa9397c68bd5201d860f751758c02/photo.jpg",
+        "candidates": [
+          "https://img.cf.47news.jp/public/photo/207fa9397c68bd5201d860f751758c02/photo.jpg",
+          "https://www.47news.jp/lib/common/img/header_logo.svg"
+        ],
+        "width": 3968,
+        "height": 2645,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "05",
+      "title": "ロシアとウクライナ、捕虜交換",
+      "text": "ロシアとウクライナは30日、年末年始の停戦を前に互いに攻撃を続ける一方で、捕虜を350人ずつ交換しました。31日にもさらに350人ずつの交換が予定されています。アメリカの仲介による48時間の停戦は、日本時間の今朝6時すぎに始まる予定で、和平協議の調整も進められています。ただし停戦前にも各地で攻撃や停電が報じられており、緊張は続いています。",
+      "source_url": "https://www.reuters.com/jp/world/ukraine/QLAXGNXNZBO4XOQTP3WPXNOPNU-2026-12-30/",
       "source_name": "ロイター",
       "image_url": null,
       "image": {
@@ -89,115 +105,56 @@
       }
     },
     {
-      "id": "05",
-      "title": "韓国最高裁長官の弾劾審判開始",
-      "text": "韓国では、最高裁長官に対する弾劾訴追をめぐり、憲法裁判所が29日、初の弁論準備手続きを行い、事実上審判が始まりました。与党側は現職や前職の最高裁判事ら30人以上を証人申請しています。長官側は、権力分立と裁判の独立を否定する違憲な訴追だとして、本格審理の前に却下するよう求めています。",
-      "source_url": "https://www.jiji.com/jc/article?k=2026122900533&g=int",
-      "source_name": "時事通信",
+      "id": "06",
+      "title": "日経平均、年末終値で過去最高",
+      "text": "次に、経済と市場の話題です。東京株式市場は30日に大納会を迎え、日経平均株価は前日より304円65銭高い6万1060円46銭で今年の取引を終えました。年末の終値として初めて6万円を超え、前年末からは1万720円、率にして21パーセント余り上昇し、年間の上げ幅は過去最大となりました。",
+      "source_url": "https://www.asahi.com/articles/ASVDZ1PCRVDZULFA01LM.html?iref=ogimage_rek",
+      "source_name": "朝日新聞",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [
-          "https://www.jiji.com/img/jijicom_og_image.png",
-          "https://www.jiji.com/img/sns-logo.jpg",
-          "https://www.jiji.com/img/logo.svg"
-        ],
-        "width": 1200,
-        "height": 630,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "06",
-      "title": "日経平均は6万円台を回復",
-      "text": "次に、経済と市場の話題です。29日の東京市場で日経平均株価は808円高の6万755円で終え、3日ぶりに反発して6万円台を取り戻しました。アメリカで半導体株が買い戻された流れを受け、半導体関連株が上昇しました。円相場は1ドル162円台後半で推移し、円安水準が続いています。",
-      "source_url": "https://kabu.naogoron.com/%e3%80%9012%e6%9c%8829%e6%97%a5%e3%80%91%e6%97%a5%e7%b5%8c%e5%b9%b3%e5%9d%87808%e5%86%86%e9%ab%98%e3%81%ae6%e4%b8%87755%e5%86%86%e3%80%813%e6%97%a5%e3%81%b6%e3%82%8a%e5%8f%8d%e7%99%ba-topix%e3%81%af75/",
-      "source_name": "チャチャッとチャート分析",
-      "image_url": "https://kabu.naogoron.com/wp-content/uploads/2026/12/thumbnail_upload-20.jpg",
-      "image": {
-        "url": "https://kabu.naogoron.com/wp-content/uploads/2026/12/thumbnail_upload-20.jpg",
-        "candidates": [
-          "https://kabu.naogoron.com/wp-content/uploads/2026/12/thumbnail_upload-20.jpg"
-        ],
-        "width": 900,
-        "height": 506,
-        "status": "ok"
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
       }
     },
     {
       "id": "07",
-      "title": "米国株は取引途中で下落",
-      "text": "米国市場はまだ取引の途中です。日本時間の未明時点では、ダウ平均株価が0.3パーセントほど、ナスダック総合指数が0.7パーセントほど下落しています。アメリカの長期金利が5パーセント台で推移し、半導体株の弱さも重荷となっています。終値ではなく、途中経過の数字です。",
-      "source_url": "https://wiseview.ai/news/stock-market-today-2026-12-29",
-      "source_name": "WiseView",
-      "image_url": "https://wiseview.ai/news/stock-market-today-2026-12-29/card.png",
+      "title": "米株は下落、FOMC議事要旨公表",
+      "text": "夜間のアメリカ市場では、30日の取引の途中経過として、ダウ平均やナスダック総合指数が下落する場面がありました。アメリカの中央銀行に当たるFRBが公表した12月の会合の議事要旨では、大多数の当局者が、インフレの高止まりを背景に2027年の追加利上げが必要との認識を示していたことが分かりました。市場では次回1月の会合でも利上げが決まるかどうかに注目が集まっています。",
+      "source_url": "https://www.reuters.com/jp/economy/federal-reserve-board/UHAGJQU6PVJUFIS3EQCJPWM5IY-2026-12-30/",
+      "source_name": "ロイター",
+      "image_url": null,
       "image": {
-        "url": "https://wiseview.ai/news/stock-market-today-2026-12-29/card.png",
-        "candidates": [
-          "https://wiseview.ai/news/stock-market-today-2026-12-29/card.png",
-          "https://www.facebook.com/tr?id=2859009077793559&amp;ev=PageView&amp;noscript=1"
-        ],
-        "width": 1200,
-        "height": 630,
-        "status": "ok"
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
       }
     },
     {
       "id": "08",
-      "title": "ヨーカ堂、中国法人株9割譲渡",
-      "text": "イトーヨーカ堂が、中国四川省成都市などで店舗を展開する現地法人の株式の保有比率を10パーセントに引き下げ、残る90パーセントを中国企業に譲渡したことが29日に分かりました。成都市などの店舗は現地法人が引き続き運営し、通常どおり営業するということです。",
-      "source_url": "https://www.sankei.com/article/20261229-256B53ORWVOK7OCID5OEJ6CRBQ/",
-      "source_name": "産経ニュース",
-      "image_url": null,
+      "title": "Google、Geminiのコード持ち出し",
+      "text": "次に、テクノロジーの話題です。Googleは、人工知能ジェミニのモデルを置くテスト環境に侵入があり、ジェミニ4ハイドロジェンとジェミニ4カーボンのコードのコピーが持ち出されたと公表しました。侵入は24日と25日で、従業員の認証情報に関わる弱点が突かれたということです。顧客や利用者のデータ、学習データへの不正アクセスの兆候は確認されておらず、利用者への対応は求められていません。",
+      "source_url": "https://latent.tokyo/articles/2026-12-30-gemini-4-code-theft",
+      "source_name": "LATENT",
+      "image_url": "https://latent.tokyo/media/e82dc57b-fe6c-4047-b0e9-2a57ad9db7e1.png",
       "image": {
-        "url": null,
+        "url": "https://latent.tokyo/media/e82dc57b-fe6c-4047-b0e9-2a57ad9db7e1.png",
         "candidates": [
-          "https://www.sankei.com/resizer/v2/JF7TNPQAWJIARHX6YNZIZLM3WA.jpg?auth=1503dca82f6c7a47356e1519ee997189e4878a213bbbfbecf0999be308669110&amp;quality=50&amp;focal=1802%2C829&amp;width=1200&amp;height=675",
-          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1222"
+          "https://latent.tokyo/media/e82dc57b-fe6c-4047-b0e9-2a57ad9db7e1.png"
         ],
-        "width": null,
-        "height": null,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "09",
-      "title": "小学館で228万人情報漏えいか",
-      "text": "次に、テクノロジーの話題です。小学館は29日、小学館IDなどのシステムに不正アクセスがあり、およそ228万人分の個人情報が漏えいした可能性があると発表しました。メールアドレスや氏名、購入や配送に関する情報が対象で、クレジットカード情報の漏えいはないとしています。二次被害は確認されておらず、小学館IDは安全を確認してサービスを再開しています。",
-      "source_url": "https://news.web.nhk/newsweb/na/nd-20261229de99318",
-      "source_name": "NHK",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99318/20261229de99318_E0000322818_1_l.jpg",
-      "image": {
-        "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99318/20261229de99318_E0000322818_1_l.jpg",
-        "candidates": [
-          "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99318/20261229de99318_E0000322818_1_l.jpg"
-        ],
-        "width": 1920,
-        "height": 1080,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "10",
-      "title": "情報漏えい、今年8億7000万件超",
-      "text": "国内の情報漏えいは今年、記録的な規模になっています。1月から12月下旬までに不正アクセスで漏えいした、または漏えいした可能性がある情報は8億7000万件あまりと、去年のおよそ17倍に上りました。年末年始は企業の監視体制が手薄になりやすい時期で、パスワードの使い回しを避けるなどの備えが呼びかけられています。",
-      "source_url": "https://news.web.nhk/newsweb/na/nd-20261229de99254",
-      "source_name": "NHK",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99254/20261229de99254_E0000322705_1_l.jpg",
-      "image": {
-        "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99254/20261229de99254_E0000322705_1_l.jpg",
-        "candidates": [
-          "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99254/20261229de99254_E0000322705_1_l.jpg"
-        ],
-        "width": 1920,
-        "height": 1080,
+        "width": 2000,
+        "height": 1050,
         "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。東京市場は年内最後の取引となる大納会を迎えます。ロシアとウクライナの捕虜交換も今日から始まる予定です。以上です。よい一日を。",
+      "text": "今日の注目予定です。大みそかの今夜は、午後7時20分から第77回NHK紅白歌合戦が放送されます。特別企画では、吉田拓郎さんが32年ぶりに出場し、人生を語らずを披露する予定です。ロシアとウクライナの捕虜交換の続きと、停戦が守られるかどうかも注目されます。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
