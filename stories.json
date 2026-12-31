@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T04:41:52+09:00",
-  "main_text_sha256": "3cff28a63a331dbd027b872eb5cc99878ad18ee2d1a1f2c7d0ecf3d0309ad69f",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T04:41:56+09:00",
+  "main_text_sha256": "0214fd77b77207ea5810739c5c14dde1ec7b34445effc302bdb68c1e0f9e53b2",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。12月31日木曜日の朝ニュースです。",
+      "text": "おはようございます。1月1日金曜日の朝ニュースです。あけましておめでとうございます。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,49 +22,70 @@
     },
     {
       "id": "01",
-      "title": "東北新幹線が一時運転見合わせ",
-      "text": "まず国内の話題です。東北新幹線は30日午後4時ごろ、白石蔵王駅と福島駅の間を走っていた上り列車で異常な音が確認され、東京駅と盛岡駅の間の上下線で一時運転を見合わせました。車両を点検した結果、異常は確認されず、午後5時5分に全線で運転を再開しました。帰省ラッシュのピークと重なり、仙台駅などでは混雑が見られました。",
-      "source_url": "https://news.web.nhk/newsweb/na/nd-20261230de99495",
-      "source_name": "NHK",
-      "image_url": null,
+      "title": "草津白根山の噴火警戒レベル引き上げ",
+      "text": "まず、火山の話題です。気象庁は31日、群馬県の草津白根山、本白根山の噴火警戒レベルを、1から2の火口周辺規制に引き上げました。31日午前4時半ごろから火山性地震や火山性微動が増加したためで、火口からおおむね1キロの範囲では、大きな噴石に警戒するよう呼びかけています。地元自治体などの指示に従い、危険な地域には立ち入らないでください。",
+      "source_url": "https://www.fnn.jp/articles/-/1181233",
+      "source_name": "FNNプライムオンライン",
+      "image_url": "https://fnn.ismcdn.jp/mwimgs/6/8/1200/img_68ab28d15e787bdc3c2650307c6c9950147319.jpg",
       "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
+        "url": "https://fnn.ismcdn.jp/mwimgs/6/8/1200/img_68ab28d15e787bdc3c2650307c6c9950147319.jpg",
+        "candidates": [
+          "https://fnn.ismcdn.jp/mwimgs/6/8/1200/img_68ab28d15e787bdc3c2650307c6c9950147319.jpg",
+          "https://fnn.ismcdn.jp/common/images/logo_ver_2020.svg"
+        ],
+        "width": 1200,
+        "height": 675,
+        "status": "ok"
       }
     },
     {
       "id": "02",
-      "title": "小学館IDに不正アクセス",
-      "text": "小学館は、共通アカウントの小学館IDなどのシステムに不正アクセスがあり、メールアドレスや氏名など、約228万人分の個人情報が漏えいした可能性があると発表しました。クレジットカード情報の漏えいはなく、現時点で二次被害は確認されていないということです。25日に不審なアクセスが確認され、小学館IDは安全を確認したとして再開しています。漏えいの有無や範囲は引き続き調査中です。",
-      "source_url": "https://news.infoseek.co.jp/article/yomiuri_20261230_gyt1t00131/",
-      "source_name": "読売新聞",
-      "image_url": null,
+      "title": "尖閣周辺の中国公船航行が過去最多",
+      "text": "国内の話題です。沖縄県の尖閣諸島周辺の接続水域では31日も中国海警局の船4隻が航行し、2026年に中国当局の船が確認された日数は358日となりました。昨年の357日を上回り、2012年の尖閣国有化以降で最も多くなりました。海上保安庁は、領海に近づかないよう警告しながら監視を続けています。",
+      "source_url": "https://news.web.nhk/newsweb/na/nd-20261231de99646",
+      "source_name": "NHK",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99646/20261231de99646_E0000003938_1_l.jpg",
       "image": {
-        "url": null,
+        "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99646/20261231de99646_E0000003938_1_l.jpg",
         "candidates": [
-          "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261230_gyt1t00131_0-enlarge.jpg",
-          "https://news.infoseek.co.jp/pc/img/back_sp-1.0.png"
+          "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99646/20261231de99646_E0000003938_1_l.jpg"
         ],
-        "width": 500,
-        "height": 377,
-        "status": "rejected:size"
+        "width": 1920,
+        "height": 1080,
+        "status": "ok"
       }
     },
     {
       "id": "03",
-      "title": "能登地震、自宅再建断念・困難38％",
-      "text": "能登半島地震で被災し、仮設住宅で暮らす113人を対象にした共同通信のアンケートでは、38パーセントに当たる43人が、自宅の再建を断念したり、見通しが立っていなかったりすることが分かりました。高額な再建費用や工事の長期化を理由に挙げる人が目立ちました。地震から来月1日で3年となりますが、12月1日時点で約1万2000人が仮設住宅での生活を続けています。",
-      "source_url": "https://www.sankei.com/article/20261230-MCNOAYQKARKNVMA74UBHC22VYA/",
-      "source_name": "産経ニュース",
+      "title": "紅白歌合戦は白組が3年連続優勝",
+      "text": "大みそかの第77回NHK紅白歌合戦は、白組が3年連続で優勝しました。ゲスト審査員、会場、視聴者のいずれの審査でも白組が上回り、通算成績は白組43勝、紅組34勝となりました。大トリを務めたMrs. GREEN APPLEは、前々日の日本レコード大賞でも史上初の4年連続大賞に輝いていました。",
+      "source_url": "https://www.oricon.co.jp/news/2503443/full/",
+      "source_name": "ORICON NEWS",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://www.sankei.com/resizer/v2/ETXDVCNBFVJ4BAWOM3ZZX77LHE.jpg?auth=d597a1a9c8f4cb1c215dec516e536943ff0743b3a433235b38b9e9a67946d22d&amp;quality=50&amp;focal=1874%2C1319&amp;width=1200&amp;height=675",
-          "https://www.sankei.com/pf/resources/icons/sankei.svg?d=1222"
+          "https://contents.oricon.co.jp/upimg/news/2504000/2503443/20270101_001928_p_o_27253267.jpg",
+          "https://contents.oricon.co.jp/upimg/news/2504000/2503443/20270101_001923_size1024_73723490.jpg",
+          "https://contents.oricon.co.jp/pc/img/_parts/music/icon-om-menu-open.png"
+        ],
+        "width": 1200,
+        "height": 799,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "04",
+      "title": "ロシアとウクライナが48時間の停戦入り",
+      "text": "次に、世界の話題です。ロシアとウクライナは、日本時間31日午前6時1分から、年末年始に合わせた48時間の一時停戦に入りました。両国は30日と31日に捕虜交換を行い、互いに700人ずつを引き渡したと報じられています。一方、ロシアは停戦違反が420件あったと主張し、ウクライナ側でも攻撃による被害が報じられるなど、停戦の実効性は不透明です。",
+      "source_url": "https://www.sanspo.com/article/20261231-7LE4JPJPRBIZPHOY5BXDIW77ZM/",
+      "source_name": "サンスポ",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://www.sanspo.com/resizer/v2/PLXIEVBKFJJ2RK5HHU6R53JQJM.jpg?auth=8a111af613d7d00c10914dce609009934560ff6da9d1e0ecb76b844566a31336&amp;quality=50&amp;focal=2021%2C1273&amp;width=1200&amp;height=675",
+          "https://www.sanspo.com/pf/resources/icons/sites/sanspo.svg?d=703"
         ],
         "width": null,
         "height": null,
@@ -72,89 +93,80 @@
       }
     },
     {
-      "id": "04",
-      "title": "米のキューバ攻撃、安保理で批判",
-      "text": "次に、世界の話題です。アメリカによるキューバへの軍事攻撃をめぐり、国連安全保障理事会は緊急会合を開き、中国やロシアなどが国際法違反だと非難し、イギリスやフランスも懸念を示しました。アメリカは、軍事的脅威から本土を守るために行動したと正当化しています。ルビオ国務長官がキューバ指導部と電話で接触し、進展がなければ追加の軍事行動もあり得ると警告したと報じられ、交渉の見通しは不透明です。",
-      "source_url": "https://www.47news.jp/15451756.html",
-      "source_name": "共同通信",
-      "image_url": "https://img.cf.47news.jp/public/photo/207fa9397c68bd5201d860f751758c02/photo.jpg",
+      "id": "05",
+      "title": "米政権がイランへの攻撃再開を検討か",
+      "text": "アメリカの複数のメディアは、トランプ大統領が安全保障担当の高官らと協議し、停滞する和平交渉を打開するため、イランへの大規模な軍事攻撃を数日以内に再開するか検討していると報じました。イランのアラグチ外相は、戦争への準備は整っていると警告しています。トランプ大統領は、まだ決定していないと述べています。",
+      "source_url": "https://www.fnn.jp/articles/-/1181358",
+      "source_name": "FNNプライムオンライン",
+      "image_url": "https://fnn.ismcdn.jp/mwimgs/e/7/1200/img_e72c86a5fd58f75c181187ab8d80f30295225.jpg",
       "image": {
-        "url": "https://img.cf.47news.jp/public/photo/207fa9397c68bd5201d860f751758c02/photo.jpg",
+        "url": "https://fnn.ismcdn.jp/mwimgs/e/7/1200/img_e72c86a5fd58f75c181187ab8d80f30295225.jpg",
         "candidates": [
-          "https://img.cf.47news.jp/public/photo/207fa9397c68bd5201d860f751758c02/photo.jpg",
-          "https://www.47news.jp/lib/common/img/header_logo.svg"
+          "https://fnn.ismcdn.jp/mwimgs/e/7/1200/img_e72c86a5fd58f75c181187ab8d80f30295225.jpg",
+          "https://fnn.ismcdn.jp/common/images/logo_ver_2020.svg"
         ],
-        "width": 3968,
-        "height": 2645,
+        "width": 1200,
+        "height": 674,
         "status": "ok"
       }
     },
     {
-      "id": "05",
-      "title": "ロシアとウクライナ、捕虜交換",
-      "text": "ロシアとウクライナは30日、年末年始の停戦を前に互いに攻撃を続ける一方で、捕虜を350人ずつ交換しました。31日にもさらに350人ずつの交換が予定されています。アメリカの仲介による48時間の停戦は、日本時間の今朝6時すぎに始まる予定で、和平協議の調整も進められています。ただし停戦前にも各地で攻撃や停電が報じられており、緊張は続いています。",
-      "source_url": "https://www.reuters.com/jp/world/ukraine/QLAXGNXNZBO4XOQTP3WPXNOPNU-2026-12-30/",
-      "source_name": "ロイター",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
-      }
-    },
-    {
       "id": "06",
-      "title": "日経平均、年末終値で過去最高",
-      "text": "次に、経済と市場の話題です。東京株式市場は30日に大納会を迎え、日経平均株価は前日より304円65銭高い6万1060円46銭で今年の取引を終えました。年末の終値として初めて6万円を超え、前年末からは1万720円、率にして21パーセント余り上昇し、年間の上げ幅は過去最大となりました。",
-      "source_url": "https://www.asahi.com/articles/ASVDZ1PCRVDZULFA01LM.html?iref=ogimage_rek",
-      "source_name": "朝日新聞",
-      "image_url": null,
+      "title": "米国株は下落、原油は大幅高",
+      "text": "次に、経済と市場の話題です。31日のニューヨーク株式市場は取引の途中で、ダウ平均が日本時間午前4時過ぎの時点で前日より547ドル余り安い4万9414ドル台、ナスダックも1.3パーセント余り下落しています。イラン情勢への警戒から原油先物は5パーセントを超える上昇となり、1バレル80ドル台後半で推移しています。",
+      "source_url": "https://fx.minkabu.jp/news/388528",
+      "source_name": "みんかぶ",
+      "image_url": "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
       "image": {
-        "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
+        "url": "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
+        "candidates": [
+          "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
+          "https://fx.minkabu.jp/assets/fx_logo-a7c1c7b6b81e0fb00c334e40b314573fcf44c5cc2ef53e12609209803177e503.svg"
+        ],
+        "width": 1200,
+        "height": 630,
+        "status": "ok"
       }
     },
     {
       "id": "07",
-      "title": "米株は下落、FOMC議事要旨公表",
-      "text": "夜間のアメリカ市場では、30日の取引の途中経過として、ダウ平均やナスダック総合指数が下落する場面がありました。アメリカの中央銀行に当たるFRBが公表した12月の会合の議事要旨では、大多数の当局者が、インフレの高止まりを背景に2027年の追加利上げが必要との認識を示していたことが分かりました。市場では次回1月の会合でも利上げが決まるかどうかに注目が集まっています。",
-      "source_url": "https://www.reuters.com/jp/economy/federal-reserve-board/UHAGJQU6PVJUFIS3EQCJPWM5IY-2026-12-30/",
-      "source_name": "ロイター",
+      "title": "三井住友FGがインドのイエス銀行を買収へ",
+      "text": "三井住友フィナンシャルグループは、インドの大手銀行イエス銀行を買収すると発表しました。出資比率を現在の24.9パーセントから62パーセント以上に引き上げ、2027年中に連結子会社化する予定です。投資総額はおよそ1兆3100億円に上り、邦銀による海外銀行の買収としては過去最大となる見通しです。",
+      "source_url": "https://www.nippon.com/ja/articles/-/59690",
+      "source_name": "nippon.com",
       "image_url": null,
       "image": {
         "url": null,
-        "candidates": [],
-        "width": null,
-        "height": null,
-        "status": "error:page:HTTPError"
+        "candidates": [
+          "https://nippon.ismcdn.jp/mwimgs/0/d/1200wm/img_0db8457785ea1614486e76676dfdf77525629.jpg",
+          "https://nippon.ismcdn.jp/common/images/icon-menu.svg"
+        ],
+        "width": 450,
+        "height": 300,
+        "status": "rejected:keyword"
       }
     },
     {
       "id": "08",
-      "title": "Google、Geminiのコード持ち出し",
-      "text": "次に、テクノロジーの話題です。Googleは、人工知能ジェミニのモデルを置くテスト環境に侵入があり、ジェミニ4ハイドロジェンとジェミニ4カーボンのコードのコピーが持ち出されたと公表しました。侵入は24日と25日で、従業員の認証情報に関わる弱点が突かれたということです。顧客や利用者のデータ、学習データへの不正アクセスの兆候は確認されておらず、利用者への対応は求められていません。",
-      "source_url": "https://latent.tokyo/articles/2026-12-30-gemini-4-code-theft",
-      "source_name": "LATENT",
-      "image_url": "https://latent.tokyo/media/e82dc57b-fe6c-4047-b0e9-2a57ad9db7e1.png",
+      "title": "グーグルのジェミニのコードが流出",
+      "text": "最後に、テクノロジーの話題です。グーグルは、サイバー攻撃によって生成AIジェミニの2つのモデルのコードが盗まれたと発表しました。侵入があったのは12月24日と25日で、対象はクラウド上のテスト環境でした。利用者のデータへの不正アクセスやモデルの改ざんの兆候はなく、捜査当局と協力して攻撃者の特定を進めているということです。",
+      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261231de99663/",
+      "source_name": "NHK WORLD-JAPAN",
+      "image_url": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261231de99663_E0000324201_L.jpg",
       "image": {
-        "url": "https://latent.tokyo/media/e82dc57b-fe6c-4047-b0e9-2a57ad9db7e1.png",
+        "url": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261231de99663_E0000324201_L.jpg",
         "candidates": [
-          "https://latent.tokyo/media/e82dc57b-fe6c-4047-b0e9-2a57ad9db7e1.png"
+          "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261231de99663_E0000324201_L.jpg"
         ],
-        "width": 2000,
-        "height": 1050,
+        "width": 1920,
+        "height": 1080,
         "status": "ok"
       }
     },
     {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。大みそかの今夜は、午後7時20分から第77回NHK紅白歌合戦が放送されます。特別企画では、吉田拓郎さんが32年ぶりに出場し、人生を語らずを披露する予定です。ロシアとウクライナの捕虜交換の続きと、停戦が守られるかどうかも注目されます。以上です。よい一日を。",
+      "text": "今日の注目予定です。元日のスポーツでは、午前9時15分から群馬県でニューイヤー駅伝が行われ、サッカーの皇后杯決勝ではアルビレックス新潟レディースがマイナビ仙台と対戦します。天皇杯決勝は午後1時45分から、鹿島アントラーズとガンバ大阪の対戦です。国内の株式市場は元日で休場です。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
