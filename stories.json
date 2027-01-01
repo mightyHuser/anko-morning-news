@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T04:41:56+09:00",
-  "main_text_sha256": "0214fd77b77207ea5810739c5c14dde1ec7b34445effc302bdb68c1e0f9e53b2",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T04:42:09+09:00",
+  "main_text_sha256": "ca7085bfe9d2f8e470f05c41fc407ae28ed426c666f9f997f3999cc8a188072a",
   "text_alignment": "ok",
   "stories": [
     {
       "id": "intro",
       "title": "朝の挨拶",
-      "text": "おはようございます。1月1日金曜日の朝ニュースです。あけましておめでとうございます。",
+      "text": "おはようございます。1月2日土曜日の朝ニュースです。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
@@ -22,16 +22,52 @@
     },
     {
       "id": "01",
-      "title": "草津白根山の噴火警戒レベル引き上げ",
-      "text": "まず、火山の話題です。気象庁は31日、群馬県の草津白根山、本白根山の噴火警戒レベルを、1から2の火口周辺規制に引き上げました。31日午前4時半ごろから火山性地震や火山性微動が増加したためで、火口からおおむね1キロの範囲では、大きな噴石に警戒するよう呼びかけています。地元自治体などの指示に従い、危険な地域には立ち入らないでください。",
-      "source_url": "https://www.fnn.jp/articles/-/1181233",
-      "source_name": "FNNプライムオンライン",
-      "image_url": "https://fnn.ismcdn.jp/mwimgs/6/8/1200/img_68ab28d15e787bdc3c2650307c6c9950147319.jpg",
+      "title": "高市首相の年頭所感",
+      "text": "まず国内の話題です。高市早苗首相は元日に年頭所感を発表し、2027年を責任ある積極財政の元年と位置づけました。国内投資を企業の成長や賃上げ、家計の豊かさにつなげる考えを示し、2027年度から飲食料品の消費税減税と就業者負担軽減支援金を実施すると改めて述べました。外交と安全保障では、新たな三文書のもとで総合的な国力を大幅に強化するとしています。",
+      "source_url": "https://www.kantei.go.jp/jp/105/statement/2027/0101nentou.html",
+      "source_name": "首相官邸",
+      "image_url": null,
       "image": {
-        "url": "https://fnn.ismcdn.jp/mwimgs/6/8/1200/img_68ab28d15e787bdc3c2650307c6c9950147319.jpg",
+        "url": null,
         "candidates": [
-          "https://fnn.ismcdn.jp/mwimgs/6/8/1200/img_68ab28d15e787bdc3c2650307c6c9950147319.jpg",
-          "https://fnn.ismcdn.jp/common/images/logo_ver_2020.svg"
+          "https://www.kantei.go.jp/assets/images/common/ogp.png",
+          "https://www.kantei.go.jp/assets/images/common/icon_x_share.svg"
+        ],
+        "width": 1200,
+        "height": 630,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "02",
+      "title": "皇居で新年祝賀の儀",
+      "text": "皇居では元日、天皇皇后両陛下が皇族方や三権の長らから祝賀を受ける新年祝賀の儀が行われました。天皇陛下は、新しい年をともに祝うことをうれしく思うと述べ、国民の幸せと国の発展を祈るとおことばを述べられました。入院していた常陸宮さまは出席を控えられました。",
+      "source_url": "https://www.khb-tv.co.jp/news/17174922",
+      "source_name": "khb東日本放送",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [
+          "https://news.tv-asahi.co.jp/articles_img/000559135_640.jpg",
+          "https://p.potaufeu.asahi.com/khb/img/common/logo.svg"
+        ],
+        "width": null,
+        "height": null,
+        "status": "rejected:keyword"
+      }
+    },
+    {
+      "id": "03",
+      "title": "元日から変わる制度",
+      "text": "元日から暮らしに関わる制度や料金も一部変わりました。NISAは0歳から17歳も口座を開けるようになり、日本航空と全日本空輸は機内に持ち込めるモバイルバッテリーの上限を100ワット時に引き下げました。佐川急便の宅配便運賃や、一部食品の出荷価格なども引き上げられています。帰省や旅行からの帰り便では、持ち込み容量の確認が必要です。",
+      "source_url": "https://kyodonewsprwire.jp/corp/shioj/13861/",
+      "source_name": "汐塾",
+      "image_url": "https://kyodonewsprwire.jp/corp/wp-kyodonewsprwire/wp-content/uploads/2026/12/newyearchange20270101-cover.jpg",
+      "image": {
+        "url": "https://kyodonewsprwire.jp/corp/wp-kyodonewsprwire/wp-content/uploads/2026/12/newyearchange20270101-cover.jpg",
+        "candidates": [
+          "https://kyodonewsprwire.jp/corp/wp-kyodonewsprwire/wp-content/uploads/2026/12/newyearchange20270101-cover.jpg",
+          "https://acq-3pas.admatrix.jp/if/6/01/22569b54640455f21ffdb41069c03817.fs"
         ],
         "width": 1200,
         "height": 675,
@@ -39,52 +75,16 @@
       }
     },
     {
-      "id": "02",
-      "title": "尖閣周辺の中国公船航行が過去最多",
-      "text": "国内の話題です。沖縄県の尖閣諸島周辺の接続水域では31日も中国海警局の船4隻が航行し、2026年に中国当局の船が確認された日数は358日となりました。昨年の357日を上回り、2012年の尖閣国有化以降で最も多くなりました。海上保安庁は、領海に近づかないよう警告しながら監視を続けています。",
-      "source_url": "https://news.web.nhk/newsweb/na/nd-20261231de99646",
-      "source_name": "NHK",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99646/20261231de99646_E0000003938_1_l.jpg",
-      "image": {
-        "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99646/20261231de99646_E0000003938_1_l.jpg",
-        "candidates": [
-          "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99646/20261231de99646_E0000003938_1_l.jpg"
-        ],
-        "width": 1920,
-        "height": 1080,
-        "status": "ok"
-      }
-    },
-    {
-      "id": "03",
-      "title": "紅白歌合戦は白組が3年連続優勝",
-      "text": "大みそかの第77回NHK紅白歌合戦は、白組が3年連続で優勝しました。ゲスト審査員、会場、視聴者のいずれの審査でも白組が上回り、通算成績は白組43勝、紅組34勝となりました。大トリを務めたMrs. GREEN APPLEは、前々日の日本レコード大賞でも史上初の4年連続大賞に輝いていました。",
-      "source_url": "https://www.oricon.co.jp/news/2503443/full/",
-      "source_name": "ORICON NEWS",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://contents.oricon.co.jp/upimg/news/2504000/2503443/20270101_001928_p_o_27253267.jpg",
-          "https://contents.oricon.co.jp/upimg/news/2504000/2503443/20270101_001923_size1024_73723490.jpg",
-          "https://contents.oricon.co.jp/pc/img/_parts/music/icon-om-menu-open.png"
-        ],
-        "width": 1200,
-        "height": 799,
-        "status": "rejected:keyword"
-      }
-    },
-    {
       "id": "04",
-      "title": "ロシアとウクライナが48時間の停戦入り",
-      "text": "次に、世界の話題です。ロシアとウクライナは、日本時間31日午前6時1分から、年末年始に合わせた48時間の一時停戦に入りました。両国は30日と31日に捕虜交換を行い、互いに700人ずつを引き渡したと報じられています。一方、ロシアは停戦違反が420件あったと主張し、ウクライナ側でも攻撃による被害が報じられるなど、停戦の実効性は不透明です。",
-      "source_url": "https://www.sanspo.com/article/20261231-7LE4JPJPRBIZPHOY5BXDIW77ZM/",
+      "title": "ニューイヤー駅伝GMO連覇",
+      "text": "スポーツでは、群馬県で全日本実業団対抗駅伝、ニューイヤー駅伝が行われ、GMOインターネットグループが4時間47分24秒で2連覇を果たしました。5区の黒田朝日選手が区間賞の走りで首位を奪い、6区、7区も区間賞で後続を突き放しました。2位はサンベルクス、3位はHondaでした。",
+      "source_url": "https://www.sanspo.com/article/20270101-MBNYR5SJVVHEVMOTZABO4YRU2I/",
       "source_name": "サンスポ",
       "image_url": null,
       "image": {
         "url": null,
         "candidates": [
-          "https://www.sanspo.com/resizer/v2/PLXIEVBKFJJ2RK5HHU6R53JQJM.jpg?auth=8a111af613d7d00c10914dce609009934560ff6da9d1e0ecb76b844566a31336&amp;quality=50&amp;focal=2021%2C1273&amp;width=1200&amp;height=675",
+          "https://www.sanspo.com/resizer/v2/RFJXJWY2AFE67FUO6OWU63SDJU.JPG?auth=0200aebc727ca7441f9e97c77526c3510e16a1e3e878a54fbcd0d0eea9be969e&amp;quality=50&amp;focal=1926%2C2191&amp;width=1200&amp;height=675",
           "https://www.sanspo.com/pf/resources/icons/sites/sanspo.svg?d=703"
         ],
         "width": null,
@@ -94,34 +94,81 @@
     },
     {
       "id": "05",
-      "title": "米政権がイランへの攻撃再開を検討か",
-      "text": "アメリカの複数のメディアは、トランプ大統領が安全保障担当の高官らと協議し、停滞する和平交渉を打開するため、イランへの大規模な軍事攻撃を数日以内に再開するか検討していると報じました。イランのアラグチ外相は、戦争への準備は整っていると警告しています。トランプ大統領は、まだ決定していないと述べています。",
-      "source_url": "https://www.fnn.jp/articles/-/1181358",
-      "source_name": "FNNプライムオンライン",
-      "image_url": "https://fnn.ismcdn.jp/mwimgs/e/7/1200/img_e72c86a5fd58f75c181187ab8d80f30295225.jpg",
+      "title": "ホルムズ海峡でタンカー炎上か",
+      "text": "次に、世界の話題です。イランは元日、ホルムズ海峡周辺で複数の石油タンカーが機雷に触れるなどして炎上したと発表しました。ただ、船名や被害の詳細は示されておらず、独立した確認は取れていません。アメリカのトランプ大統領は、イランへの攻撃再開について、差し迫ったものはないと述べる一方、イランはサウジアラビアやカタールなど5か国の外相を招く外交の動きも見せています。",
+      "source_url": "https://terraworldnews.com/en/news/2027/01/01/iran-hormus-tanker-regionalgipfel-teheran-2027-01-01-b1830",
+      "source_name": "Terra World News",
+      "image_url": "https://bilder.terraworldnews.com/assets/news/2027-01-01/iran-hormus-tanker-regionalgipfel-teheran-2027-01-01-b1830.webp",
       "image": {
-        "url": "https://fnn.ismcdn.jp/mwimgs/e/7/1200/img_e72c86a5fd58f75c181187ab8d80f30295225.jpg",
+        "url": "https://bilder.terraworldnews.com/assets/news/2027-01-01/iran-hormus-tanker-regionalgipfel-teheran-2027-01-01-b1830.webp",
         "candidates": [
-          "https://fnn.ismcdn.jp/mwimgs/e/7/1200/img_e72c86a5fd58f75c181187ab8d80f30295225.jpg",
-          "https://fnn.ismcdn.jp/common/images/logo_ver_2020.svg"
+          "https://bilder.terraworldnews.com/assets/news/2027-01-01/iran-hormus-tanker-regionalgipfel-teheran-2027-01-01-b1830.webp",
+          "https://terraworldnews.com/assets/terra-masthead5-800.webp"
         ],
-        "width": 1200,
-        "height": 674,
+        "width": null,
+        "height": null,
         "status": "ok"
       }
     },
     {
       "id": "06",
-      "title": "米国株は下落、原油は大幅高",
-      "text": "次に、経済と市場の話題です。31日のニューヨーク株式市場は取引の途中で、ダウ平均が日本時間午前4時過ぎの時点で前日より547ドル余り安い4万9414ドル台、ナスダックも1.3パーセント余り下落しています。イラン情勢への警戒から原油先物は5パーセントを超える上昇となり、1バレル80ドル台後半で推移しています。",
-      "source_url": "https://fx.minkabu.jp/news/388528",
-      "source_name": "みんかぶ",
-      "image_url": "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
+      "title": "ウクライナ新年停戦に違反相次ぐ",
+      "text": "ロシアとウクライナの新年停戦では、双方が相手の違反を非難しています。ウクライナ軍は、停戦開始以降に市民6人が死亡し15人がけがをしたと発表しました。ロシア国防省もウクライナ側の違反が4007件あったと主張しています。大規模な長距離攻撃は報告されておらず、停戦はおおむね保たれたと伝えられています。",
+      "source_url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk?cid=external-feeds_iluminar_meta",
+      "source_name": "CNN",
+      "image_url": "https://media.cnn.com/api/v1/images/stellar/videothumbnails/21985510-95770346-generated-thumbnail.jpg?c=16x9&q=w_800,c_fill",
       "image": {
-        "url": "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
+        "url": "https://media.cnn.com/api/v1/images/stellar/videothumbnails/21985510-95770346-generated-thumbnail.jpg?c=16x9&q=w_800,c_fill",
         "candidates": [
-          "https://mfx-assets.s3.ap-northeast-1.amazonaws.com/news_ogp/stock.png",
-          "https://fx.minkabu.jp/assets/fx_logo-a7c1c7b6b81e0fb00c334e40b314573fcf44c5cc2ef53e12609209803177e503.svg"
+          "https://media.cnn.com/api/v1/images/stellar/videothumbnails/21985510-95770346-generated-thumbnail.jpg?c=16x9&q=w_800,c_fill"
+        ],
+        "width": 800,
+        "height": 450,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "07",
+      "title": "教皇レオ14世が平和訴える",
+      "text": "バチカンでは教皇レオ14世が元日のミサで、力の崇拝や技術の進歩だけでは平和は保証されないと述べ、平和と自由への渇望が高まっていると訴えました。モザンビーク北部で起きたキリスト教徒への攻撃にも触れ、命と宗教の自由を守るよう呼びかけました。",
+      "source_url": "https://religionnews.com/2027/01/01/pope-leo-xiv-opens-2027-with-appeals-for-peace-and-religious-freedom/",
+      "source_name": "Religion News Service",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
+      }
+    },
+    {
+      "id": "08",
+      "title": "米国株は4日続落で年末",
+      "text": "次に、経済と市場の話題です。アメリカ市場は元日が休場のため、直近の2026年最後の取引では主要3指数がそろって4日続落しました。ダウ平均は441ドル余り安い4万9520ドル、ナスダック総合指数は236ポイント余り安い2万4493ポイントで終えました。原油価格の上昇とアメリカの長期金利の上昇が重しとなり、ドル円は1ドル162円台後半と、163円に迫る水準でした。",
+      "source_url": "https://www.reuters.com/jp/markets/world-indices/35STFEW4ORNALFGZ2ZBJYGPTSY-2026-12-31/",
+      "source_name": "ロイター",
+      "image_url": null,
+      "image": {
+        "url": null,
+        "candidates": [],
+        "width": null,
+        "height": null,
+        "status": "error:page:HTTPError"
+      }
+    },
+    {
+      "id": "09",
+      "title": "Codexの差分送信問題",
+      "text": "最後に、テクノロジーの話題です。OpenAIは、ChatGPTのデスクトップアプリに入っているCodexが、分析をオフにしていても、未コミットのコードの差分をサーバーへ送っていた不具合を認めました。送信は停止され、届いたデータの削除を進めていると説明しています。昨年6月以降にアプリを使い、未コミットの変更に鍵やパスワードが含まれていた可能性がある場合は、鍵の再発行が呼びかけられています。",
+      "source_url": "https://news.opsmii.com/dev/codex-app-git-diff-upload/",
+      "source_name": "opsmii",
+      "image_url": "https://news.opsmii.com/share/dev/codex-app-git-diff-upload.jpg",
+      "image": {
+        "url": "https://news.opsmii.com/share/dev/codex-app-git-diff-upload.jpg",
+        "candidates": [
+          "https://news.opsmii.com/share/dev/codex-app-git-diff-upload.jpg",
+          "https://news.opsmii.com/_astro/work-woman2-explain-green.Dn2Vsazf_Z5eivp.webp"
         ],
         "width": 1200,
         "height": 630,
@@ -129,44 +176,9 @@
       }
     },
     {
-      "id": "07",
-      "title": "三井住友FGがインドのイエス銀行を買収へ",
-      "text": "三井住友フィナンシャルグループは、インドの大手銀行イエス銀行を買収すると発表しました。出資比率を現在の24.9パーセントから62パーセント以上に引き上げ、2027年中に連結子会社化する予定です。投資総額はおよそ1兆3100億円に上り、邦銀による海外銀行の買収としては過去最大となる見通しです。",
-      "source_url": "https://www.nippon.com/ja/articles/-/59690",
-      "source_name": "nippon.com",
-      "image_url": null,
-      "image": {
-        "url": null,
-        "candidates": [
-          "https://nippon.ismcdn.jp/mwimgs/0/d/1200wm/img_0db8457785ea1614486e76676dfdf77525629.jpg",
-          "https://nippon.ismcdn.jp/common/images/icon-menu.svg"
-        ],
-        "width": 450,
-        "height": 300,
-        "status": "rejected:keyword"
-      }
-    },
-    {
-      "id": "08",
-      "title": "グーグルのジェミニのコードが流出",
-      "text": "最後に、テクノロジーの話題です。グーグルは、サイバー攻撃によって生成AIジェミニの2つのモデルのコードが盗まれたと発表しました。侵入があったのは12月24日と25日で、対象はクラウド上のテスト環境でした。利用者のデータへの不正アクセスやモデルの改ざんの兆候はなく、捜査当局と協力して攻撃者の特定を進めているということです。",
-      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261231de99663/",
-      "source_name": "NHK WORLD-JAPAN",
-      "image_url": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261231de99663_E0000324201_L.jpg",
-      "image": {
-        "url": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261231de99663_E0000324201_L.jpg",
-        "candidates": [
-          "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261231de99663_E0000324201_L.jpg"
-        ],
-        "width": 1920,
-        "height": 1080,
-        "status": "ok"
-      }
-    },
-    {
       "id": "outro",
       "title": "今日の注目予定",
-      "text": "今日の注目予定です。元日のスポーツでは、午前9時15分から群馬県でニューイヤー駅伝が行われ、サッカーの皇后杯決勝ではアルビレックス新潟レディースがマイナビ仙台と対戦します。天皇杯決勝は午後1時45分から、鹿島アントラーズとガンバ大阪の対戦です。国内の株式市場は元日で休場です。以上です。よい一日を。",
+      "text": "今日の注目予定です。箱根駅伝の往路が午前8時に東京・大手町をスタートし、21チームが箱根・芦ノ湖を目指します。皇居では新年一般参賀が行われ、天皇皇后両陛下が皇族方とともに午前10時10分ごろから合わせて5回お出ましになる予定です。以上です。よい一日を。",
       "source_url": null,
       "source_name": "",
       "image_url": null,
